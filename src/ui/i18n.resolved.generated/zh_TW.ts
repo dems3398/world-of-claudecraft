@@ -884,6 +884,15 @@ export const zh_TW: EnTranslations = {
       "heroicName": "英雄難度:{name}",
       "heroicLocked": "你已被鎖定至英雄難度的{name}。"
     },
+    "lastkeepMap": {
+      "title": "{keep}: {story}",
+      "story": {
+        "undercroft": "地下穹室",
+        "state": "正殿層",
+        "residence": "起居層",
+        "tower": "瞭望塔"
+      }
+    },
     "compass": {
       "N": "北",
       "NE": "東北",
@@ -9672,7 +9681,7 @@ export const zh_TW: EnTranslations = {
         "name": "不破海岸披風"
       },
       "last_keep_signet": {
-        "name": "Signet of the Last Keep"
+        "name": "最後的堡壘印戒"
       },
       "conjured_water4": {
         "name": "魔法泉水"

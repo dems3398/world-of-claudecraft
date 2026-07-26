@@ -884,6 +884,15 @@ export const ko_KR: EnTranslations = {
       "heroicName": "영웅: {name}",
       "heroicLocked": "영웅 난이도 {name}에 귀속되었습니다."
     },
+    "lastkeepMap": {
+      "title": "{keep}: {story}",
+      "story": {
+        "undercroft": "지하 저장고",
+        "state": "의전층",
+        "residence": "주거층",
+        "tower": "망루"
+      }
+    },
     "compass": {
       "N": "북",
       "NE": "북동",
@@ -9672,7 +9681,7 @@ export const ko_KR: EnTranslations = {
         "name": "부서지지 않은 해안의 어깨덮개"
       },
       "last_keep_signet": {
-        "name": "Signet of the Last Keep"
+        "name": "마지막 요새의 인장"
       },
       "conjured_water4": {
         "name": "창조된 샘물"

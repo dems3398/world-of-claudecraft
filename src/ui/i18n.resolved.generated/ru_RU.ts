@@ -884,6 +884,15 @@ export const ru_RU: EnTranslations = {
       "heroicName": "Героический режим: {name}",
       "heroicLocked": "Вы закреплены за героическим подземельем: {name}."
     },
+    "lastkeepMap": {
+      "title": "{keep}: {story}",
+      "story": {
+        "undercroft": "Подклет",
+        "state": "Парадный этаж",
+        "residence": "Жилой этаж",
+        "tower": "Дозорная башня"
+      }
+    },
     "compass": {
       "N": "С",
       "NE": "СВ",
@@ -9672,7 +9681,7 @@ export const ru_RU: EnTranslations = {
         "name": "Мантия несломленного берега"
       },
       "last_keep_signet": {
-        "name": "Signet of the Last Keep"
+        "name": "Печатка Последнего оплота"
       },
       "conjured_water4": {
         "name": "Сотворённая родниковая вода"

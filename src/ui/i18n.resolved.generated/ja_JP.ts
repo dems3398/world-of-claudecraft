@@ -884,6 +884,15 @@ export const ja_JP: EnTranslations = {
       "heroicName": "ヒロイック:{name}",
       "heroicLocked": "ヒロイックの{name}にロックされています。"
     },
+    "lastkeepMap": {
+      "title": "{keep}: {story}",
+      "story": {
+        "undercroft": "地下蔵",
+        "state": "公務の階",
+        "residence": "居住の階",
+        "tower": "見張り塔"
+      }
+    },
     "compass": {
       "N": "北",
       "NE": "北東",
@@ -9672,7 +9681,7 @@ export const ja_JP: EnTranslations = {
         "name": "揺るがぬ岸のマント"
       },
       "last_keep_signet": {
-        "name": "Signet of the Last Keep"
+        "name": "最後の砦の印章"
       },
       "conjured_water4": {
         "name": "魔法の湧き水"

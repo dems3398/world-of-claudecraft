@@ -187,6 +187,7 @@ const UI_PURE_CORES = [
   'src/ui/char_stats_view.ts',
   'src/ui/inspect_view.ts',
   'src/ui/quality_glow.ts',
+  'src/ui/lastkeep_map_view.ts',
   'src/ui/map_pinch_zoom_core.ts',
   'src/ui/map_window_view.ts',
   'src/ui/map_quest_list_view.ts',
