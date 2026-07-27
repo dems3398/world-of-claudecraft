@@ -487,7 +487,8 @@ export function leaveDungeon(ctx: SimContext, pid?: number): boolean {
   // Re-entering means earning aggro from scratch.
   const inst = ctx.instances.find((i) => i.partyKey !== null && instanceClaimContains(i, p.pos));
   if (inst) scrubInstanceThreat(ctx, inst, p.id);
-  p.pos = ctx.groundPos(dungeon.doorPos.x, dungeon.doorPos.z - 4);
+  const drop = dungeon.leaveOffset ?? { x: 0, z: -4 };
+  p.pos = ctx.groundPos(dungeon.doorPos.x + drop.x, dungeon.doorPos.z + drop.z);
   p.prevPos = { ...p.pos };
   ctx.rebucket(p);
   p.targetId = null;

@@ -370,18 +370,26 @@ export function buildCastleFeatures(): CastleFeaturesView {
         });
       }
     }
-    // the stair cuts: wide stone steps down from the terrace, scaled so
-    // the piece width exactly matches the cut (native 7 wide) and its
-    // treads ascend south into the terrace (rot PI = ascend -z)
+    // the stair cuts: broad stepped treads built from exact slabs over the
+    // ramp (the kcas stairs module never fit the cut geometry: either its
+    // treads read backwards or it sank into the ramp mass). Each tread top
+    // meets the walk surface at its middle, so feet stay within a quarter
+    // yard of the visible stone.
     for (const cut of WARD_STEPS) {
       const cx = (cut.x0 + cut.x1) / 2;
-      put('kcasStairsWide', {
-        x: cx,
-        y: padY,
-        z: w.z1 + WARD_STEP_RUN / 2,
-        rot: Math.PI,
-        s: (cut.x1 - cut.x0) / 7,
-      });
+      const width = cut.x1 - cut.x0;
+      // the cut ramp is REAL rendered terrain (castlePadTarget), so each
+      // tread rides proud of the slope: top flush with the ramp at its
+      // back edge plus a hair, stepping down in eight fine treads (feet
+      // sink at most a third of a yard at each lip)
+      const treads = 8;
+      const run = WARD_STEP_RUN / treads;
+      const drop = (w.h - padY) / treads;
+      for (let ti = 0; ti < treads; ti++) {
+        const zBack = w.z1 + ti * run;
+        const topY = w.h - ti * drop + 0.04;
+        slab(cx, zBack + run / 2, width, run + 0.06, topY, 0.42, capMat);
+      }
       // sloped mass under the walk surface so the cut reads solid
       const mesh = new THREE.Mesh(
         new THREE.BoxGeometry(cut.x1 - cut.x0, 1.0, WARD_STEP_RUN + 0.8),
@@ -407,13 +415,14 @@ export function buildCastleFeatures(): CastleFeaturesView {
     const kz = 2001.5;
     // the side turrets tuck INTO the keep's upper mass (small offsets, low
     // seats) so they read as corbelled bartizans, not floating drums; a
-    // stone corbel block bridges each one into the keep body
-    put('hexrTowerA', { x: kx - 3.2, y: wardY + 16.5, z: kz - 2.6, rot: 0.4, s: 4.4 });
-    put('hexrTowerA', { x: kx + 3.2, y: wardY + 18.5, z: kz + 2.6, rot: 2.2, s: 4.4 });
-    put('hexrTowerA', { x: kx, y: wardY + 25, z: kz, rot: 1.1, s: 5.2 });
-    slab(kx - 3.2, kz - 2.6, 3.4, 3.4, wardY + 17.2, 2.4, slabMat);
-    slab(kx + 3.2, kz + 2.6, 3.4, 3.4, wardY + 19.2, 2.4, slabMat);
-    put('kcasBannerRedTriple', { x: kx, y: wardY + 36.5, z: kz + 1.2, rot: Math.PI, s: 1.6 });
+    // stone corbel block bridges each one into the keep body (seats track
+    // the keep's 9.5 scale)
+    put('hexrTowerA', { x: kx - 3.4, y: wardY + 17.5, z: kz - 2.8, rot: 0.4, s: 4.6 });
+    put('hexrTowerA', { x: kx + 3.4, y: wardY + 19.5, z: kz + 2.8, rot: 2.2, s: 4.6 });
+    put('hexrTowerA', { x: kx, y: wardY + 26.5, z: kz, rot: 1.1, s: 5.4 });
+    slab(kx - 3.4, kz - 2.8, 3.6, 3.6, wardY + 18.2, 2.4, slabMat);
+    slab(kx + 3.4, kz + 2.8, 3.6, 3.6, wardY + 20.2, 2.4, slabMat);
+    put('kcasBannerRedTriple', { x: kx, y: wardY + 38.5, z: kz + 1.2, rot: Math.PI, s: 1.6 });
   }
 
   // ---- gate dressing ----
