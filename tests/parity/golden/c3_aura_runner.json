@@ -10,8 +10,8 @@
     "pulseGroundAoE over 2+ in-radius hostiles: rng.range per target, stable order",
     "class:paladin"
   ],
-  "draws": 1486,
-  "drawDigest": "98bd00ae",
+  "draws": 1489,
+  "drawDigest": "142959f4",
   "frames": [
     {
       "tick": 0,
@@ -793,8 +793,8 @@
       "state": "a599c227",
       "events": "741638a5",
       "rng": {
-        "draws": 598,
-        "digest": "1729066f"
+        "draws": 597,
+        "digest": "bfb07623"
       }
     },
     {
@@ -804,8 +804,8 @@
       "state": "34932b40",
       "events": "741638a5",
       "rng": {
-        "draws": 665,
-        "digest": "26fa642a"
+        "draws": 664,
+        "digest": "36f12e66"
       }
     },
     {
@@ -815,8 +815,8 @@
       "state": "72ddd374",
       "events": "741638a5",
       "rng": {
-        "draws": 736,
-        "digest": "ad750f92"
+        "draws": 735,
+        "digest": "7cb672e7"
       }
     },
     {
@@ -826,8 +826,8 @@
       "state": "ed95a050",
       "events": "741638a5",
       "rng": {
-        "draws": 799,
-        "digest": "22b62e80"
+        "draws": 795,
+        "digest": "dd3474a1"
       }
     },
     {
@@ -837,8 +837,8 @@
       "state": "456cf2aa",
       "events": "741638a5",
       "rng": {
-        "draws": 853,
-        "digest": "14e1b25f"
+        "draws": 852,
+        "digest": "8dfb7bac"
       }
     },
     {
@@ -848,8 +848,8 @@
       "state": "8d8adba7",
       "events": "741638a5",
       "rng": {
-        "draws": 908,
-        "digest": "4471eced"
+        "draws": 906,
+        "digest": "375d2192"
       }
     },
     {
@@ -867,99 +867,99 @@
       "tick": 145,
       "time": 7.25,
       "nextId": 837,
-      "state": "de315b3f",
-      "events": "87ae3365",
+      "state": "643cbfc9",
+      "events": "124fdbf1",
       "rng": {
-        "draws": 1016,
-        "digest": "235cbcee"
+        "draws": 1012,
+        "digest": "28d9338c"
       }
     },
     {
       "tick": 150,
       "time": 7.5,
       "nextId": 837,
-      "state": "785d1069",
+      "state": "dd9bc007",
       "events": "741638a5",
       "rng": {
-        "draws": 1077,
-        "digest": "6f75cb8e"
+        "draws": 1072,
+        "digest": "c08d1f6d"
       }
     },
     {
       "tick": 155,
       "time": 7.75,
       "nextId": 837,
-      "state": "5be024a0",
+      "state": "3206d4ee",
       "events": "741638a5",
       "rng": {
-        "draws": 1136,
-        "digest": "1eefde41"
+        "draws": 1137,
+        "digest": "92915faa"
       }
     },
     {
       "tick": 160,
       "time": 8,
       "nextId": 837,
-      "state": "8a3f0a56",
+      "state": "d159e9f8",
       "events": "741638a5",
       "rng": {
-        "draws": 1183,
-        "digest": "fe7fee56"
+        "draws": 1180,
+        "digest": "1b63fc7d"
       }
     },
     {
       "tick": 165,
       "time": 8.25,
       "nextId": 837,
-      "state": "9c63fd1c",
+      "state": "929387b2",
       "events": "741638a5",
       "rng": {
-        "draws": 1250,
-        "digest": "d2c53253"
+        "draws": 1249,
+        "digest": "d88f89bb"
       }
     },
     {
       "tick": 170,
       "time": 8.5,
       "nextId": 837,
-      "state": "84249804",
+      "state": "4140934a",
       "events": "741638a5",
       "rng": {
-        "draws": 1321,
-        "digest": "9d29c6ab"
+        "draws": 1324,
+        "digest": "a2a632e9"
       }
     },
     {
       "tick": 175,
       "time": 8.75,
       "nextId": 837,
-      "state": "f12a5637",
+      "state": "1da24551",
       "events": "741638a5",
       "rng": {
-        "draws": 1400,
-        "digest": "5c2df95f"
+        "draws": 1387,
+        "digest": "9c5d5d12"
       }
     },
     {
       "tick": 180,
       "time": 9,
       "nextId": 837,
-      "state": "06b8b8ab",
+      "state": "2f04436d",
       "events": "741638a5",
       "rng": {
-        "draws": 1464,
-        "digest": "19f7ef32"
+        "draws": 1466,
+        "digest": "d95f60e6"
       }
     },
     {
       "tick": 182,
       "time": 9.1,
       "nextId": 837,
-      "state": "cf6ff08d",
+      "state": "4d311f73",
       "events": "7b585d18",
       "rng": {
-        "draws": 1486,
-        "digest": "98bd00ae"
+        "draws": 1489,
+        "digest": "142959f4"
       },
       "label": "final",
       "players": [
@@ -980,7 +980,7 @@
           "companionUpgrades": {},
           "counters": {
             "damageDealt": 266,
-            "damageTaken": 37
+            "damageTaken": 41
           },
           "craftSkills": {},
           "craftThrottle": {},
@@ -1074,7 +1074,7 @@
           "dodgeChance": 0.068,
           "fallStartY": 1.5,
           "fiveSecondRule": 6,
-          "hp": 761,
+          "hp": 757,
           "id": 829,
           "inCombat": true,
           "kind": "player",

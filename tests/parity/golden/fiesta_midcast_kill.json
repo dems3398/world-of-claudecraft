@@ -10,8 +10,8 @@
     "fiesta lifesteal augment arm (~5499)",
     "multi-player fiesta meta"
   ],
-  "draws": 982,
-  "drawDigest": "b7fbdc8c",
+  "draws": 978,
+  "drawDigest": "79b40612",
   "frames": [
     {
       "tick": 0,
@@ -1626,8 +1626,8 @@
       "state": "95ba8b73",
       "events": "741638a5",
       "rng": {
-        "draws": 801,
-        "digest": "aaca24a7"
+        "draws": 800,
+        "digest": "cf505467"
       }
     },
     {
@@ -1637,8 +1637,8 @@
       "state": "447a85c0",
       "events": "741638a5",
       "rng": {
-        "draws": 982,
-        "digest": "b7fbdc8c"
+        "draws": 978,
+        "digest": "79b40612"
       },
       "label": "final",
       "players": [

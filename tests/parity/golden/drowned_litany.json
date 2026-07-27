@@ -9,8 +9,8 @@
     "Sister Nhalia driver: Blackwater Mark + Tolling Bells volley rng draws",
     "cantor phases + Final Bell + rite choose -> playback pulses"
   ],
-  "draws": 4640,
-  "drawDigest": "aa0ba7fa",
+  "draws": 4584,
+  "drawDigest": "73246291",
   "frames": [
     {
       "tick": 0,
@@ -466,8 +466,8 @@
       "tick": 160,
       "time": 8,
       "nextId": 856,
-      "state": "74bc773b",
-      "events": "d3aaeb79",
+      "state": "8251f34e",
+      "events": "53c101ef",
       "rng": {
         "draws": 1218,
         "digest": "024e4a7d"
@@ -477,385 +477,385 @@
       "tick": 170,
       "time": 8.5,
       "nextId": 856,
-      "state": "860c30de",
+      "state": "9c4f5963",
       "events": "acbfb14f",
       "rng": {
-        "draws": 1361,
-        "digest": "d272090e"
+        "draws": 1358,
+        "digest": "91fa6f17"
       }
     },
     {
       "tick": 180,
       "time": 9,
       "nextId": 856,
-      "state": "3cfb3bd9",
-      "events": "7136474e",
+      "state": "51545596",
+      "events": "b60db6dc",
       "rng": {
-        "draws": 1500,
-        "digest": "d2f4c57d"
+        "draws": 1497,
+        "digest": "4057f7a5"
       }
     },
     {
       "tick": 190,
       "time": 9.5,
       "nextId": 856,
-      "state": "2df6acfb",
-      "events": "c7005df0",
+      "state": "3529f871",
+      "events": "0e527817",
       "rng": {
-        "draws": 1640,
-        "digest": "a902985a"
+        "draws": 1635,
+        "digest": "c230adf2"
       }
     },
     {
       "tick": 200,
       "time": 10,
       "nextId": 856,
-      "state": "a1dcdfea",
+      "state": "6c20f31e",
       "events": "741638a5",
       "rng": {
-        "draws": 1758,
-        "digest": "23a2d4f5"
+        "draws": 1756,
+        "digest": "41bd67d0"
       }
     },
     {
       "tick": 210,
       "time": 10.5,
       "nextId": 856,
-      "state": "6a256fe0",
-      "events": "8f1073f6",
+      "state": "febe8a3c",
+      "events": "d7b61edb",
       "rng": {
-        "draws": 1864,
-        "digest": "eac8b58e"
+        "draws": 1851,
+        "digest": "58e86d73"
       }
     },
     {
       "tick": 220,
       "time": 11,
       "nextId": 856,
-      "state": "8cc1ef31",
+      "state": "d0852739",
       "events": "741638a5",
       "rng": {
-        "draws": 1938,
-        "digest": "76a1401c"
+        "draws": 1933,
+        "digest": "2da82aed"
       }
     },
     {
       "tick": 230,
       "time": 11.5,
       "nextId": 856,
-      "state": "575df5d7",
-      "events": "7fc3b61e",
+      "state": "bd37a4e8",
+      "events": "6fbfd050",
       "rng": {
-        "draws": 2030,
-        "digest": "7e5fb0d6"
+        "draws": 2023,
+        "digest": "7778b2d8"
       }
     },
     {
       "tick": 240,
       "time": 12,
       "nextId": 856,
-      "state": "4a88238b",
+      "state": "d4d8d1f4",
       "events": "741638a5",
       "rng": {
-        "draws": 2094,
-        "digest": "87bce893"
+        "draws": 2105,
+        "digest": "71768fea"
       }
     },
     {
       "tick": 250,
       "time": 12.5,
       "nextId": 860,
-      "state": "464747c5",
-      "events": "351fbb38",
+      "state": "3a729509",
+      "events": "70ca7eb4",
       "rng": {
-        "draws": 2198,
-        "digest": "9738d13f"
+        "draws": 2213,
+        "digest": "eb29a90f"
       }
     },
     {
       "tick": 260,
       "time": 13,
       "nextId": 860,
-      "state": "4e12b0fb",
-      "events": "26512316",
+      "state": "c1c75ad7",
+      "events": "c61cf7d9",
       "rng": {
-        "draws": 2298,
-        "digest": "a9d9756e"
+        "draws": 2300,
+        "digest": "b754eda9"
       }
     },
     {
       "tick": 270,
       "time": 13.5,
       "nextId": 860,
-      "state": "bb621f72",
+      "state": "26163e1a",
       "events": "741638a5",
       "rng": {
-        "draws": 2360,
-        "digest": "7c91ea25"
+        "draws": 2348,
+        "digest": "68907667"
       }
     },
     {
       "tick": 280,
       "time": 14,
       "nextId": 860,
-      "state": "cb15b883",
-      "events": "9e21bdfc",
+      "state": "26cc62c5",
+      "events": "e421269f",
       "rng": {
-        "draws": 2435,
-        "digest": "3f93e7e6"
+        "draws": 2436,
+        "digest": "5986f633"
       }
     },
     {
       "tick": 290,
       "time": 14.5,
       "nextId": 860,
-      "state": "165465ce",
+      "state": "9cde3d6c",
       "events": "8634c77d",
       "rng": {
-        "draws": 2539,
-        "digest": "4c662b96"
+        "draws": 2531,
+        "digest": "242c337c"
       }
     },
     {
       "tick": 300,
       "time": 15,
       "nextId": 860,
-      "state": "1bfe883e",
+      "state": "96a69d54",
       "events": "741638a5",
       "rng": {
-        "draws": 2650,
-        "digest": "f94ce9ce"
+        "draws": 2641,
+        "digest": "64020f7a"
       }
     },
     {
       "tick": 310,
       "time": 15.5,
       "nextId": 860,
-      "state": "acae2693",
-      "events": "35a52f90",
+      "state": "84f521e0",
+      "events": "fc1cf6c2",
       "rng": {
-        "draws": 2775,
-        "digest": "7daa38cf"
+        "draws": 2764,
+        "digest": "3efba63a"
       }
     },
     {
       "tick": 320,
       "time": 16,
       "nextId": 860,
-      "state": "0bcdb8cf",
-      "events": "b3a9531d",
+      "state": "47c4c00e",
+      "events": "0e527817",
       "rng": {
-        "draws": 2888,
-        "digest": "9612f2ab"
+        "draws": 2849,
+        "digest": "9c8593eb"
       }
     },
     {
       "tick": 330,
       "time": 16.5,
       "nextId": 862,
-      "state": "d88f7676",
+      "state": "7e86da4f",
       "events": "eec376c1",
       "rng": {
-        "draws": 2970,
-        "digest": "3038578f"
+        "draws": 2940,
+        "digest": "282b9fa3"
       }
     },
     {
       "tick": 340,
       "time": 17,
       "nextId": 862,
-      "state": "54431699",
-      "events": "f1451c89",
+      "state": "4b80465f",
+      "events": "d1d94ac4",
       "rng": {
-        "draws": 3080,
-        "digest": "6aa81849"
+        "draws": 3069,
+        "digest": "5ee1e6b3"
       }
     },
     {
       "tick": 350,
       "time": 17.5,
       "nextId": 862,
-      "state": "9d1f0e83",
+      "state": "a95b0581",
       "events": "39f17c6c",
       "rng": {
-        "draws": 3165,
-        "digest": "0e10e65b"
+        "draws": 3154,
+        "digest": "3de33ffb"
       }
     },
     {
       "tick": 360,
       "time": 18,
       "nextId": 862,
-      "state": "c63e68aa",
+      "state": "9ad2ae20",
       "events": "741638a5",
       "rng": {
-        "draws": 3276,
-        "digest": "25f8dd53"
+        "draws": 3248,
+        "digest": "ef1bcfa3"
       }
     },
     {
       "tick": 370,
       "time": 18.5,
       "nextId": 862,
-      "state": "442c47ff",
-      "events": "34423c88",
+      "state": "ec46f47a",
+      "events": "bcea365e",
       "rng": {
-        "draws": 3366,
-        "digest": "30405146"
+        "draws": 3364,
+        "digest": "e593b7d3"
       }
     },
     {
       "tick": 380,
       "time": 19,
       "nextId": 862,
-      "state": "6638f16b",
-      "events": "791febb8",
+      "state": "7f733d8a",
+      "events": "b9b4e991",
       "rng": {
-        "draws": 3456,
-        "digest": "f0d0a4f9"
+        "draws": 3445,
+        "digest": "5a62ff5f"
       }
     },
     {
       "tick": 390,
       "time": 19.5,
       "nextId": 862,
-      "state": "d061600c",
-      "events": "5dda7a1a",
+      "state": "39a50dab",
+      "events": "a05b23b3",
       "rng": {
-        "draws": 3548,
-        "digest": "3eb7fbfd"
+        "draws": 3545,
+        "digest": "b64154f5"
       }
     },
     {
       "tick": 400,
       "time": 20,
       "nextId": 862,
-      "state": "bbc3c84e",
+      "state": "34911cd1",
       "events": "741638a5",
       "rng": {
-        "draws": 3635,
-        "digest": "ba808070"
+        "draws": 3615,
+        "digest": "6a005b93"
       }
     },
     {
       "tick": 410,
       "time": 20.5,
       "nextId": 867,
-      "state": "92eed242",
-      "events": "773cffa6",
+      "state": "2552a26f",
+      "events": "69bdb865",
       "rng": {
-        "draws": 3715,
-        "digest": "b360e470"
+        "draws": 3710,
+        "digest": "6e2443f2"
       }
     },
     {
       "tick": 420,
       "time": 21,
       "nextId": 867,
-      "state": "ccc6ac4b",
-      "events": "416d1e27",
+      "state": "787207c2",
+      "events": "6e5903b1",
       "rng": {
-        "draws": 3804,
-        "digest": "ed482b27"
+        "draws": 3806,
+        "digest": "d0657a8c"
       }
     },
     {
       "tick": 430,
       "time": 21.5,
       "nextId": 867,
-      "state": "5efe36ce",
-      "events": "572712c8",
+      "state": "391790b7",
+      "events": "37e51808",
       "rng": {
-        "draws": 3891,
-        "digest": "4690047e"
+        "draws": 3901,
+        "digest": "2c60958f"
       }
     },
     {
       "tick": 440,
       "time": 22,
       "nextId": 867,
-      "state": "4ee430a4",
+      "state": "e32873b1",
       "events": "59d137f9",
       "rng": {
-        "draws": 3992,
-        "digest": "0581d95c"
+        "draws": 3989,
+        "digest": "fc30bce8"
       }
     },
     {
       "tick": 450,
       "time": 22.5,
       "nextId": 867,
-      "state": "21b2f483",
+      "state": "a48d79da",
       "events": "1dbd2f57",
       "rng": {
-        "draws": 4090,
-        "digest": "c61273eb"
+        "draws": 4058,
+        "digest": "d3211852"
       }
     },
     {
       "tick": 460,
       "time": 23,
       "nextId": 867,
-      "state": "05569136",
+      "state": "97a2ad53",
       "events": "9fcb8d2a",
       "rng": {
-        "draws": 4183,
-        "digest": "9052a97d"
+        "draws": 4145,
+        "digest": "a3433e5f"
       }
     },
     {
       "tick": 470,
       "time": 23.5,
       "nextId": 867,
-      "state": "1c77cec7",
-      "events": "e7a79e49",
+      "state": "f245717e",
+      "events": "d991bdd4",
       "rng": {
-        "draws": 4282,
-        "digest": "03935674"
+        "draws": 4234,
+        "digest": "89654bdc"
       }
     },
     {
       "tick": 480,
       "time": 24,
       "nextId": 867,
-      "state": "2fcc8dd4",
-      "events": "8c2d669a",
+      "state": "fd2ba7b6",
+      "events": "a7573501",
       "rng": {
-        "draws": 4378,
-        "digest": "09bef008"
+        "draws": 4333,
+        "digest": "e54b1488"
       }
     },
     {
       "tick": 490,
       "time": 24.5,
       "nextId": 867,
-      "state": "8da5ba99",
-      "events": "db8ee56c",
+      "state": "41e517f1",
+      "events": "35b3c898",
       "rng": {
-        "draws": 4484,
-        "digest": "5715da4f"
+        "draws": 4417,
+        "digest": "8978a672"
       }
     },
     {
       "tick": 500,
       "time": 25,
       "nextId": 867,
-      "state": "ed242f03",
-      "events": "218cc34e",
+      "state": "9440c7c3",
+      "events": "7723765d",
       "rng": {
-        "draws": 4570,
-        "digest": "a07e8a26"
+        "draws": 4515,
+        "digest": "8f85a5c2"
       }
     },
     {
       "tick": 505,
       "time": 25.25,
       "nextId": 867,
-      "state": "dbee39d0",
+      "state": "aeb635cc",
       "events": "1dbd2f57",
       "rng": {
-        "draws": 4618,
-        "digest": "1c08402f"
+        "draws": 4559,
+        "digest": "efe51716"
       },
       "label": "rite-started",
       "players": [
@@ -876,7 +876,7 @@
           "companionUpgrades": {},
           "counters": {
             "damageDealt": 5570,
-            "damageTaken": 30936,
+            "damageTaken": 30958,
             "kills": 3,
             "xpGained": 469
           },
@@ -1029,7 +1029,7 @@
           },
           "level": 17,
           "loot": {
-            "copper": 355
+            "copper": 368
           },
           "lootFfaTimer": 55.2,
           "lootRecipientIds": [
@@ -1081,11 +1081,11 @@
       "tick": 507,
       "time": 25.35,
       "nextId": 867,
-      "state": "feee9bd0",
+      "state": "81f59b3c",
       "events": "741638a5",
       "rng": {
-        "draws": 4640,
-        "digest": "aa0ba7fa"
+        "draws": 4584,
+        "digest": "73246291"
       },
       "label": "final",
       "players": [
@@ -1106,7 +1106,7 @@
           "companionUpgrades": {},
           "counters": {
             "damageDealt": 5570,
-            "damageTaken": 30936,
+            "damageTaken": 30958,
             "kills": 3,
             "xpGained": 469
           },
@@ -1259,7 +1259,7 @@
           },
           "level": 17,
           "loot": {
-            "copper": 355
+            "copper": 368
           },
           "lootFfaTimer": 55.1,
           "lootRecipientIds": [

@@ -8,8 +8,8 @@
     "updateGroundAoEs first-in-tick (~2256)",
     "pulseGroundAoE both callers (immediate ~4097 + deferred ~3052)"
   ],
-  "draws": 1715,
-  "drawDigest": "4a68dbb5",
+  "draws": 1734,
+  "drawDigest": "d5c97f9a",
   "frames": [
     {
       "tick": 0,
@@ -185,8 +185,8 @@
       "state": "bac050d1",
       "events": "ad90731f",
       "rng": {
-        "draws": 550,
-        "digest": "cbf979cb"
+        "draws": 549,
+        "digest": "44bb8bc0"
       }
     },
     {
@@ -196,63 +196,63 @@
       "state": "0f72b3ee",
       "events": "741638a5",
       "rng": {
-        "draws": 756,
-        "digest": "51251bb4"
+        "draws": 752,
+        "digest": "9952b178"
       }
     },
     {
       "tick": 140,
       "time": 7,
       "nextId": 835,
-      "state": "802dcfcd",
-      "events": "4229030b",
+      "state": "d0595033",
+      "events": "61ee8ae1",
       "rng": {
-        "draws": 965,
-        "digest": "20647667"
+        "draws": 969,
+        "digest": "d28ddeaa"
       }
     },
     {
       "tick": 160,
       "time": 8,
       "nextId": 835,
-      "state": "205bdffb",
+      "state": "02ee2ebd",
       "events": "741638a5",
       "rng": {
-        "draws": 1210,
-        "digest": "418f6191"
+        "draws": 1212,
+        "digest": "e6370996"
       }
     },
     {
       "tick": 180,
       "time": 9,
       "nextId": 835,
-      "state": "5e6a3ae4",
-      "events": "ad90731f",
+      "state": "f82dfc1f",
+      "events": "61ee8ae1",
       "rng": {
-        "draws": 1445,
-        "digest": "22f674fc"
+        "draws": 1452,
+        "digest": "38dd8fa6"
       }
     },
     {
       "tick": 200,
       "time": 10,
       "nextId": 835,
-      "state": "95af8809",
+      "state": "24312f7e",
       "events": "741638a5",
       "rng": {
-        "draws": 1707,
-        "digest": "429975a6"
+        "draws": 1725,
+        "digest": "8b5f82af"
       }
     },
     {
       "tick": 201,
       "time": 10.05,
       "nextId": 835,
-      "state": "596db5e1",
+      "state": "16bebb66",
       "events": "741638a5",
       "rng": {
-        "draws": 1715,
-        "digest": "4a68dbb5"
+        "draws": 1734,
+        "digest": "d5c97f9a"
       },
       "label": "final",
       "players": [
@@ -272,14 +272,14 @@
           "cls": "paladin",
           "companionUpgrades": {},
           "counters": {
-            "damageDealt": 164,
-            "damageTaken": 33
+            "damageDealt": 170,
+            "damageTaken": 25
           },
           "craftSkills": {},
           "craftThrottle": {},
           "deedStats": {
             "counters": {
-              "damageDealt": 164
+              "damageDealt": 170
             },
             "dungeonClears": {},
             "itemsDiscovered": [
@@ -361,7 +361,7 @@
           "dodgeChance": 0.068,
           "fallStartY": 1.5,
           "fiveSecondRule": 10,
-          "hp": 49967,
+          "hp": 49975,
           "id": 829,
           "inCombat": true,
           "kind": "player",
@@ -415,7 +415,7 @@
           "fallStartY": 1.5,
           "fiveSecondRule": 99,
           "hostile": true,
-          "hp": 39836,
+          "hp": 39830,
           "id": 834,
           "inCombat": true,
           "kind": "mob",
@@ -451,7 +451,7 @@
           "threat": [
             [
               829,
-              165
+              171
             ]
           ],
           "wanderTarget": {

@@ -13,8 +13,8 @@
     "Final Stand enrage at 5% + grantNythraxisLockout (raidLockouts) + onBossDeath death dialogue",
     "class:warrior"
   ],
-  "draws": 6196,
-  "drawDigest": "3b79969a",
+  "draws": 6183,
+  "drawDigest": "fa0d646a",
   "frames": [
     {
       "tick": 0,
@@ -5435,8 +5435,8 @@
       "state": "39e8711f",
       "events": "c4e3ece3",
       "rng": {
-        "draws": 2050,
-        "digest": "3df8aa5d"
+        "draws": 2051,
+        "digest": "adbdb7da"
       }
     },
     {
@@ -5446,8 +5446,8 @@
       "state": "95a0b952",
       "events": "741638a5",
       "rng": {
-        "draws": 2132,
-        "digest": "9e2a5532"
+        "draws": 2134,
+        "digest": "ac7a69ff"
       }
     },
     {
@@ -5457,48 +5457,48 @@
       "state": "f4ad3a2a",
       "events": "741638a5",
       "rng": {
-        "draws": 2216,
-        "digest": "8bc775d0"
+        "draws": 2215,
+        "digest": "6189c713"
       }
     },
     {
       "tick": 270,
       "time": 13.5,
       "nextId": 846,
-      "state": "df38618b",
-      "events": "279acb36",
+      "state": "8d049d62",
+      "events": "06d4e13f",
       "rng": {
-        "draws": 2314,
-        "digest": "c1a63320"
+        "draws": 2307,
+        "digest": "f04973f3"
       }
     },
     {
       "tick": 280,
       "time": 14,
       "nextId": 846,
-      "state": "4e31699e",
+      "state": "33a88e6b",
       "events": "741638a5",
       "rng": {
-        "draws": 2413,
-        "digest": "475b0f43"
+        "draws": 2409,
+        "digest": "3529ef26"
       }
     },
     {
       "tick": 290,
       "time": 14.5,
       "nextId": 846,
-      "state": "a2870eb4",
-      "events": "baa2c864",
+      "state": "4709c4ab",
+      "events": "d1dfe170",
       "rng": {
-        "draws": 2528,
-        "digest": "7af3ec7f"
+        "draws": 2526,
+        "digest": "b460a6db"
       }
     },
     {
       "tick": 300,
       "time": 15,
       "nextId": 846,
-      "state": "9ad8bf87",
+      "state": "7713fadc",
       "events": "741638a5",
       "rng": {
         "draws": 2623,
@@ -5509,99 +5509,99 @@
       "tick": 310,
       "time": 15.5,
       "nextId": 846,
-      "state": "d7e26761",
-      "events": "e1114e7c",
+      "state": "84d55166",
+      "events": "8076c864",
       "rng": {
-        "draws": 2723,
-        "digest": "580dd37b"
+        "draws": 2724,
+        "digest": "fa281fbc"
       }
     },
     {
       "tick": 320,
       "time": 16,
       "nextId": 846,
-      "state": "f5f12484",
+      "state": "18433ef7",
       "events": "741638a5",
       "rng": {
-        "draws": 2823,
-        "digest": "0407ecad"
+        "draws": 2841,
+        "digest": "ecd08ef7"
       }
     },
     {
       "tick": 330,
       "time": 16.5,
       "nextId": 846,
-      "state": "83919ce0",
+      "state": "f7ba324a",
       "events": "1dee35f5",
       "rng": {
-        "draws": 2918,
-        "digest": "ca92ffec"
+        "draws": 2926,
+        "digest": "d716e18e"
       }
     },
     {
       "tick": 340,
       "time": 17,
       "nextId": 846,
-      "state": "cd439ef5",
-      "events": "1f158fdd",
+      "state": "3229a2ad",
+      "events": "2904f56a",
       "rng": {
-        "draws": 3040,
-        "digest": "0e81ab42"
+        "draws": 3050,
+        "digest": "d44521c5"
       }
     },
     {
       "tick": 350,
       "time": 17.5,
       "nextId": 846,
-      "state": "0c8bbcad",
+      "state": "bc3cacc9",
       "events": "741638a5",
       "rng": {
-        "draws": 3123,
-        "digest": "a6552769"
+        "draws": 3148,
+        "digest": "639a996c"
       }
     },
     {
       "tick": 360,
       "time": 18,
       "nextId": 846,
-      "state": "ec9f0c1f",
-      "events": "90f8475a",
+      "state": "a876e9ec",
+      "events": "5f0c186d",
       "rng": {
-        "draws": 3218,
-        "digest": "45929836"
+        "draws": 3244,
+        "digest": "04c4d5f5"
       }
     },
     {
       "tick": 370,
       "time": 18.5,
       "nextId": 846,
-      "state": "560b3630",
+      "state": "6702616c",
       "events": "4d0cc54b",
       "rng": {
-        "draws": 3314,
-        "digest": "c9edc65b"
+        "draws": 3339,
+        "digest": "ff373beb"
       }
     },
     {
       "tick": 380,
       "time": 19,
       "nextId": 846,
-      "state": "44c3ba49",
+      "state": "faab9cfd",
       "events": "741638a5",
       "rng": {
-        "draws": 3400,
-        "digest": "aefd7bba"
+        "draws": 3436,
+        "digest": "0c8b7921"
       }
     },
     {
       "tick": 386,
       "time": 19.3,
       "nextId": 846,
-      "state": "ebb09c2d",
+      "state": "137da136",
       "events": "b434efa1",
       "rng": {
-        "draws": 3460,
-        "digest": "b56d63ab"
+        "draws": 3498,
+        "digest": "5d8ce731"
       },
       "label": "deathless-start",
       "players": [
@@ -5621,7 +5621,7 @@
           "companionUpgrades": {},
           "counters": {
             "damageDealt": 6276,
-            "damageTaken": 16366,
+            "damageTaken": 18635,
             "kills": 2,
             "xpGained": 166
           },
@@ -6094,15 +6094,6 @@
               "kind": "battle_stance",
               "name": "Battle Stance",
               "remaining": 3580.7,
-              "school": "physical",
-              "sourceId": 833
-            },
-            {
-              "duration": 10,
-              "id": "revenge_free",
-              "kind": "revenge_free",
-              "name": "Revenge!",
-              "remaining": 8.3,
               "school": "physical",
               "sourceId": 833
             }
@@ -6741,117 +6732,117 @@
       "tick": 390,
       "time": 19.5,
       "nextId": 846,
-      "state": "b7e9827c",
+      "state": "2ffcc3b5",
       "events": "34ecb8e8",
       "rng": {
-        "draws": 3499,
-        "digest": "cd9fa78b"
+        "draws": 3543,
+        "digest": "7732ee9c"
       }
     },
     {
       "tick": 400,
       "time": 20,
       "nextId": 846,
-      "state": "6220b6dc",
+      "state": "39c994d7",
       "events": "51e5c467",
       "rng": {
-        "draws": 3567,
-        "digest": "c86f9a75"
+        "draws": 3631,
+        "digest": "3919be02"
       }
     },
     {
       "tick": 410,
       "time": 20.5,
       "nextId": 846,
-      "state": "3965c214",
+      "state": "9ff004b0",
       "events": "51e5c467",
       "rng": {
-        "draws": 3655,
-        "digest": "05c3f8db"
+        "draws": 3702,
+        "digest": "01c7e624"
       }
     },
     {
       "tick": 420,
       "time": 21,
       "nextId": 846,
-      "state": "b5d41696",
+      "state": "70813faa",
       "events": "51e5c467",
       "rng": {
-        "draws": 3737,
-        "digest": "7a2cb40e"
+        "draws": 3784,
+        "digest": "32a2cd4b"
       }
     },
     {
       "tick": 430,
       "time": 21.5,
       "nextId": 846,
-      "state": "aeddb589",
+      "state": "a2d9d5cc",
       "events": "51e5c467",
       "rng": {
-        "draws": 3828,
-        "digest": "63ff156b"
+        "draws": 3865,
+        "digest": "f9bab67a"
       }
     },
     {
       "tick": 440,
       "time": 22,
       "nextId": 846,
-      "state": "12f2a981",
+      "state": "c2c92d0a",
       "events": "51e5c467",
       "rng": {
-        "draws": 3908,
-        "digest": "4ac7ed6e"
+        "draws": 3959,
+        "digest": "45d7f728"
       }
     },
     {
       "tick": 450,
       "time": 22.5,
       "nextId": 846,
-      "state": "d8b452de",
+      "state": "8b3469ec",
       "events": "51e5c467",
       "rng": {
-        "draws": 4004,
-        "digest": "7ffce1fc"
+        "draws": 4042,
+        "digest": "14f2e80d"
       }
     },
     {
       "tick": 460,
       "time": 23,
       "nextId": 846,
-      "state": "e028b698",
+      "state": "48d643b6",
       "events": "51e5c467",
       "rng": {
-        "draws": 4097,
-        "digest": "ab396b14"
+        "draws": 4132,
+        "digest": "87323598"
       }
     },
     {
       "tick": 470,
       "time": 23.5,
       "nextId": 846,
-      "state": "17d7313c",
+      "state": "5eb0cfc7",
       "events": "51e5c467",
       "rng": {
-        "draws": 4204,
-        "digest": "9926242b"
+        "draws": 4218,
+        "digest": "a6f92889"
       }
     },
     {
       "tick": 480,
       "time": 24,
       "nextId": 846,
-      "state": "85ec9494",
+      "state": "a5f29ead",
       "events": "51e5c467",
       "rng": {
-        "draws": 4302,
-        "digest": "41278926"
+        "draws": 4290,
+        "digest": "1c4bfde7"
       }
     },
     {
       "tick": 490,
       "time": 24.5,
       "nextId": 846,
-      "state": "953a9ce9",
+      "state": "8d26b559",
       "events": "9fb10d29",
       "rng": {
         "draws": 4399,
@@ -6862,22 +6853,22 @@
       "tick": 500,
       "time": 25,
       "nextId": 846,
-      "state": "44fc2be2",
+      "state": "919a4c6a",
       "events": "741638a5",
       "rng": {
-        "draws": 4492,
-        "digest": "bd8edee2"
+        "draws": 4489,
+        "digest": "5a3c50c8"
       }
     },
     {
       "tick": 506,
       "time": 25.3,
       "nextId": 846,
-      "state": "271d88e0",
+      "state": "b7c221b7",
       "events": "741638a5",
       "rng": {
-        "draws": 4544,
-        "digest": "7ef2d82f"
+        "draws": 4535,
+        "digest": "522a6b6c"
       },
       "label": "deathless-interrupt",
       "players": [
@@ -6897,7 +6888,7 @@
           "companionUpgrades": {},
           "counters": {
             "damageDealt": 6276,
-            "damageTaken": 16366,
+            "damageTaken": 18635,
             "kills": 2,
             "xpGained": 166
           },
@@ -7370,15 +7361,6 @@
               "kind": "battle_stance",
               "name": "Battle Stance",
               "remaining": 3574.7,
-              "school": "physical",
-              "sourceId": 833
-            },
-            {
-              "duration": 10,
-              "id": "revenge_free",
-              "kind": "revenge_free",
-              "name": "Revenge!",
-              "remaining": 2.3,
               "school": "physical",
               "sourceId": 833
             }
@@ -8028,84 +8010,84 @@
       "tick": 510,
       "time": 25.5,
       "nextId": 846,
-      "state": "aa9307d3",
+      "state": "1893f4aa",
       "events": "741638a5",
       "rng": {
-        "draws": 4581,
-        "digest": "27313264"
+        "draws": 4575,
+        "digest": "f2985a30"
       }
     },
     {
       "tick": 520,
       "time": 26,
       "nextId": 846,
-      "state": "343c0f5a",
+      "state": "c4b91ead",
       "events": "741638a5",
       "rng": {
-        "draws": 4688,
-        "digest": "eaf707d6"
+        "draws": 4674,
+        "digest": "c8524956"
       }
     },
     {
       "tick": 530,
       "time": 26.5,
       "nextId": 846,
-      "state": "6d531ba1",
+      "state": "59fb59d3",
       "events": "741638a5",
       "rng": {
-        "draws": 4768,
-        "digest": "597c18e0"
+        "draws": 4778,
+        "digest": "9442f658"
       }
     },
     {
       "tick": 540,
       "time": 27,
       "nextId": 846,
-      "state": "12e0fb76",
+      "state": "50832670",
       "events": "741638a5",
       "rng": {
-        "draws": 4873,
-        "digest": "271e6735"
+        "draws": 4872,
+        "digest": "bfe58455"
       }
     },
     {
       "tick": 550,
       "time": 27.5,
       "nextId": 846,
-      "state": "90c83a7f",
+      "state": "dc24ed2c",
       "events": "741638a5",
       "rng": {
-        "draws": 4982,
-        "digest": "fdbd8721"
+        "draws": 4972,
+        "digest": "e389f08c"
       }
     },
     {
       "tick": 560,
       "time": 28,
       "nextId": 846,
-      "state": "fd315242",
-      "events": "17d0398b",
+      "state": "88b8f5eb",
+      "events": "741638a5",
       "rng": {
-        "draws": 5057,
-        "digest": "f8a9b440"
+        "draws": 5071,
+        "digest": "b6c52cb4"
       }
     },
     {
       "tick": 570,
       "time": 28.5,
       "nextId": 846,
-      "state": "35a4689c",
+      "state": "0129f925",
       "events": "741638a5",
       "rng": {
-        "draws": 5131,
-        "digest": "c22a5e7c"
+        "draws": 5149,
+        "digest": "fc4a5f25"
       }
     },
     {
       "tick": 580,
       "time": 29,
       "nextId": 846,
-      "state": "a20bff15",
+      "state": "f40b1218",
       "events": "741638a5",
       "rng": {
         "draws": 5224,
@@ -8116,55 +8098,55 @@
       "tick": 590,
       "time": 29.5,
       "nextId": 846,
-      "state": "a5d9cda2",
+      "state": "6f3de64b",
       "events": "5e5c8b65",
       "rng": {
-        "draws": 5317,
-        "digest": "246490b8"
+        "draws": 5314,
+        "digest": "00baaa51"
       }
     },
     {
       "tick": 600,
       "time": 30,
       "nextId": 846,
-      "state": "276de747",
-      "events": "4a9adca3",
+      "state": "4a044531",
+      "events": "954c89f2",
       "rng": {
-        "draws": 5428,
-        "digest": "9601e1c9"
+        "draws": 5413,
+        "digest": "e119229e"
       }
     },
     {
       "tick": 610,
       "time": 30.5,
       "nextId": 846,
-      "state": "9359086c",
+      "state": "2d8da9b2",
       "events": "741638a5",
       "rng": {
-        "draws": 5511,
-        "digest": "5d5b7c96"
+        "draws": 5506,
+        "digest": "9d759368"
       }
     },
     {
       "tick": 620,
       "time": 31,
       "nextId": 846,
-      "state": "a49ec35f",
+      "state": "cc7608d9",
       "events": "741638a5",
       "rng": {
-        "draws": 5598,
-        "digest": "33095683"
+        "draws": 5588,
+        "digest": "42a83d92"
       }
     },
     {
       "tick": 627,
       "time": 31.35,
       "nextId": 846,
-      "state": "ce42e36b",
+      "state": "fc5d6545",
       "events": "ca968bbe",
       "rng": {
-        "draws": 5662,
-        "digest": "d35fb554"
+        "draws": 5648,
+        "digest": "bb07b8d5"
       },
       "label": "finalstand",
       "players": [
@@ -8184,7 +8166,7 @@
           "companionUpgrades": {},
           "counters": {
             "damageDealt": 6276,
-            "damageTaken": 17814,
+            "damageTaken": 20032,
             "kills": 2,
             "xpGained": 166
           },
@@ -9307,11 +9289,11 @@
       "tick": 628,
       "time": 31.4,
       "nextId": 846,
-      "state": "35a26dfa",
+      "state": "cd9c975e",
       "events": "891e1876",
       "rng": {
-        "draws": 5673,
-        "digest": "58d4a3bc"
+        "draws": 5660,
+        "digest": "25a36fb3"
       },
       "label": "death",
       "players": [
@@ -9331,7 +9313,7 @@
           "companionUpgrades": {},
           "counters": {
             "damageDealt": 11076,
-            "damageTaken": 17814,
+            "damageTaken": 20032,
             "kills": 3,
             "xpGained": 249
           },
@@ -10178,11 +10160,11 @@
           },
           "level": 20,
           "loot": {
-            "copper": 165368,
+            "copper": 143581,
             "items": [
               {
                 "count": 1,
-                "itemId": "bonewrought_greatsword"
+                "itemId": "stormcallers_crown"
               },
               {
                 "count": 1,
@@ -10194,7 +10176,7 @@
               },
               {
                 "count": 1,
-                "itemId": "stormcallers_spaulders"
+                "itemId": "crownforged_warspaulders"
               },
               {
                 "count": 1,
@@ -10580,77 +10562,77 @@
       "tick": 630,
       "time": 31.5,
       "nextId": 846,
-      "state": "f00414a8",
+      "state": "11169b58",
       "events": "741638a5",
       "rng": {
-        "draws": 5697,
-        "digest": "6f1daac2"
+        "draws": 5684,
+        "digest": "37d3aeef"
       }
     },
     {
       "tick": 640,
       "time": 32,
       "nextId": 846,
-      "state": "3ea2b71c",
+      "state": "36bc2054",
       "events": "741638a5",
       "rng": {
-        "draws": 5767,
-        "digest": "d0912832"
+        "draws": 5760,
+        "digest": "af452b87"
       }
     },
     {
       "tick": 650,
       "time": 32.5,
       "nextId": 846,
-      "state": "b631b728",
+      "state": "2bb20ba0",
       "events": "741638a5",
       "rng": {
-        "draws": 5847,
-        "digest": "58516d9a"
+        "draws": 5839,
+        "digest": "a6a7a470"
       }
     },
     {
       "tick": 660,
       "time": 33,
       "nextId": 846,
-      "state": "63b08dac",
+      "state": "d10c159c",
       "events": "741638a5",
       "rng": {
-        "draws": 5930,
-        "digest": "44434c2c"
+        "draws": 5913,
+        "digest": "57b63570"
       }
     },
     {
       "tick": 670,
       "time": 33.5,
       "nextId": 846,
-      "state": "fc2e7d7c",
+      "state": "2b74332c",
       "events": "741638a5",
       "rng": {
-        "draws": 6023,
-        "digest": "d4c14183"
+        "draws": 6013,
+        "digest": "a05566d9"
       }
     },
     {
       "tick": 680,
       "time": 34,
       "nextId": 846,
-      "state": "9fd4aefc",
+      "state": "2ca659c4",
       "events": "741638a5",
       "rng": {
-        "draws": 6115,
-        "digest": "ebf04889"
+        "draws": 6102,
+        "digest": "0ddfc12c"
       }
     },
     {
       "tick": 688,
       "time": 34.4,
       "nextId": 846,
-      "state": "756c621c",
+      "state": "24ccc808",
       "events": "ef4284e4",
       "rng": {
-        "draws": 6196,
-        "digest": "3b79969a"
+        "draws": 6183,
+        "digest": "fa0d646a"
       },
       "label": "final",
       "players": [
@@ -10670,7 +10652,7 @@
           "companionUpgrades": {},
           "counters": {
             "damageDealt": 11076,
-            "damageTaken": 17814,
+            "damageTaken": 20032,
             "kills": 3,
             "xpGained": 249
           },
@@ -11517,11 +11499,11 @@
           },
           "level": 20,
           "loot": {
-            "copper": 165368,
+            "copper": 143581,
             "items": [
               {
                 "count": 1,
-                "itemId": "bonewrought_greatsword"
+                "itemId": "stormcallers_crown"
               },
               {
                 "count": 1,
@@ -11533,7 +11515,7 @@
               },
               {
                 "count": 1,
-                "itemId": "stormcallers_spaulders"
+                "itemId": "crownforged_warspaulders"
               },
               {
                 "count": 1,

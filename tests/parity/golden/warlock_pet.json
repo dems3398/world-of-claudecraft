@@ -252,8 +252,8 @@
       "state": "a23f102c",
       "events": "22755a5f",
       "rng": {
-        "draws": 1873,
-        "digest": "4f50f6d2"
+        "draws": 1874,
+        "digest": "e81b103e"
       }
     },
     {
@@ -263,8 +263,8 @@
       "state": "ab8f919a",
       "events": "741638a5",
       "rng": {
-        "draws": 1873,
-        "digest": "4f50f6d2"
+        "draws": 1874,
+        "digest": "e81b103e"
       },
       "label": "pet-taunt",
       "players": [

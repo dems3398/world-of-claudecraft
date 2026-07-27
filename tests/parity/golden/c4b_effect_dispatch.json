@@ -1181,8 +1181,8 @@
       "state": "7d880ce5",
       "events": "741638a5",
       "rng": {
-        "draws": 730,
-        "digest": "158b339d"
+        "draws": 729,
+        "digest": "8b3676f5"
       }
     },
     {
@@ -1192,8 +1192,8 @@
       "state": "0dda1710",
       "events": "741638a5",
       "rng": {
-        "draws": 790,
-        "digest": "da82bd72"
+        "draws": 789,
+        "digest": "a8a65123"
       }
     },
     {
@@ -1203,8 +1203,8 @@
       "state": "f9f94b2c",
       "events": "741638a5",
       "rng": {
-        "draws": 837,
-        "digest": "20e348af"
+        "draws": 836,
+        "digest": "9cc34ad0"
       }
     },
     {
