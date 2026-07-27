@@ -28,6 +28,7 @@ import { isLitanyModuleId, litanyModuleLosColliders } from './delve_litany_layou
 import {
   ARENA_LAYOUT,
   CRYPT_LAYOUT,
+  DAWNHOLD_LAYOUT,
   DROWNED_COURT_LAYOUT,
   LASTKEEP_LAYOUT,
   layoutColliders,
@@ -476,6 +477,9 @@ const NYTHRAXIS_COLLIDERS: Collider[] = layoutColliders(NYTHRAXIS_LAYOUT);
 // exactly like the rift citadel floors (layoutColliders routes through
 // authoredColliders).
 const LASTKEEP_COLLIDERS: Collider[] = layoutColliders(LASTKEEP_LAYOUT);
+// Dawnhold Castle: the Evergarden garden palace, same authored room-graph
+// derivation as The Last Keep (walls minus doorways plus decor footprints).
+const DAWNHOLD_COLLIDERS: Collider[] = layoutColliders(DAWNHOLD_LAYOUT);
 
 // Orkadia is an OPEN FIELD, not a room kit: a perimeter enclosure (plain obbs
 // that pull the chase cam in like interior walls, so players cannot leave the
@@ -535,6 +539,7 @@ const INTERIOR_COLLIDERS: Record<string, Collider[]> = {
   orkadia: ORKADIA_COLLIDERS,
   wildheart: WILDHEART_COLLIDERS,
   lastkeep: LASTKEEP_COLLIDERS,
+  dawnhold: DAWNHOLD_COLLIDERS,
 };
 
 // ---------------------------------------------------------------------------

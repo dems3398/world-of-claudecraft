@@ -567,6 +567,7 @@ const DUNGEON_IDS = [
   'orkadia',
   'wildheart_basin',
   'the_last_keep',
+  'dawnhold_castle',
 ] as const;
 const DELVE_IDS = ['collapsed_reliquary', 'drowned_litany'] as const;
 // Ravenpost authored letters (src/sim/content/letters.ts): the welcome letter

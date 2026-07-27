@@ -14,7 +14,7 @@
     {
       "tick": 0,
       "time": 0,
-      "nextId": 833,
+      "nextId": 834,
       "state": "5bc471b0",
       "events": "741638a5",
       "rng": {
@@ -28,9 +28,9 @@
     {
       "tick": 10,
       "time": 0.5,
-      "nextId": 837,
-      "state": "ed21bd37",
-      "events": "64f8ba9c",
+      "nextId": 838,
+      "state": "d2ed7f8e",
+      "events": "463a9671",
       "rng": {
         "draws": 0,
         "digest": "811c9dc5"
@@ -39,9 +39,9 @@
     {
       "tick": 20,
       "time": 1,
-      "nextId": 837,
-      "state": "dea6e222",
-      "events": "135b0c3d",
+      "nextId": 838,
+      "state": "69fccd37",
+      "events": "a95b1329",
       "rng": {
         "draws": 0,
         "digest": "811c9dc5"
@@ -50,9 +50,9 @@
     {
       "tick": 30,
       "time": 1.5,
-      "nextId": 837,
-      "state": "21f3548a",
-      "events": "e2a264cd",
+      "nextId": 838,
+      "state": "a6bad5c3",
+      "events": "49ab0421",
       "rng": {
         "draws": 0,
         "digest": "811c9dc5"
@@ -61,8 +61,8 @@
     {
       "tick": 40,
       "time": 2,
-      "nextId": 837,
-      "state": "4583a96d",
+      "nextId": 838,
+      "state": "f2d85838",
       "events": "741638a5",
       "rng": {
         "draws": 0,
@@ -72,9 +72,9 @@
     {
       "tick": 50,
       "time": 2.5,
-      "nextId": 837,
-      "state": "f538ea2f",
-      "events": "ba93405d",
+      "nextId": 838,
+      "state": "97b278e2",
+      "events": "136ee551",
       "rng": {
         "draws": 58,
         "digest": "93f6b870"
@@ -83,8 +83,8 @@
     {
       "tick": 60,
       "time": 3,
-      "nextId": 837,
-      "state": "31658dc4",
+      "nextId": 838,
+      "state": "b0f61585",
       "events": "741638a5",
       "rng": {
         "draws": 121,
@@ -94,9 +94,9 @@
     {
       "tick": 70,
       "time": 3.5,
-      "nextId": 837,
-      "state": "cedf7700",
-      "events": "e9767835",
+      "nextId": 838,
+      "state": "a1ef442d",
+      "events": "93bc76f9",
       "rng": {
         "draws": 205,
         "digest": "b5568c86"
@@ -105,8 +105,8 @@
     {
       "tick": 80,
       "time": 4,
-      "nextId": 837,
-      "state": "7e1a6f5b",
+      "nextId": 838,
+      "state": "822ab94a",
       "events": "741638a5",
       "rng": {
         "draws": 296,
@@ -116,9 +116,9 @@
     {
       "tick": 90,
       "time": 4.5,
-      "nextId": 837,
-      "state": "b740e45d",
-      "events": "f82c650d",
+      "nextId": 838,
+      "state": "a3c89c4c",
+      "events": "bba13f69",
       "rng": {
         "draws": 380,
         "digest": "69aa3af0"
@@ -127,8 +127,8 @@
     {
       "tick": 100,
       "time": 5,
-      "nextId": 837,
-      "state": "0d0e1b02",
+      "nextId": 838,
+      "state": "aba3e407",
       "events": "741638a5",
       "rng": {
         "draws": 476,
@@ -138,9 +138,9 @@
     {
       "tick": 110,
       "time": 5.5,
-      "nextId": 837,
-      "state": "66ac00ce",
-      "events": "6cf64437",
+      "nextId": 838,
+      "state": "18534ee3",
+      "events": "24160a7f",
       "rng": {
         "draws": 579,
         "digest": "af154946"
@@ -149,8 +149,8 @@
     {
       "tick": 120,
       "time": 6,
-      "nextId": 837,
-      "state": "26b901b9",
+      "nextId": 838,
+      "state": "1ef5007c",
       "events": "741638a5",
       "rng": {
         "draws": 688,
@@ -160,8 +160,8 @@
     {
       "tick": 130,
       "time": 6.5,
-      "nextId": 837,
-      "state": "b5e68e73",
+      "nextId": 838,
+      "state": "4b9582e2",
       "events": "741638a5",
       "rng": {
         "draws": 804,
@@ -171,8 +171,8 @@
     {
       "tick": 140,
       "time": 7,
-      "nextId": 837,
-      "state": "e3ba8668",
+      "nextId": 838,
+      "state": "555f1bb5",
       "events": "741638a5",
       "rng": {
         "draws": 933,
@@ -182,8 +182,8 @@
     {
       "tick": 150,
       "time": 7.5,
-      "nextId": 837,
-      "state": "0ca32cd8",
+      "nextId": 838,
+      "state": "3d4b53a9",
       "events": "741638a5",
       "rng": {
         "draws": 1059,
@@ -193,8 +193,8 @@
     {
       "tick": 160,
       "time": 8,
-      "nextId": 837,
-      "state": "a17dc70b",
+      "nextId": 838,
+      "state": "bcf4d11e",
       "events": "741638a5",
       "rng": {
         "draws": 1184,
@@ -204,8 +204,8 @@
     {
       "tick": 170,
       "time": 8.5,
-      "nextId": 837,
-      "state": "773bebd9",
+      "nextId": 838,
+      "state": "9c3ebc1c",
       "events": "741638a5",
       "rng": {
         "draws": 1309,
@@ -215,8 +215,8 @@
     {
       "tick": 180,
       "time": 9,
-      "nextId": 837,
-      "state": "5c7b0f7e",
+      "nextId": 838,
+      "state": "e69482d7",
       "events": "741638a5",
       "rng": {
         "draws": 1427,
@@ -226,8 +226,8 @@
     {
       "tick": 190,
       "time": 9.5,
-      "nextId": 837,
-      "state": "5b5dcfee",
+      "nextId": 838,
+      "state": "0d335283",
       "events": "741638a5",
       "rng": {
         "draws": 1548,
@@ -237,8 +237,8 @@
     {
       "tick": 200,
       "time": 10,
-      "nextId": 837,
-      "state": "7496d1c1",
+      "nextId": 838,
+      "state": "13ba9158",
       "events": "741638a5",
       "rng": {
         "draws": 1685,
@@ -248,8 +248,8 @@
     {
       "tick": 210,
       "time": 10.5,
-      "nextId": 837,
-      "state": "e9b9e5b8",
+      "nextId": 838,
+      "state": "1eab2091",
       "events": "741638a5",
       "rng": {
         "draws": 1762,
@@ -259,8 +259,8 @@
     {
       "tick": 220,
       "time": 11,
-      "nextId": 837,
-      "state": "4143ba2f",
+      "nextId": 838,
+      "state": "5816f396",
       "events": "741638a5",
       "rng": {
         "draws": 1835,
@@ -270,8 +270,8 @@
     {
       "tick": 230,
       "time": 11.5,
-      "nextId": 837,
-      "state": "5ceb280f",
+      "nextId": 838,
+      "state": "282c256a",
       "events": "741638a5",
       "rng": {
         "draws": 1915,
@@ -281,8 +281,8 @@
     {
       "tick": 240,
       "time": 12,
-      "nextId": 837,
-      "state": "e6448f1c",
+      "nextId": 838,
+      "state": "a45bfbbd",
       "events": "741638a5",
       "rng": {
         "draws": 1973,
@@ -292,8 +292,8 @@
     {
       "tick": 250,
       "time": 12.5,
-      "nextId": 837,
-      "state": "5eb2cb76",
+      "nextId": 838,
+      "state": "b6aad0af",
       "events": "741638a5",
       "rng": {
         "draws": 2040,
@@ -303,8 +303,8 @@
     {
       "tick": 260,
       "time": 13,
-      "nextId": 837,
-      "state": "e08889b1",
+      "nextId": 838,
+      "state": "e19a6054",
       "events": "741638a5",
       "rng": {
         "draws": 2135,
@@ -314,9 +314,9 @@
     {
       "tick": 270,
       "time": 13.5,
-      "nextId": 837,
-      "state": "2f309291",
-      "events": "c469c9d9",
+      "nextId": 838,
+      "state": "c6c8a8c0",
+      "events": "07a62f7d",
       "rng": {
         "draws": 2242,
         "digest": "c853d996"
@@ -325,8 +325,8 @@
     {
       "tick": 280,
       "time": 14,
-      "nextId": 837,
-      "state": "75b6f436",
+      "nextId": 838,
+      "state": "7a26521b",
       "events": "741638a5",
       "rng": {
         "draws": 2321,
@@ -336,8 +336,8 @@
     {
       "tick": 290,
       "time": 14.5,
-      "nextId": 837,
-      "state": "ad1bd728",
+      "nextId": 838,
+      "state": "30fa98a5",
       "events": "741638a5",
       "rng": {
         "draws": 2418,
@@ -347,8 +347,8 @@
     {
       "tick": 300,
       "time": 15,
-      "nextId": 837,
-      "state": "6d422b13",
+      "nextId": 838,
+      "state": "81ca22a2",
       "events": "741638a5",
       "rng": {
         "draws": 2507,
@@ -358,8 +358,8 @@
     {
       "tick": 310,
       "time": 15.5,
-      "nextId": 837,
-      "state": "c848b35b",
+      "nextId": 838,
+      "state": "f0438f9e",
       "events": "741638a5",
       "rng": {
         "draws": 2605,
@@ -369,8 +369,8 @@
     {
       "tick": 320,
       "time": 16,
-      "nextId": 837,
-      "state": "67969810",
+      "nextId": 838,
+      "state": "4813f039",
       "events": "741638a5",
       "rng": {
         "draws": 2706,
@@ -380,8 +380,8 @@
     {
       "tick": 330,
       "time": 16.5,
-      "nextId": 837,
-      "state": "6b6c57d2",
+      "nextId": 838,
+      "state": "6b41d767",
       "events": "741638a5",
       "rng": {
         "draws": 2818,
@@ -391,8 +391,8 @@
     {
       "tick": 340,
       "time": 17,
-      "nextId": 837,
-      "state": "38303e6d",
+      "nextId": 838,
+      "state": "09f3c8fc",
       "events": "741638a5",
       "rng": {
         "draws": 2912,
@@ -402,8 +402,8 @@
     {
       "tick": 350,
       "time": 17.5,
-      "nextId": 837,
-      "state": "b731bfc5",
+      "nextId": 838,
+      "state": "3ba12c78",
       "events": "741638a5",
       "rng": {
         "draws": 3007,
@@ -413,8 +413,8 @@
     {
       "tick": 360,
       "time": 18,
-      "nextId": 837,
-      "state": "9fdaf98a",
+      "nextId": 838,
+      "state": "884937c3",
       "events": "741638a5",
       "rng": {
         "draws": 3095,
@@ -424,8 +424,8 @@
     {
       "tick": 370,
       "time": 18.5,
-      "nextId": 837,
-      "state": "448b73c4",
+      "nextId": 838,
+      "state": "2a677f15",
       "events": "741638a5",
       "rng": {
         "draws": 3176,
@@ -435,8 +435,8 @@
     {
       "tick": 380,
       "time": 19,
-      "nextId": 837,
-      "state": "bad39247",
+      "nextId": 838,
+      "state": "f33951aa",
       "events": "741638a5",
       "rng": {
         "draws": 3269,
@@ -446,8 +446,8 @@
     {
       "tick": 390,
       "time": 19.5,
-      "nextId": 837,
-      "state": "07962f87",
+      "nextId": 838,
+      "state": "6f7d5106",
       "events": "741638a5",
       "rng": {
         "draws": 3343,
@@ -457,8 +457,8 @@
     {
       "tick": 400,
       "time": 20,
-      "nextId": 837,
-      "state": "7384ba44",
+      "nextId": 838,
+      "state": "ab4e2f99",
       "events": "741638a5",
       "rng": {
         "draws": 3453,
@@ -468,8 +468,8 @@
     {
       "tick": 410,
       "time": 20.5,
-      "nextId": 837,
-      "state": "b01eb6d3",
+      "nextId": 838,
+      "state": "39fd78aa",
       "events": "741638a5",
       "rng": {
         "draws": 3535,
@@ -479,8 +479,8 @@
     {
       "tick": 420,
       "time": 21,
-      "nextId": 837,
-      "state": "1ece7518",
+      "nextId": 838,
+      "state": "8cf721d1",
       "events": "741638a5",
       "rng": {
         "draws": 3623,
@@ -490,9 +490,9 @@
     {
       "tick": 430,
       "time": 21.5,
-      "nextId": 837,
-      "state": "b95b2fc5",
-      "events": "fd9ab6ab",
+      "nextId": 838,
+      "state": "17087b08",
+      "events": "3a62ef67",
       "rng": {
         "draws": 3701,
         "digest": "f161c6b3"
@@ -501,9 +501,9 @@
     {
       "tick": 440,
       "time": 22,
-      "nextId": 837,
-      "state": "eed80559",
-      "events": "fd9ab6ab",
+      "nextId": 838,
+      "state": "98922e54",
+      "events": "3a62ef67",
       "rng": {
         "draws": 3785,
         "digest": "4a794ec0"
@@ -512,9 +512,9 @@
     {
       "tick": 450,
       "time": 22.5,
-      "nextId": 837,
-      "state": "ac6b7fb7",
-      "events": "ca14abbb",
+      "nextId": 838,
+      "state": "82350f1a",
+      "events": "d64c5d5e",
       "rng": {
         "draws": 3886,
         "digest": "268778c3"
@@ -523,9 +523,9 @@
     {
       "tick": 460,
       "time": 23,
-      "nextId": 837,
-      "state": "2df13525",
-      "events": "fd9ab6ab",
+      "nextId": 838,
+      "state": "d23b84b4",
+      "events": "3a62ef67",
       "rng": {
         "draws": 3961,
         "digest": "04bfcf05"
@@ -534,9 +534,9 @@
     {
       "tick": 470,
       "time": 23.5,
-      "nextId": 837,
-      "state": "050cd9cf",
-      "events": "ecaef0e7",
+      "nextId": 838,
+      "state": "6b495358",
+      "events": "cf18116e",
       "rng": {
         "draws": 4051,
         "digest": "3f49dee0"
@@ -545,9 +545,9 @@
     {
       "tick": 480,
       "time": 24,
-      "nextId": 837,
-      "state": "00021fb8",
-      "events": "6970927f",
+      "nextId": 838,
+      "state": "93d08933",
+      "events": "e284b902",
       "rng": {
         "draws": 4145,
         "digest": "e9027cf0"
@@ -556,9 +556,9 @@
     {
       "tick": 490,
       "time": 24.5,
-      "nextId": 837,
-      "state": "932561d3",
-      "events": "aec24919",
+      "nextId": 838,
+      "state": "a8278799",
+      "events": "bfc92ad6",
       "rng": {
         "draws": 4222,
         "digest": "d7e78fc5"
@@ -567,9 +567,9 @@
     {
       "tick": 500,
       "time": 25,
-      "nextId": 837,
-      "state": "a17c4bfb",
-      "events": "1a000388",
+      "nextId": 838,
+      "state": "eb5054bd",
+      "events": "120095c8",
       "rng": {
         "draws": 4326,
         "digest": "3b4f1323"
@@ -578,9 +578,9 @@
     {
       "tick": 510,
       "time": 25.5,
-      "nextId": 837,
-      "state": "e7126e28",
-      "events": "1a000388",
+      "nextId": 838,
+      "state": "63459bc6",
+      "events": "120095c8",
       "rng": {
         "draws": 4423,
         "digest": "7ea613f9"
@@ -589,9 +589,9 @@
     {
       "tick": 520,
       "time": 26,
-      "nextId": 837,
-      "state": "745ec216",
-      "events": "1a000388",
+      "nextId": 838,
+      "state": "6b5efa34",
+      "events": "120095c8",
       "rng": {
         "draws": 4517,
         "digest": "5f2345e7"
@@ -600,9 +600,9 @@
     {
       "tick": 530,
       "time": 26.5,
-      "nextId": 837,
-      "state": "1c7cd02f",
-      "events": "ec5d7db5",
+      "nextId": 838,
+      "state": "feb04b41",
+      "events": "3eb38744",
       "rng": {
         "draws": 4596,
         "digest": "70cdcc1b"
@@ -611,9 +611,9 @@
     {
       "tick": 540,
       "time": 27,
-      "nextId": 837,
-      "state": "eea0d488",
-      "events": "8a74a308",
+      "nextId": 838,
+      "state": "6b1417e6",
+      "events": "0e7c7d3d",
       "rng": {
         "draws": 4681,
         "digest": "1d15c7fd"
@@ -622,9 +622,9 @@
     {
       "tick": 550,
       "time": 27.5,
-      "nextId": 837,
-      "state": "b933887a",
-      "events": "f46b91cc",
+      "nextId": 838,
+      "state": "43111a0d",
+      "events": "abc66c3d",
       "rng": {
         "draws": 4772,
         "digest": "bc259177"
@@ -633,9 +633,9 @@
     {
       "tick": 560,
       "time": 28,
-      "nextId": 837,
-      "state": "8019b28d",
-      "events": "fd9ab6ab",
+      "nextId": 838,
+      "state": "d4dcfcb2",
+      "events": "3a62ef67",
       "rng": {
         "draws": 4840,
         "digest": "b2b623d6"
@@ -644,9 +644,9 @@
     {
       "tick": 570,
       "time": 28.5,
-      "nextId": 837,
-      "state": "1968548d",
-      "events": "fd9ab6ab",
+      "nextId": 838,
+      "state": "e6d94ee4",
+      "events": "3a62ef67",
       "rng": {
         "draws": 4936,
         "digest": "dc8f275b"
@@ -655,8 +655,8 @@
     {
       "tick": 573,
       "time": 28.65,
-      "nextId": 837,
-      "state": "657ab8f2",
+      "nextId": 838,
+      "state": "3ad6ded3",
       "events": "741638a5",
       "rng": {
         "draws": 4953,
@@ -708,7 +708,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 833,
+          "entityId": 834,
           "equipment": {
             "chest": "recruit_tunic",
             "mainhand": "worn_sword",
@@ -778,7 +778,7 @@
           },
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 834,
+          "entityId": 835,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -849,7 +849,7 @@
           },
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 835,
+          "entityId": 836,
           "equipment": {
             "chest": "footpad_jerkin",
             "mainhand": "rusty_dagger",
@@ -916,7 +916,7 @@
           },
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 836,
+          "entityId": 837,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -970,7 +970,7 @@
               "name": "Battle Stance",
               "remaining": 3598.8,
               "school": "physical",
-              "sourceId": 833
+              "sourceId": 834
             }
           ],
           "blockChance": 0.05,
@@ -982,7 +982,7 @@
           "dodgeChance": 0.0695,
           "fiveSecondRule": 127.65,
           "hp": 767,
-          "id": 833,
+          "id": 834,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -1030,7 +1030,7 @@
           "dodgeChance": 0.056,
           "fiveSecondRule": 127.65,
           "hp": 271,
-          "id": 834,
+          "id": 835,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -1080,7 +1080,7 @@
           "facing": 3.141593,
           "fiveSecondRule": 127.65,
           "hp": 448,
-          "id": 835,
+          "id": 836,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -1137,7 +1137,7 @@
           "facing": 3.141593,
           "fiveSecondRule": 127.65,
           "hp": 325,
-          "id": 836,
+          "id": 837,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",

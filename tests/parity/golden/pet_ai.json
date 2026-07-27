@@ -16,8 +16,8 @@
     {
       "tick": 0,
       "time": 0,
-      "nextId": 834,
-      "state": "c755e9bf",
+      "nextId": 835,
+      "state": "d449d847",
       "events": "741638a5",
       "rng": {
         "draws": 0,
@@ -55,7 +55,7 @@
           },
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 829,
+          "entityId": 830,
           "equipment": {
             "chest": "footpad_jerkin",
             "mainhand": "rusty_hatchet"
@@ -95,7 +95,7 @@
           "fallStartY": 1.5,
           "fiveSecondRule": 99,
           "hp": 69,
-          "id": 829,
+          "id": 830,
           "kind": "player",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -140,9 +140,9 @@
     {
       "tick": 20,
       "time": 1,
-      "nextId": 838,
-      "state": "4211f072",
-      "events": "0336c2f6",
+      "nextId": 839,
+      "state": "8cd3ca6c",
+      "events": "49f3261a",
       "rng": {
         "draws": 16,
         "digest": "9a1a8688"
@@ -151,8 +151,8 @@
     {
       "tick": 40,
       "time": 2,
-      "nextId": 838,
-      "state": "4c733364",
+      "nextId": 839,
+      "state": "62e9d280",
       "events": "741638a5",
       "rng": {
         "draws": 16,
@@ -162,9 +162,9 @@
     {
       "tick": 60,
       "time": 3,
-      "nextId": 838,
-      "state": "8cb006ad",
-      "events": "bd8b1e8a",
+      "nextId": 839,
+      "state": "07bf4d37",
+      "events": "e0f1340a",
       "rng": {
         "draws": 184,
         "digest": "6cedeb65"
@@ -173,8 +173,8 @@
     {
       "tick": 80,
       "time": 4,
-      "nextId": 838,
-      "state": "f84facce",
+      "nextId": 839,
+      "state": "0e27ea5f",
       "events": "741638a5",
       "rng": {
         "draws": 351,
@@ -184,9 +184,9 @@
     {
       "tick": 100,
       "time": 5,
-      "nextId": 838,
-      "state": "76011b5c",
-      "events": "e891943e",
+      "nextId": 839,
+      "state": "3b5319f5",
+      "events": "4882d826",
       "rng": {
         "draws": 559,
         "digest": "664572b7"
@@ -195,8 +195,8 @@
     {
       "tick": 120,
       "time": 6,
-      "nextId": 838,
-      "state": "2afceb21",
+      "nextId": 839,
+      "state": "efe99e60",
       "events": "741638a5",
       "rng": {
         "draws": 751,
@@ -206,8 +206,8 @@
     {
       "tick": 120,
       "time": 6,
-      "nextId": 838,
-      "state": "dac2b724",
+      "nextId": 839,
+      "state": "353ae97b",
       "events": "741638a5",
       "rng": {
         "draws": 751,
@@ -263,7 +263,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 829,
+          "entityId": 830,
           "equipment": {
             "chest": "footpad_jerkin",
             "mainhand": "rusty_hatchet"
@@ -306,7 +306,7 @@
           "fallStartY": 2.44792,
           "fiveSecondRule": 105,
           "hp": 50000,
-          "id": 829,
+          "id": 830,
           "inCombat": true,
           "kind": "player",
           "level": 12,
@@ -340,7 +340,7 @@
             "sta": 41,
             "str": 25
           },
-          "targetId": 837,
+          "targetId": 838,
           "templateId": "hunter",
           "weapon": {
             "max": 5,
@@ -359,7 +359,7 @@
           "fallStartY": 7.280921,
           "fiveSecondRule": 99,
           "hp": 134,
-          "id": 834,
+          "id": 835,
           "inCombat": true,
           "kind": "mob",
           "level": 12,
@@ -368,7 +368,7 @@
           "moveSpeed": 5.2,
           "onGround": true,
           "overpowerUntil": -1,
-          "ownerId": 829,
+          "ownerId": 830,
           "petMode": "passive",
           "pos": {
             "x": 2,
@@ -393,7 +393,7 @@
           }
         },
         {
-          "aggroTargetId": 834,
+          "aggroTargetId": 835,
           "aiState": "attack",
           "combatTimer": 1.05,
           "comboUntil": -1,
@@ -405,7 +405,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 49946,
-          "id": 835,
+          "id": 836,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -435,11 +435,11 @@
             "armor": 70
           },
           "swingTimer": 0.95,
-          "tappedById": 829,
+          "tappedById": 830,
           "templateId": "forest_wolf",
           "threat": [
             [
-              834,
+              835,
               55
             ]
           ],
@@ -466,7 +466,7 @@
           "fallStartY": 7.280921,
           "fiveSecondRule": 99,
           "hp": 351,
-          "id": 836,
+          "id": 837,
           "inCombat": true,
           "kind": "mob",
           "level": 12,
@@ -475,7 +475,7 @@
           "moveSpeed": 5,
           "onGround": true,
           "overpowerUntil": -1,
-          "ownerId": 829,
+          "ownerId": 830,
           "petAutoTaunt": true,
           "petMode": "passive",
           "petTauntTimer": 4.4,
@@ -502,7 +502,7 @@
           }
         },
         {
-          "aggroTargetId": 836,
+          "aggroTargetId": 837,
           "aiState": "attack",
           "combatTimer": 1.6,
           "comboUntil": -1,
@@ -515,7 +515,7 @@
           "forcedTargetTimer": -0.05,
           "hostile": true,
           "hp": 49942,
-          "id": 837,
+          "id": 838,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -545,16 +545,16 @@
             "armor": 70
           },
           "swingTimer": 0.4,
-          "tappedById": 829,
-          "targetId": 829,
+          "tappedById": 830,
+          "targetId": 830,
           "templateId": "forest_wolf",
           "threat": [
             [
-              829,
+              830,
               20
             ],
             [
-              836,
+              837,
               58
             ]
           ],
@@ -569,8 +569,8 @@
     {
       "tick": 140,
       "time": 7,
-      "nextId": 838,
-      "state": "8b136e38",
+      "nextId": 839,
+      "state": "5985c105",
       "events": "741638a5",
       "rng": {
         "draws": 968,
@@ -580,8 +580,8 @@
     {
       "tick": 160,
       "time": 8,
-      "nextId": 838,
-      "state": "54d3e788",
+      "nextId": 839,
+      "state": "b61ee761",
       "events": "741638a5",
       "rng": {
         "draws": 1201,
@@ -591,8 +591,8 @@
     {
       "tick": 180,
       "time": 9,
-      "nextId": 838,
-      "state": "1d16568b",
+      "nextId": 839,
+      "state": "53f356ee",
       "events": "741638a5",
       "rng": {
         "draws": 1469,
@@ -602,8 +602,8 @@
     {
       "tick": 180,
       "time": 9,
-      "nextId": 838,
-      "state": "1d16568b",
+      "nextId": 839,
+      "state": "53f356ee",
       "events": "741638a5",
       "rng": {
         "draws": 1469,
@@ -659,7 +659,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 829,
+          "entityId": 830,
           "equipment": {
             "chest": "footpad_jerkin",
             "mainhand": "rusty_hatchet"
@@ -702,7 +702,7 @@
           "fallStartY": 2.44792,
           "fiveSecondRule": 108,
           "hp": 50000,
-          "id": 829,
+          "id": 830,
           "kind": "player",
           "level": 12,
           "lootFfaTimer": "Infinity",
@@ -735,7 +735,7 @@
             "sta": 41,
             "str": 25
           },
-          "targetId": 837,
+          "targetId": 838,
           "templateId": "hunter",
           "weapon": {
             "max": 5,
@@ -754,7 +754,7 @@
           "fallStartY": 7.280921,
           "fiveSecondRule": 99,
           "hp": 137,
-          "id": 834,
+          "id": 835,
           "kind": "mob",
           "level": 12,
           "lootFfaTimer": "Infinity",
@@ -762,7 +762,7 @@
           "moveSpeed": 5.2,
           "onGround": true,
           "overpowerUntil": -1,
-          "ownerId": 829,
+          "ownerId": 830,
           "petMode": "passive",
           "pos": {
             "x": 21.635,
@@ -798,7 +798,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 49946,
-          "id": 835,
+          "id": 836,
           "inCombat": true,
           "kind": "mob",
           "level": 8,
@@ -823,7 +823,7 @@
             "armor": 70
           },
           "swingTimer": 0.95,
-          "tappedById": 829,
+          "tappedById": 830,
           "templateId": "forest_wolf",
           "wanderTarget": {
             "x": 11.858289,
@@ -848,7 +848,7 @@
           "fallStartY": 7.280921,
           "fiveSecondRule": 99,
           "hp": 359,
-          "id": 836,
+          "id": 837,
           "kind": "mob",
           "level": 12,
           "lootFfaTimer": "Infinity",
@@ -856,7 +856,7 @@
           "moveSpeed": 5,
           "onGround": true,
           "overpowerUntil": -1,
-          "ownerId": 829,
+          "ownerId": 830,
           "petAutoTaunt": true,
           "petMode": "passive",
           "petPath": [
@@ -900,7 +900,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 49942,
-          "id": 837,
+          "id": 838,
           "inCombat": true,
           "kind": "mob",
           "level": 8,
@@ -925,8 +925,8 @@
             "armor": 70
           },
           "swingTimer": 0.4,
-          "tappedById": 829,
-          "targetId": 829,
+          "tappedById": 830,
+          "targetId": 830,
           "templateId": "forest_wolf",
           "weapon": {
             "max": 18,

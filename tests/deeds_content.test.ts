@@ -56,9 +56,9 @@ const PREFIX_CATEGORY: Record<string, DeedCategory> = {
 };
 
 describe('audited launch totals (literals: update deliberately with the catalog)', () => {
-  it('ships exactly 223 deeds worth 2750 total Renown', () => {
-    expect(DEED_ORDER.length).toBe(223);
-    expect(ALL.reduce((sum, d) => sum + d.renown, 0)).toBe(2750);
+  it('ships exactly 225 deeds worth 2760 total Renown', () => {
+    expect(DEED_ORDER.length).toBe(225);
+    expect(ALL.reduce((sum, d) => sum + d.renown, 0)).toBe(2760);
   });
 
   it('ships the audited per-category counts', () => {
@@ -73,7 +73,7 @@ describe('audited launch totals (literals: update deliberately with the catalog)
       collection: 28,
       pvp: 28,
       social: 18,
-      exploration: 9,
+      exploration: 11,
       feat: 3,
       hidden: 9,
     });
@@ -124,6 +124,11 @@ describe('audited launch totals (literals: update deliberately with the catalog)
       'dgn_orkadia_heroic',
       'dgn_wildheart_basin',
       'dgn_wildheart_basin_heroic',
+      // The walk-in castle visit pair appends last: the Last Keep's deed
+      // retro-fixes its shipped-without-deeds gap, Dawnhold's lands with
+      // its castle (both keyed on the enterDungeon markVisited emit).
+      'exp_the_last_keep',
+      'exp_dawnhold_castle',
     ]);
     expect(DEEDS.dgn_orkadia.renown).toBe(10);
     expect(DEEDS.dgn_orkadia_heroic.renown).toBe(10);
@@ -184,6 +189,19 @@ describe('audited launch totals (literals: update deliberately with the catalog)
       kind: 'visit',
       markId: 'fish:mirefen_marsh',
     });
+    // The castle visit pair: routine renown-5 walk-ins, no reward beyond it.
+    expect(DEEDS.exp_the_last_keep.renown).toBe(5);
+    expect(DEEDS.exp_the_last_keep.trigger).toEqual({
+      kind: 'visit',
+      markId: 'dungeon:the_last_keep',
+    });
+    expect(DEEDS.exp_the_last_keep.reward).toBeUndefined();
+    expect(DEEDS.exp_dawnhold_castle.renown).toBe(5);
+    expect(DEEDS.exp_dawnhold_castle.trigger).toEqual({
+      kind: 'visit',
+      markId: 'dungeon:dawnhold_castle',
+    });
+    expect(DEEDS.exp_dawnhold_castle.reward).toBeUndefined();
   });
 
   it('pins the professions additions: renown and trigger literals', () => {
@@ -338,7 +356,10 @@ describe('frozen trigger + renown catalog (design rule 9: never retro-edit a tri
   // Re-baselined at the release/v0.30.0 base merge: the catalog appends the
   // Orkadia and Wildheart Basin dungeon deed pairs (4 new deeds); no shipped
   // trigger or renown changed.
-  const FROZEN_CATALOG_SHA256 = '225ebed7ddee51df2910226f9b4f5ffb0ac689151369d8c681502c917d7f90a5';
+  // Re-baselined for the walk-in castles: the catalog appends the
+  // exp_the_last_keep / exp_dawnhold_castle visit pair (2 new deeds); no
+  // shipped trigger or renown changed.
+  const FROZEN_CATALOG_SHA256 = 'ba81d5e4e70fe024a0f5d9516e52f2952c7fed778c10251355a164696890e088';
 
   it('every shipped deed keeps its trigger and renown unchanged', () => {
     const canonical = JSON.stringify(
@@ -475,12 +496,12 @@ describe('table shape', () => {
   it('DEED_ORDER holds the append-only authored order (first and last pinned)', () => {
     // DEED_ORDER derives from the table keys, so covering DEEDS is inherent;
     // what CAN drift is the authored order itself. Pin the endpoints as
-    // literals: prog_first_steps opens the catalog and soc_salvage_50
+    // literals: prog_first_steps opens the catalog and exp_dawnhold_castle
     // closes the tail, and either moving would signal a reorder
     // (forbidden: the order is an append-only determinism contract; new
     // deeds append). hid_codfather's index is pinned in the refresh test.
     expect(DEED_ORDER[0]).toBe('prog_first_steps');
-    expect(DEED_ORDER[DEED_ORDER.length - 1]).toBe('dgn_wildheart_basin_heroic');
+    expect(DEED_ORDER[DEED_ORDER.length - 1]).toBe('exp_dawnhold_castle');
   });
 
   it('every entry key matches its id and its prefix matches its category', () => {
