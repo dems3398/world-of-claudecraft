@@ -14,8 +14,8 @@
     {
       "tick": 0,
       "time": 0,
-      "nextId": 821,
-      "state": "f731810d",
+      "nextId": 822,
+      "state": "2d56961d",
       "events": "741638a5",
       "rng": {
         "draws": 0,
@@ -52,7 +52,7 @@
           },
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 816,
+          "entityId": 817,
           "equipment": {
             "chest": "footpad_jerkin",
             "mainhand": "rusty_dagger",
@@ -90,7 +90,7 @@
           "fallStartY": 1.5,
           "fiveSecondRule": 99,
           "hp": 62,
-          "id": 816,
+          "id": 817,
           "kind": "player",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -142,9 +142,9 @@
     {
       "tick": 0,
       "time": 0,
-      "nextId": 835,
-      "state": "d9357d03",
-      "events": "7db55712",
+      "nextId": 836,
+      "state": "bb0174c5",
+      "events": "af4ee6e5",
       "rng": {
         "draws": 1,
         "digest": "d643a1a5"
@@ -180,7 +180,7 @@
           },
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 816,
+          "entityId": 817,
           "equipment": {
             "chest": "footpad_jerkin",
             "mainhand": "rusty_dagger",
@@ -219,7 +219,7 @@
           "fallStartY": 2.077747,
           "fiveSecondRule": 99,
           "hp": 93,
-          "id": 816,
+          "id": 817,
           "kind": "player",
           "level": 7,
           "lootFfaTimer": "Infinity",
@@ -270,9 +270,9 @@
     {
       "tick": 2,
       "time": 0.1,
-      "nextId": 835,
-      "state": "281de973",
-      "events": "37883e46",
+      "nextId": 836,
+      "state": "3bd5aa17",
+      "events": "7241d806",
       "rng": {
         "draws": 1,
         "digest": "d643a1a5"
@@ -318,7 +318,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 816,
+          "entityId": 817,
           "equipment": {
             "chest": "footpad_jerkin",
             "mainhand": "rusty_dagger",
@@ -358,7 +358,7 @@
           "fallStartY": 2.266438,
           "fiveSecondRule": 99.1,
           "hp": 185,
-          "id": 816,
+          "id": 817,
           "kind": "player",
           "level": 7,
           "lootFfaTimer": "Infinity",
@@ -410,8 +410,8 @@
     {
       "tick": 2,
       "time": 0.1,
-      "nextId": 835,
-      "state": "281de973",
+      "nextId": 836,
+      "state": "3bd5aa17",
       "events": "741638a5",
       "rng": {
         "draws": 1,
@@ -458,7 +458,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 816,
+          "entityId": 817,
           "equipment": {
             "chest": "footpad_jerkin",
             "mainhand": "rusty_dagger",
@@ -498,7 +498,7 @@
           "fallStartY": 2.266438,
           "fiveSecondRule": 99.1,
           "hp": 185,
-          "id": 816,
+          "id": 817,
           "kind": "player",
           "level": 7,
           "lootFfaTimer": "Infinity",

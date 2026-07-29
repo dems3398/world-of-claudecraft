@@ -10,14 +10,14 @@
     "mobSwing affix cascade: rampage stacking buff_ap (warlord_drogmar self-buff)",
     "friendly-pet mobSwing: mob.hostile=false short-circuits every proc (no debuff on its target)"
   ],
-  "draws": 353,
-  "drawDigest": "a646d28d",
+  "draws": 352,
+  "drawDigest": "22aec032",
   "frames": [
     {
       "tick": 0,
       "time": 0,
-      "nextId": 821,
-      "state": "920bd021",
+      "nextId": 822,
+      "state": "c8481176",
       "events": "741638a5",
       "rng": {
         "draws": 0,
@@ -55,7 +55,7 @@
           },
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 816,
+          "entityId": 817,
           "equipment": {
             "chest": "recruit_tunic",
             "mainhand": "worn_sword",
@@ -92,7 +92,7 @@
               "name": "Battle Stance",
               "remaining": 3600,
               "school": "physical",
-              "sourceId": 816
+              "sourceId": 817
             }
           ],
           "blockChance": 0.05,
@@ -105,7 +105,7 @@
           "fallStartY": 1.5,
           "fiveSecondRule": 99,
           "hp": 100,
-          "id": 816,
+          "id": 817,
           "kind": "player",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -149,9 +149,9 @@
     {
       "tick": 20,
       "time": 1,
-      "nextId": 827,
-      "state": "992a774b",
-      "events": "eb06c5b1",
+      "nextId": 828,
+      "state": "d5c3983f",
+      "events": "80dc1e0b",
       "rng": {
         "draws": 58,
         "digest": "508a273f"
@@ -160,9 +160,9 @@
     {
       "tick": 40,
       "time": 2,
-      "nextId": 827,
-      "state": "36a3b6a2",
-      "events": "780d16a8",
+      "nextId": 828,
+      "state": "66f07b2d",
+      "events": "bda6b0a0",
       "rng": {
         "draws": 91,
         "digest": "efa8bc3d"
@@ -171,9 +171,9 @@
     {
       "tick": 60,
       "time": 3,
-      "nextId": 827,
-      "state": "62fe61cb",
-      "events": "483808ea",
+      "nextId": 828,
+      "state": "6879fbb5",
+      "events": "242b0e31",
       "rng": {
         "draws": 313,
         "digest": "082ad4b9"
@@ -182,8 +182,8 @@
     {
       "tick": 60,
       "time": 3,
-      "nextId": 827,
-      "state": "612cf0ad",
+      "nextId": 828,
+      "state": "6b02a613",
       "events": "741638a5",
       "rng": {
         "draws": 313,
@@ -244,7 +244,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 816,
+          "entityId": 817,
           "equipment": {
             "chest": "recruit_tunic",
             "mainhand": "worn_sword",
@@ -283,7 +283,7 @@
               "name": "Battle Stance",
               "remaining": 3597,
               "school": "physical",
-              "sourceId": 816
+              "sourceId": 817
             },
             {
               "duration": 10,
@@ -292,7 +292,7 @@
               "name": "Grave Blight",
               "remaining": 7,
               "school": "shadow",
-              "sourceId": 823,
+              "sourceId": 824,
               "value": 120
             },
             {
@@ -302,7 +302,7 @@
               "name": "Sticky Web",
               "remaining": 0.5,
               "school": "nature",
-              "sourceId": 822
+              "sourceId": 823
             },
             {
               "duration": 1,
@@ -311,7 +311,7 @@
               "name": "Skullthump",
               "remaining": 0.5,
               "school": "physical",
-              "sourceId": 821
+              "sourceId": 822
             },
             {
               "duration": 10,
@@ -320,7 +320,7 @@
               "name": "Spider Venom",
               "remaining": 9.5,
               "school": "nature",
-              "sourceId": 822,
+              "sourceId": 823,
               "tickInterval": 2,
               "tickTimer": 1.5,
               "value": 2
@@ -332,7 +332,7 @@
               "name": "Silencing Shriek",
               "remaining": 3.5,
               "school": "shadow",
-              "sourceId": 823
+              "sourceId": 824
             }
           ],
           "blockChance": 0.05,
@@ -345,7 +345,7 @@
           "fallStartY": 1.353318,
           "fiveSecondRule": 102,
           "hp": 1000000,
-          "id": 816,
+          "id": 817,
           "inCombat": true,
           "kind": "player",
           "level": 16,
@@ -387,7 +387,7 @@
           }
         },
         {
-          "aggroTargetId": 816,
+          "aggroTargetId": 817,
           "aiState": "attack",
           "combatTimer": 0.5,
           "comboUntil": -1,
@@ -399,7 +399,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 200000,
-          "id": 821,
+          "id": 822,
           "inCombat": true,
           "kind": "mob",
           "level": 18,
@@ -424,7 +424,7 @@
             "armor": 306
           },
           "swingTimer": 1.05,
-          "targetId": 816,
+          "targetId": 817,
           "templateId": "mogger_lackey",
           "weapon": {
             "max": 50,
@@ -433,7 +433,7 @@
           }
         },
         {
-          "aggroTargetId": 816,
+          "aggroTargetId": 817,
           "aiState": "attack",
           "combatTimer": 0.5,
           "comboUntil": -1,
@@ -445,7 +445,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 200000,
-          "id": 822,
+          "id": 823,
           "inCombat": true,
           "kind": "mob",
           "level": 18,
@@ -468,7 +468,7 @@
             "armor": 136
           },
           "swingTimer": 0.65,
-          "targetId": 816,
+          "targetId": 817,
           "templateId": "webwood_spider",
           "weapon": {
             "max": 41,
@@ -477,7 +477,7 @@
           }
         },
         {
-          "aggroTargetId": 816,
+          "aggroTargetId": 817,
           "aiState": "attack",
           "combatTimer": 0.5,
           "comboUntil": -1,
@@ -489,7 +489,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 200000,
-          "id": 823,
+          "id": 824,
           "inCombat": true,
           "kind": "mob",
           "level": 18,
@@ -514,7 +514,7 @@
             "armor": 272
           },
           "swingTimer": 1.05,
-          "targetId": 816,
+          "targetId": 817,
           "templateId": "gravecaller_summoner",
           "weapon": {
             "max": 66,
@@ -523,7 +523,7 @@
           }
         },
         {
-          "aggroTargetId": 816,
+          "aggroTargetId": 817,
           "aiState": "attack",
           "auras": [
             {
@@ -533,7 +533,7 @@
               "name": "Mounting Rage",
               "remaining": 9.65,
               "school": "physical",
-              "sourceId": 824,
+              "sourceId": 825,
               "stacks": 4,
               "value": 80
             }
@@ -548,7 +548,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 200000,
-          "id": 824,
+          "id": 825,
           "inCombat": true,
           "kind": "mob",
           "level": 18,
@@ -574,7 +574,7 @@
             "armor": 476
           },
           "swingTimer": 2.3,
-          "targetId": 816,
+          "targetId": 817,
           "templateId": "warlord_drogmar",
           "weapon": {
             "max": 109,
@@ -583,7 +583,7 @@
           }
         },
         {
-          "aggroTargetId": 821,
+          "aggroTargetId": 822,
           "aiState": "idle",
           "combatTimer": 0.5,
           "comboUntil": -1,
@@ -594,7 +594,7 @@
           "fallStartY": 1.359999,
           "fiveSecondRule": 99,
           "hp": 114,
-          "id": 825,
+          "id": 826,
           "inCombat": true,
           "kind": "mob",
           "level": 8,
@@ -603,7 +603,7 @@
           "moveSpeed": 8,
           "onGround": true,
           "overpowerUntil": -1,
-          "ownerId": 816,
+          "ownerId": 817,
           "petMode": "defensive",
           "pos": {
             "x": 3,
@@ -628,7 +628,7 @@
           }
         },
         {
-          "aggroTargetId": 825,
+          "aggroTargetId": 826,
           "aiState": "attack",
           "combatTimer": 0.5,
           "comboUntil": -1,
@@ -640,7 +640,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 199919,
-          "id": 826,
+          "id": 827,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -670,11 +670,11 @@
             "armor": 70
           },
           "swingTimer": 1.25,
-          "tappedById": 816,
+          "tappedById": 817,
           "templateId": "forest_wolf",
           "threat": [
             [
-              825,
+              826,
               82
             ]
           ],
@@ -689,12 +689,12 @@
     {
       "tick": 64,
       "time": 3.2,
-      "nextId": 827,
-      "state": "b00a3d0b",
+      "nextId": 828,
+      "state": "1245a8f1",
       "events": "741638a5",
       "rng": {
-        "draws": 353,
-        "digest": "a646d28d"
+        "draws": 352,
+        "digest": "22aec032"
       },
       "label": "final",
       "players": [
@@ -751,7 +751,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 816,
+          "entityId": 817,
           "equipment": {
             "chest": "recruit_tunic",
             "mainhand": "worn_sword",
@@ -790,7 +790,7 @@
               "name": "Battle Stance",
               "remaining": 3596.8,
               "school": "physical",
-              "sourceId": 816
+              "sourceId": 817
             },
             {
               "duration": 10,
@@ -799,7 +799,7 @@
               "name": "Grave Blight",
               "remaining": 6.8,
               "school": "shadow",
-              "sourceId": 823,
+              "sourceId": 824,
               "value": 120
             },
             {
@@ -809,7 +809,7 @@
               "name": "Sticky Web",
               "remaining": 0.3,
               "school": "nature",
-              "sourceId": 822
+              "sourceId": 823
             },
             {
               "duration": 1,
@@ -818,7 +818,7 @@
               "name": "Skullthump",
               "remaining": 0.3,
               "school": "physical",
-              "sourceId": 821
+              "sourceId": 822
             },
             {
               "duration": 10,
@@ -827,7 +827,7 @@
               "name": "Spider Venom",
               "remaining": 9.3,
               "school": "nature",
-              "sourceId": 822,
+              "sourceId": 823,
               "tickInterval": 2,
               "tickTimer": 1.3,
               "value": 2
@@ -839,7 +839,7 @@
               "name": "Silencing Shriek",
               "remaining": 3.3,
               "school": "shadow",
-              "sourceId": 823
+              "sourceId": 824
             }
           ],
           "blockChance": 0.05,
@@ -852,7 +852,7 @@
           "fallStartY": 1.353318,
           "fiveSecondRule": 102.2,
           "hp": 1000000,
-          "id": 816,
+          "id": 817,
           "inCombat": true,
           "kind": "player",
           "level": 16,
@@ -894,7 +894,7 @@
           }
         },
         {
-          "aggroTargetId": 816,
+          "aggroTargetId": 817,
           "aiState": "attack",
           "combatTimer": 0.7,
           "comboUntil": -1,
@@ -906,7 +906,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 200000,
-          "id": 821,
+          "id": 822,
           "inCombat": true,
           "kind": "mob",
           "level": 18,
@@ -931,7 +931,7 @@
             "armor": 306
           },
           "swingTimer": 0.85,
-          "targetId": 816,
+          "targetId": 817,
           "templateId": "mogger_lackey",
           "weapon": {
             "max": 50,
@@ -940,7 +940,7 @@
           }
         },
         {
-          "aggroTargetId": 816,
+          "aggroTargetId": 817,
           "aiState": "attack",
           "combatTimer": 0.7,
           "comboUntil": -1,
@@ -952,7 +952,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 200000,
-          "id": 822,
+          "id": 823,
           "inCombat": true,
           "kind": "mob",
           "level": 18,
@@ -975,7 +975,7 @@
             "armor": 136
           },
           "swingTimer": 0.45,
-          "targetId": 816,
+          "targetId": 817,
           "templateId": "webwood_spider",
           "weapon": {
             "max": 41,
@@ -984,7 +984,7 @@
           }
         },
         {
-          "aggroTargetId": 816,
+          "aggroTargetId": 817,
           "aiState": "attack",
           "combatTimer": 0.7,
           "comboUntil": -1,
@@ -996,7 +996,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 200000,
-          "id": 823,
+          "id": 824,
           "inCombat": true,
           "kind": "mob",
           "level": 18,
@@ -1021,7 +1021,7 @@
             "armor": 272
           },
           "swingTimer": 0.85,
-          "targetId": 816,
+          "targetId": 817,
           "templateId": "gravecaller_summoner",
           "weapon": {
             "max": 66,
@@ -1030,7 +1030,7 @@
           }
         },
         {
-          "aggroTargetId": 816,
+          "aggroTargetId": 817,
           "aiState": "attack",
           "auras": [
             {
@@ -1040,7 +1040,7 @@
               "name": "Mounting Rage",
               "remaining": 9.45,
               "school": "physical",
-              "sourceId": 824,
+              "sourceId": 825,
               "stacks": 4,
               "value": 80
             }
@@ -1055,7 +1055,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 200000,
-          "id": 824,
+          "id": 825,
           "inCombat": true,
           "kind": "mob",
           "level": 18,
@@ -1081,7 +1081,7 @@
             "armor": 476
           },
           "swingTimer": 2.1,
-          "targetId": 816,
+          "targetId": 817,
           "templateId": "warlord_drogmar",
           "weapon": {
             "max": 109,
@@ -1090,7 +1090,7 @@
           }
         },
         {
-          "aggroTargetId": 821,
+          "aggroTargetId": 822,
           "aiState": "idle",
           "combatTimer": 0.7,
           "comboUntil": -1,
@@ -1101,7 +1101,7 @@
           "fallStartY": 1.359999,
           "fiveSecondRule": 99,
           "hp": 114,
-          "id": 825,
+          "id": 826,
           "inCombat": true,
           "kind": "mob",
           "level": 8,
@@ -1110,7 +1110,7 @@
           "moveSpeed": 8,
           "onGround": true,
           "overpowerUntil": -1,
-          "ownerId": 816,
+          "ownerId": 817,
           "petMode": "defensive",
           "pos": {
             "x": 3,
@@ -1135,7 +1135,7 @@
           }
         },
         {
-          "aggroTargetId": 825,
+          "aggroTargetId": 826,
           "aiState": "attack",
           "combatTimer": 0.7,
           "comboUntil": -1,
@@ -1147,7 +1147,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 199919,
-          "id": 826,
+          "id": 827,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -1177,11 +1177,11 @@
             "armor": 70
           },
           "swingTimer": 1.05,
-          "tappedById": 816,
+          "tappedById": 817,
           "templateId": "forest_wolf",
           "threat": [
             [
-              825,
+              826,
               82
             ]
           ],

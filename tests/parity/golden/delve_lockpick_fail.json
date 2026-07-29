@@ -15,8 +15,8 @@
     {
       "tick": 0,
       "time": 0,
-      "nextId": 821,
-      "state": "f731810d",
+      "nextId": 822,
+      "state": "2d56961d",
       "events": "741638a5",
       "rng": {
         "draws": 0,
@@ -53,7 +53,7 @@
           },
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 816,
+          "entityId": 817,
           "equipment": {
             "chest": "footpad_jerkin",
             "mainhand": "rusty_dagger",
@@ -91,7 +91,7 @@
           "fallStartY": 1.5,
           "fiveSecondRule": 99,
           "hp": 62,
-          "id": 816,
+          "id": 817,
           "kind": "player",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -143,9 +143,9 @@
     {
       "tick": 10,
       "time": 0.5,
-      "nextId": 831,
-      "state": "469d67c1",
-      "events": "c637ecb7",
+      "nextId": 832,
+      "state": "4e56c80a",
+      "events": "56000991",
       "rng": {
         "draws": 3,
         "digest": "b660d801"
@@ -154,9 +154,9 @@
     {
       "tick": 20,
       "time": 1,
-      "nextId": 831,
-      "state": "f209cdaf",
-      "events": "7bcb507a",
+      "nextId": 832,
+      "state": "52e98938",
+      "events": "e4b45289",
       "rng": {
         "draws": 3,
         "digest": "b660d801"
@@ -165,8 +165,8 @@
     {
       "tick": 30,
       "time": 1.5,
-      "nextId": 831,
-      "state": "10478829",
+      "nextId": 832,
+      "state": "8a728992",
       "events": "741638a5",
       "rng": {
         "draws": 3,
@@ -176,8 +176,8 @@
     {
       "tick": 40,
       "time": 2,
-      "nextId": 831,
-      "state": "6dcc1cfb",
+      "nextId": 832,
+      "state": "d405e3b4",
       "events": "741638a5",
       "rng": {
         "draws": 3,
@@ -187,8 +187,8 @@
     {
       "tick": 50,
       "time": 2.5,
-      "nextId": 831,
-      "state": "ed8fcfa1",
+      "nextId": 832,
+      "state": "650e8e6a",
       "events": "741638a5",
       "rng": {
         "draws": 3,
@@ -198,8 +198,8 @@
     {
       "tick": 60,
       "time": 3,
-      "nextId": 831,
-      "state": "75a877df",
+      "nextId": 832,
+      "state": "86b85b68",
       "events": "741638a5",
       "rng": {
         "draws": 3,
@@ -209,9 +209,9 @@
     {
       "tick": 69,
       "time": 3.45,
-      "nextId": 832,
-      "state": "f38dafd3",
-      "events": "c655b05d",
+      "nextId": 833,
+      "state": "993c37cc",
+      "events": "dedde73b",
       "rng": {
         "draws": 3,
         "digest": "b660d801"
@@ -272,7 +272,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 816,
+          "entityId": 817,
           "equipment": {
             "chest": "footpad_jerkin",
             "mainhand": "rusty_dagger",
@@ -312,7 +312,7 @@
           "dualWielding": true,
           "fiveSecondRule": 102.45,
           "hp": 50000,
-          "id": 816,
+          "id": 817,
           "inCombat": true,
           "kind": "player",
           "level": 7,
@@ -369,7 +369,7 @@
           "facing": 3.141593,
           "fiveSecondRule": 99,
           "hp": 1,
-          "id": 830,
+          "id": 831,
           "kind": "object",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -402,8 +402,8 @@
     {
       "tick": 70,
       "time": 3.5,
-      "nextId": 832,
-      "state": "9df62555",
+      "nextId": 833,
+      "state": "d441701e",
       "events": "741638a5",
       "rng": {
         "draws": 3,
@@ -413,8 +413,8 @@
     {
       "tick": 71,
       "time": 3.55,
-      "nextId": 832,
-      "state": "bfb1dc0b",
+      "nextId": 833,
+      "state": "3a167cc4",
       "events": "741638a5",
       "rng": {
         "draws": 3,
@@ -476,7 +476,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 816,
+          "entityId": 817,
           "equipment": {
             "chest": "footpad_jerkin",
             "mainhand": "rusty_dagger",
@@ -516,7 +516,7 @@
           "dualWielding": true,
           "fiveSecondRule": 102.55,
           "hp": 50000,
-          "id": 816,
+          "id": 817,
           "inCombat": true,
           "kind": "player",
           "level": 7,
@@ -573,7 +573,7 @@
           "facing": 3.141593,
           "fiveSecondRule": 99,
           "hp": 1,
-          "id": 830,
+          "id": 831,
           "kind": "object",
           "level": 1,
           "lootFfaTimer": "Infinity",

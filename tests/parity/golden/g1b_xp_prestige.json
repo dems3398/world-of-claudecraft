@@ -16,8 +16,8 @@
     {
       "tick": 0,
       "time": 0,
-      "nextId": 821,
-      "state": "920bd021",
+      "nextId": 822,
+      "state": "c8481176",
       "events": "741638a5",
       "rng": {
         "draws": 0,
@@ -55,7 +55,7 @@
           },
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 816,
+          "entityId": 817,
           "equipment": {
             "chest": "recruit_tunic",
             "mainhand": "worn_sword",
@@ -92,7 +92,7 @@
               "name": "Battle Stance",
               "remaining": 3600,
               "school": "physical",
-              "sourceId": 816
+              "sourceId": 817
             }
           ],
           "blockChance": 0.05,
@@ -105,7 +105,7 @@
           "fallStartY": 1.5,
           "fiveSecondRule": 99,
           "hp": 100,
-          "id": 816,
+          "id": 817,
           "kind": "player",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -149,9 +149,9 @@
     {
       "tick": 20,
       "time": 1,
-      "nextId": 821,
-      "state": "11b80494",
-      "events": "e7261915",
+      "nextId": 822,
+      "state": "93b3eb3b",
+      "events": "92116493",
       "rng": {
         "draws": 0,
         "digest": "811c9dc5"
@@ -160,8 +160,8 @@
     {
       "tick": 40,
       "time": 2,
-      "nextId": 821,
-      "state": "8a0756d1",
+      "nextId": 822,
+      "state": "5d8e8e22",
       "events": "741638a5",
       "rng": {
         "draws": 0,
@@ -171,8 +171,8 @@
     {
       "tick": 60,
       "time": 3,
-      "nextId": 821,
-      "state": "5e95a108",
+      "nextId": 822,
+      "state": "052de871",
       "events": "741638a5",
       "rng": {
         "draws": 147,
@@ -182,8 +182,8 @@
     {
       "tick": 60,
       "time": 3,
-      "nextId": 821,
-      "state": "5e95a108",
+      "nextId": 822,
+      "state": "052de871",
       "events": "741638a5",
       "rng": {
         "draws": 147,
@@ -227,7 +227,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 816,
+          "entityId": 817,
           "equipment": {
             "chest": "recruit_tunic",
             "mainhand": "worn_sword",
@@ -266,7 +266,7 @@
               "name": "Battle Stance",
               "remaining": 3597,
               "school": "physical",
-              "sourceId": 816
+              "sourceId": 817
             }
           ],
           "blockChance": 0.05,
@@ -279,7 +279,7 @@
           "fallStartY": 1.559276,
           "fiveSecondRule": 102,
           "hp": 100,
-          "id": 816,
+          "id": 817,
           "kind": "player",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -323,9 +323,9 @@
     {
       "tick": 60,
       "time": 3,
-      "nextId": 821,
-      "state": "1f9554d9",
-      "events": "a64f451f",
+      "nextId": 822,
+      "state": "a5e5adfc",
+      "events": "5a84febc",
       "rng": {
         "draws": 147,
         "digest": "c0d62f2a"
@@ -370,7 +370,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 816,
+          "entityId": 817,
           "equipment": {
             "chest": "recruit_tunic",
             "mainhand": "worn_sword",
@@ -411,7 +411,7 @@
               "name": "Battle Stance",
               "remaining": 3597,
               "school": "physical",
-              "sourceId": 816
+              "sourceId": 817
             }
           ],
           "blockChance": 0.05,
@@ -424,7 +424,7 @@
           "fallStartY": 1.559276,
           "fiveSecondRule": 102,
           "hp": 100,
-          "id": 816,
+          "id": 817,
           "kind": "player",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -468,9 +468,9 @@
     {
       "tick": 60,
       "time": 3,
-      "nextId": 821,
-      "state": "4588f37c",
-      "events": "82290a87",
+      "nextId": 822,
+      "state": "4cf56025",
+      "events": "e0715541",
       "rng": {
         "draws": 147,
         "digest": "c0d62f2a"
@@ -516,7 +516,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 816,
+          "entityId": 817,
           "equipment": {
             "chest": "recruit_tunic",
             "mainhand": "worn_sword",
@@ -557,7 +557,7 @@
               "name": "Battle Stance",
               "remaining": 3597,
               "school": "physical",
-              "sourceId": 816
+              "sourceId": 817
             }
           ],
           "blockChance": 0.05,
@@ -570,7 +570,7 @@
           "fallStartY": 1.559276,
           "fiveSecondRule": 102,
           "hp": 138,
-          "id": 816,
+          "id": 817,
           "kind": "player",
           "level": 2,
           "lootFfaTimer": "Infinity",
@@ -614,9 +614,9 @@
     {
       "tick": 60,
       "time": 3,
-      "nextId": 821,
-      "state": "43a688e4",
-      "events": "220fb335",
+      "nextId": 822,
+      "state": "7f21cc0b",
+      "events": "4f06f947",
       "rng": {
         "draws": 147,
         "digest": "c0d62f2a"
@@ -662,7 +662,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 816,
+          "entityId": 817,
           "equipment": {
             "chest": "recruit_tunic",
             "mainhand": "worn_sword",
@@ -703,7 +703,7 @@
               "name": "Battle Stance",
               "remaining": 3597,
               "school": "physical",
-              "sourceId": 816
+              "sourceId": 817
             }
           ],
           "blockChance": 0.05,
@@ -716,7 +716,7 @@
           "fallStartY": 1.559276,
           "fiveSecondRule": 102,
           "hp": 822,
-          "id": 816,
+          "id": 817,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -760,9 +760,9 @@
     {
       "tick": 60,
       "time": 3,
-      "nextId": 821,
-      "state": "423f619d",
-      "events": "c1b3d658",
+      "nextId": 822,
+      "state": "f2963b86",
+      "events": "30f28db2",
       "rng": {
         "draws": 147,
         "digest": "c0d62f2a"
@@ -808,7 +808,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 816,
+          "entityId": 817,
           "equipment": {
             "chest": "recruit_tunic",
             "mainhand": "worn_sword",
@@ -849,7 +849,7 @@
               "name": "Battle Stance",
               "remaining": 3597,
               "school": "physical",
-              "sourceId": 816
+              "sourceId": 817
             }
           ],
           "blockChance": 0.05,
@@ -862,7 +862,7 @@
           "fallStartY": 1.559276,
           "fiveSecondRule": 102,
           "hp": 822,
-          "id": 816,
+          "id": 817,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -906,8 +906,8 @@
     {
       "tick": 60,
       "time": 3,
-      "nextId": 821,
-      "state": "423f619d",
+      "nextId": 822,
+      "state": "f2963b86",
       "events": "741638a5",
       "rng": {
         "draws": 147,
@@ -954,7 +954,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 816,
+          "entityId": 817,
           "equipment": {
             "chest": "recruit_tunic",
             "mainhand": "worn_sword",
@@ -995,7 +995,7 @@
               "name": "Battle Stance",
               "remaining": 3597,
               "school": "physical",
-              "sourceId": 816
+              "sourceId": 817
             }
           ],
           "blockChance": 0.05,
@@ -1008,7 +1008,7 @@
           "fallStartY": 1.559276,
           "fiveSecondRule": 102,
           "hp": 822,
-          "id": 816,
+          "id": 817,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -1052,8 +1052,8 @@
     {
       "tick": 60,
       "time": 3,
-      "nextId": 821,
-      "state": "423f619d",
+      "nextId": 822,
+      "state": "f2963b86",
       "events": "741638a5",
       "rng": {
         "draws": 147,
@@ -1100,7 +1100,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 816,
+          "entityId": 817,
           "equipment": {
             "chest": "recruit_tunic",
             "mainhand": "worn_sword",
@@ -1141,7 +1141,7 @@
               "name": "Battle Stance",
               "remaining": 3597,
               "school": "physical",
-              "sourceId": 816
+              "sourceId": 817
             }
           ],
           "blockChance": 0.05,
@@ -1154,7 +1154,7 @@
           "fallStartY": 1.559276,
           "fiveSecondRule": 102,
           "hp": 822,
-          "id": 816,
+          "id": 817,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",

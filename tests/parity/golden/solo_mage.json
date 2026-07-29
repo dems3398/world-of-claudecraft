@@ -8,14 +8,14 @@
     "casting lifecycle (C4a)",
     "effect dispatch + spell damage (C4b/C1)"
   ],
-  "draws": 786,
-  "drawDigest": "a931a006",
+  "draws": 791,
+  "drawDigest": "336868a3",
   "frames": [
     {
       "tick": 0,
       "time": 0,
-      "nextId": 821,
-      "state": "1d9c4d78",
+      "nextId": 822,
+      "state": "35daf4d8",
       "events": "741638a5",
       "rng": {
         "draws": 0,
@@ -53,7 +53,7 @@
           },
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 816,
+          "entityId": 817,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -93,7 +93,7 @@
           "fallStartY": 1.5,
           "fiveSecondRule": 99,
           "hp": 54,
-          "id": 816,
+          "id": 817,
           "kind": "player",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -137,9 +137,9 @@
     {
       "tick": 20,
       "time": 1,
-      "nextId": 822,
-      "state": "930bae1c",
-      "events": "b8c5e3d7",
+      "nextId": 823,
+      "state": "0cd125b1",
+      "events": "931a16b0",
       "rng": {
         "draws": 2,
         "digest": "f3b3af8b"
@@ -148,9 +148,9 @@
     {
       "tick": 40,
       "time": 2,
-      "nextId": 822,
-      "state": "e4d81cc6",
-      "events": "423f5a3d",
+      "nextId": 823,
+      "state": "a12ee648",
+      "events": "cdde14ca",
       "rng": {
         "draws": 2,
         "digest": "f3b3af8b"
@@ -159,9 +159,9 @@
     {
       "tick": 60,
       "time": 3,
-      "nextId": 822,
-      "state": "2617c880",
-      "events": "48d0df13",
+      "nextId": 823,
+      "state": "571f8345",
+      "events": "1b6a5e0c",
       "rng": {
         "draws": 135,
         "digest": "e9541a0b"
@@ -170,9 +170,9 @@
     {
       "tick": 80,
       "time": 4,
-      "nextId": 822,
-      "state": "cace776e",
-      "events": "3eb970d8",
+      "nextId": 823,
+      "state": "a39c1a3f",
+      "events": "3d9347d1",
       "rng": {
         "draws": 294,
         "digest": "16c6478f"
@@ -181,20 +181,20 @@
     {
       "tick": 100,
       "time": 5,
-      "nextId": 822,
-      "state": "d537d4cd",
-      "events": "a905d2d1",
+      "nextId": 823,
+      "state": "ff35d969",
+      "events": "37bc5f22",
       "rng": {
-        "draws": 502,
-        "digest": "e1f009af"
+        "draws": 501,
+        "digest": "28d96dc9"
       }
     },
     {
       "tick": 120,
       "time": 6,
-      "nextId": 822,
-      "state": "89d00ca7",
-      "events": "6219cf6f",
+      "nextId": 823,
+      "state": "e125c824",
+      "events": "bafaeb6a",
       "rng": {
         "draws": 707,
         "digest": "a43e78b0"
@@ -203,12 +203,12 @@
     {
       "tick": 128,
       "time": 6.4,
-      "nextId": 822,
-      "state": "5de26f1f",
+      "nextId": 823,
+      "state": "29980877",
       "events": "741638a5",
       "rng": {
-        "draws": 786,
-        "digest": "a931a006"
+        "draws": 791,
+        "digest": "336868a3"
       },
       "label": "final",
       "players": [
@@ -228,13 +228,14 @@
           "cls": "mage",
           "companionUpgrades": {},
           "counters": {
-            "damageDealt": 90
+            "damageDealt": 89,
+            "damageTaken": 7
           },
           "craftSkills": {},
           "craftThrottle": {},
           "deedStats": {
             "counters": {
-              "damageDealt": 90
+              "damageDealt": 89
             },
             "dungeonClears": {},
             "itemsDiscovered": [
@@ -260,7 +261,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 816,
+          "entityId": 817,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -294,11 +295,11 @@
         {
           "aiState": "idle",
           "attackPower": 10,
-          "castRemaining": 0.4,
-          "castTargetId": 821,
-          "castTotal": 2,
+          "castRemaining": 0.9,
+          "castTargetId": 822,
+          "castTotal": 2.5,
           "castingAbility": "fireball",
-          "combatTimer": 1.4,
+          "combatTimer": 0.4,
           "comboUntil": -1,
           "critChance": 0.056,
           "detonateTimer": "Infinity",
@@ -306,8 +307,8 @@
           "facing": -0.015606,
           "fallStartY": 4.40092,
           "fiveSecondRule": 2.05,
-          "hp": 50000,
-          "id": 816,
+          "hp": 49993,
+          "id": 817,
           "inCombat": true,
           "kind": "player",
           "level": 10,
@@ -339,7 +340,7 @@
             "sta": 23,
             "str": 10
           },
-          "targetId": 821,
+          "targetId": 822,
           "templateId": "mage",
           "weapon": {
             "max": 6,
@@ -348,7 +349,7 @@
           }
         },
         {
-          "aggroTargetId": 816,
+          "aggroTargetId": 817,
           "aiState": "attack",
           "auras": [
             {
@@ -358,7 +359,7 @@
               "name": "Cinderbolt",
               "remaining": 2.6,
               "school": "fire",
-              "sourceId": 816,
+              "sourceId": 817,
               "tickInterval": 2,
               "tickTimer": 0.6,
               "value": 1
@@ -370,11 +371,11 @@
               "name": "Rimelance",
               "remaining": 4.45,
               "school": "frost",
-              "sourceId": 816,
+              "sourceId": 817,
               "value": 0.6
             }
           ],
-          "combatTimer": 1.4,
+          "combatTimer": 0.4,
           "comboUntil": -1,
           "critChance": 0.05,
           "detonateTimer": "Infinity",
@@ -383,8 +384,8 @@
           "fallStartY": 4.40092,
           "fiveSecondRule": 99,
           "hostile": true,
-          "hp": 8910,
-          "id": 821,
+          "hp": 8911,
+          "id": 822,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -413,12 +414,12 @@
             "armor": 40
           },
           "swingTimer": 1.6,
-          "tappedById": 816,
+          "tappedById": 817,
           "templateId": "forest_wolf",
           "threat": [
             [
-              816,
-              91
+              817,
+              90
             ]
           ],
           "wanderTimer": 7.806024,

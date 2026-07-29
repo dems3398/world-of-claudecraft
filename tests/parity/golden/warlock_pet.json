@@ -9,14 +9,14 @@
     "applyTaunt pet auto-taunt arm (~8110)",
     "applyTaunt pet manual-taunt arm (petTaunt, ~4885)"
   ],
-  "draws": 1889,
-  "drawDigest": "a2f00d54",
+  "draws": 1888,
+  "drawDigest": "9cc5039e",
   "frames": [
     {
       "tick": 0,
       "time": 0,
-      "nextId": 821,
-      "state": "4d937780",
+      "nextId": 822,
+      "state": "6efe7d84",
       "events": "741638a5",
       "rng": {
         "draws": 0,
@@ -54,7 +54,7 @@
           },
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 816,
+          "entityId": 817,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -94,7 +94,7 @@
           "fallStartY": 1.5,
           "fiveSecondRule": 99,
           "hp": 57,
-          "id": 816,
+          "id": 817,
           "kind": "player",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -138,9 +138,9 @@
     {
       "tick": 20,
       "time": 1,
-      "nextId": 821,
-      "state": "4393cdd1",
-      "events": "a167569b",
+      "nextId": 822,
+      "state": "dbb1455b",
+      "events": "d8cece04",
       "rng": {
         "draws": 0,
         "digest": "811c9dc5"
@@ -149,8 +149,8 @@
     {
       "tick": 40,
       "time": 2,
-      "nextId": 821,
-      "state": "fb61f3a3",
+      "nextId": 822,
+      "state": "29ff8dd5",
       "events": "741638a5",
       "rng": {
         "draws": 0,
@@ -160,8 +160,8 @@
     {
       "tick": 60,
       "time": 3,
-      "nextId": 821,
-      "state": "a51cf43c",
+      "nextId": 822,
+      "state": "f75c6a6a",
       "events": "741638a5",
       "rng": {
         "draws": 144,
@@ -171,8 +171,8 @@
     {
       "tick": 80,
       "time": 4,
-      "nextId": 821,
-      "state": "f3718619",
+      "nextId": 822,
+      "state": "bf8e72e3",
       "events": "741638a5",
       "rng": {
         "draws": 323,
@@ -182,9 +182,9 @@
     {
       "tick": 100,
       "time": 5,
-      "nextId": 822,
-      "state": "f2fbddd5",
-      "events": "9ab425f0",
+      "nextId": 823,
+      "state": "150955f3",
+      "events": "3d0eef47",
       "rng": {
         "draws": 495,
         "digest": "c4fc1ce6"
@@ -193,9 +193,9 @@
     {
       "tick": 120,
       "time": 6,
-      "nextId": 823,
-      "state": "1a8f6f1a",
-      "events": "28461e1e",
+      "nextId": 824,
+      "state": "0374eaff",
+      "events": "2705946e",
       "rng": {
         "draws": 682,
         "digest": "91ea2bd6"
@@ -204,9 +204,9 @@
     {
       "tick": 140,
       "time": 7,
-      "nextId": 823,
-      "state": "a8153caf",
-      "events": "5e347285",
+      "nextId": 824,
+      "state": "dd683eca",
+      "events": "b8bb312b",
       "rng": {
         "draws": 888,
         "digest": "df7a2901"
@@ -215,9 +215,9 @@
     {
       "tick": 160,
       "time": 8,
-      "nextId": 823,
-      "state": "4f8fd83b",
-      "events": "ab57fd11",
+      "nextId": 824,
+      "state": "8db2e8c4",
+      "events": "c70a3f03",
       "rng": {
         "draws": 1140,
         "digest": "033c778f"
@@ -226,9 +226,9 @@
     {
       "tick": 180,
       "time": 9,
-      "nextId": 823,
-      "state": "4b76f3a7",
-      "events": "f6a7a1f3",
+      "nextId": 824,
+      "state": "327cd029",
+      "events": "a4449beb",
       "rng": {
         "draws": 1406,
         "digest": "340ef0c2"
@@ -237,34 +237,34 @@
     {
       "tick": 200,
       "time": 10,
-      "nextId": 823,
-      "state": "505f7cdd",
-      "events": "87e990f0",
+      "nextId": 824,
+      "state": "867c8d6b",
+      "events": "e90a8938",
       "rng": {
-        "draws": 1672,
-        "digest": "d81d57ba"
+        "draws": 1673,
+        "digest": "a2360b77"
       }
     },
     {
       "tick": 220,
       "time": 11,
-      "nextId": 823,
-      "state": "4aab0df0",
-      "events": "0b353626",
+      "nextId": 824,
+      "state": "6c5bd4cb",
+      "events": "fcfbb5d8",
       "rng": {
-        "draws": 1844,
-        "digest": "3f5a9014"
+        "draws": 1843,
+        "digest": "0a8d78d3"
       }
     },
     {
       "tick": 220,
       "time": 11,
-      "nextId": 823,
-      "state": "f8fd3dc0",
+      "nextId": 824,
+      "state": "726cf2e8",
       "events": "741638a5",
       "rng": {
-        "draws": 1844,
-        "digest": "3f5a9014"
+        "draws": 1843,
+        "digest": "0a8d78d3"
       },
       "label": "pet-taunt",
       "players": [
@@ -284,13 +284,13 @@
           "cls": "warlock",
           "companionUpgrades": {},
           "counters": {
-            "damageDealt": 22
+            "damageDealt": 20
           },
           "craftSkills": {},
           "craftThrottle": {},
           "deedStats": {
             "counters": {
-              "damageDealt": 22
+              "damageDealt": 20
             },
             "dungeonClears": {},
             "itemsDiscovered": [
@@ -319,7 +319,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 816,
+          "entityId": 817,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -363,7 +363,7 @@
           "fallStartY": 1.5,
           "fiveSecondRule": 6.05,
           "hp": 50000,
-          "id": 816,
+          "id": 817,
           "inCombat": true,
           "kind": "player",
           "level": 12,
@@ -397,7 +397,7 @@
             "str": 11
           },
           "swingTimer": 1.25,
-          "targetId": 822,
+          "targetId": 823,
           "templateId": "warlock",
           "weapon": {
             "max": 6,
@@ -406,7 +406,7 @@
           }
         },
         {
-          "aggroTargetId": 822,
+          "aggroTargetId": 823,
           "aiState": "idle",
           "comboUntil": -1,
           "critChance": 0.05,
@@ -416,7 +416,7 @@
           "fallStartY": 1.5,
           "fiveSecondRule": 99,
           "hp": 345,
-          "id": 821,
+          "id": 822,
           "inCombat": true,
           "kind": "mob",
           "level": 12,
@@ -425,7 +425,7 @@
           "moveSpeed": 5,
           "onGround": true,
           "overpowerUntil": -1,
-          "ownerId": 816,
+          "ownerId": 817,
           "petAutoTaunt": true,
           "petMode": "aggressive",
           "petTauntTimer": 10,
@@ -452,7 +452,7 @@
           }
         },
         {
-          "aggroTargetId": 821,
+          "aggroTargetId": 822,
           "aiState": "attack",
           "comboUntil": -1,
           "critChance": 0.05,
@@ -461,11 +461,11 @@
           "facing": -1.249046,
           "fallStartY": 1.5,
           "fiveSecondRule": 99,
-          "forcedTargetId": 821,
+          "forcedTargetId": 822,
           "forcedTargetTimer": 3,
           "hostile": true,
-          "hp": 49939,
-          "id": 822,
+          "hp": 49941,
+          "id": 823,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -495,16 +495,16 @@
             "armor": 70
           },
           "swingTimer": 0.05,
-          "tappedById": 816,
-          "targetId": 816,
+          "tappedById": 817,
+          "targetId": 817,
           "templateId": "forest_wolf",
           "threat": [
             [
-              816,
-              23
+              817,
+              21
             ],
             [
-              821,
+              822,
               41
             ]
           ],
@@ -519,12 +519,12 @@
     {
       "tick": 224,
       "time": 11.2,
-      "nextId": 823,
-      "state": "d8896f30",
-      "events": "98270e45",
+      "nextId": 824,
+      "state": "798a6491",
+      "events": "928775cd",
       "rng": {
-        "draws": 1889,
-        "digest": "a2f00d54"
+        "draws": 1888,
+        "digest": "9cc5039e"
       },
       "label": "final",
       "players": [
@@ -544,13 +544,13 @@
           "cls": "warlock",
           "companionUpgrades": {},
           "counters": {
-            "damageDealt": 22
+            "damageDealt": 20
           },
           "craftSkills": {},
           "craftThrottle": {},
           "deedStats": {
             "counters": {
-              "damageDealt": 22
+              "damageDealt": 20
             },
             "dungeonClears": {},
             "itemsDiscovered": [
@@ -579,7 +579,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 816,
+          "entityId": 817,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -623,7 +623,7 @@
           "fallStartY": 1.5,
           "fiveSecondRule": 6.25,
           "hp": 50000,
-          "id": 816,
+          "id": 817,
           "inCombat": true,
           "kind": "player",
           "level": 12,
@@ -657,7 +657,7 @@
             "str": 11
           },
           "swingTimer": 1.05,
-          "targetId": 822,
+          "targetId": 823,
           "templateId": "warlock",
           "weapon": {
             "max": 6,
@@ -666,7 +666,7 @@
           }
         },
         {
-          "aggroTargetId": 822,
+          "aggroTargetId": 823,
           "aiState": "idle",
           "combatTimer": 0.15,
           "comboUntil": -1,
@@ -677,7 +677,7 @@
           "fallStartY": 1.5,
           "fiveSecondRule": 99,
           "hp": 335,
-          "id": 821,
+          "id": 822,
           "inCombat": true,
           "kind": "mob",
           "level": 12,
@@ -686,7 +686,7 @@
           "moveSpeed": 5,
           "onGround": true,
           "overpowerUntil": -1,
-          "ownerId": 816,
+          "ownerId": 817,
           "petAutoTaunt": true,
           "petMode": "aggressive",
           "petTauntTimer": 9.8,
@@ -713,7 +713,7 @@
           }
         },
         {
-          "aggroTargetId": 821,
+          "aggroTargetId": 822,
           "aiState": "attack",
           "combatTimer": 0.15,
           "comboUntil": -1,
@@ -723,11 +723,11 @@
           "facing": -1.570796,
           "fallStartY": 1.5,
           "fiveSecondRule": 99,
-          "forcedTargetId": 821,
+          "forcedTargetId": 822,
           "forcedTargetTimer": 2.8,
           "hostile": true,
-          "hp": 49927,
-          "id": 822,
+          "hp": 49929,
+          "id": 823,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -757,16 +757,16 @@
             "armor": 70
           },
           "swingTimer": 1.85,
-          "tappedById": 816,
-          "targetId": 816,
+          "tappedById": 817,
+          "targetId": 817,
           "templateId": "forest_wolf",
           "threat": [
             [
-              816,
-              23
+              817,
+              21
             ],
             [
-              821,
+              822,
               53
             ]
           ],

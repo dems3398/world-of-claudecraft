@@ -8,14 +8,14 @@
     "updateGroundAoEs first-in-tick (~2256)",
     "pulseGroundAoE both callers (immediate ~4097 + deferred ~3052)"
   ],
-  "draws": 1702,
-  "drawDigest": "b65ffbe3",
+  "draws": 1711,
+  "drawDigest": "5d4cfbf1",
   "frames": [
     {
       "tick": 0,
       "time": 0,
-      "nextId": 821,
-      "state": "2c77a178",
+      "nextId": 822,
+      "state": "79c486fa",
       "events": "741638a5",
       "rng": {
         "draws": 0,
@@ -53,7 +53,7 @@
           },
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 816,
+          "entityId": 817,
           "equipment": {
             "chest": "recruit_tunic",
             "mainhand": "training_mace"
@@ -93,7 +93,7 @@
           "fallStartY": 1.5,
           "fiveSecondRule": 99,
           "hp": 95,
-          "id": 816,
+          "id": 817,
           "kind": "player",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -137,9 +137,9 @@
     {
       "tick": 20,
       "time": 1,
-      "nextId": 822,
-      "state": "19b52f88",
-      "events": "20200a44",
+      "nextId": 823,
+      "state": "cba5f03d",
+      "events": "f6046b53",
       "rng": {
         "draws": 6,
         "digest": "c04e063a"
@@ -148,8 +148,8 @@
     {
       "tick": 40,
       "time": 2,
-      "nextId": 822,
-      "state": "65c87121",
+      "nextId": 823,
+      "state": "1eb6d664",
       "events": "741638a5",
       "rng": {
         "draws": 6,
@@ -159,9 +159,9 @@
     {
       "tick": 60,
       "time": 3,
-      "nextId": 822,
-      "state": "6c24fadf",
-      "events": "fb77d930",
+      "nextId": 823,
+      "state": "11364836",
+      "events": "5d827c4e",
       "rng": {
         "draws": 181,
         "digest": "dd944acc"
@@ -170,8 +170,8 @@
     {
       "tick": 80,
       "time": 4,
-      "nextId": 822,
-      "state": "8aa652b6",
+      "nextId": 823,
+      "state": "2793e8c7",
       "events": "741638a5",
       "rng": {
         "draws": 343,
@@ -181,9 +181,9 @@
     {
       "tick": 100,
       "time": 5,
-      "nextId": 822,
-      "state": "9192bea4",
-      "events": "fb9615a1",
+      "nextId": 823,
+      "state": "e3ef6425",
+      "events": "ade9309f",
       "rng": {
         "draws": 538,
         "digest": "caea2b22"
@@ -192,8 +192,8 @@
     {
       "tick": 120,
       "time": 6,
-      "nextId": 822,
-      "state": "e11c1e13",
+      "nextId": 823,
+      "state": "7d2781a6",
       "events": "741638a5",
       "rng": {
         "draws": 741,
@@ -203,56 +203,56 @@
     {
       "tick": 140,
       "time": 7,
-      "nextId": 822,
-      "state": "78e5eca1",
-      "events": "d462bd77",
+      "nextId": 823,
+      "state": "51198018",
+      "events": "9803db4d",
       "rng": {
-        "draws": 955,
-        "digest": "51c79c00"
+        "draws": 954,
+        "digest": "b105b758"
       }
     },
     {
       "tick": 160,
       "time": 8,
-      "nextId": 822,
-      "state": "426193eb",
+      "nextId": 823,
+      "state": "4ac8d15e",
       "events": "741638a5",
       "rng": {
-        "draws": 1187,
-        "digest": "c54aca2b"
+        "draws": 1189,
+        "digest": "64e40aaa"
       }
     },
     {
       "tick": 180,
       "time": 9,
-      "nextId": 822,
-      "state": "7ad1f9bc",
-      "events": "c02ec87a",
+      "nextId": 823,
+      "state": "bb344285",
+      "events": "9a14952b",
       "rng": {
-        "draws": 1431,
-        "digest": "1765274f"
+        "draws": 1437,
+        "digest": "f11fad02"
       }
     },
     {
       "tick": 200,
       "time": 10,
-      "nextId": 822,
-      "state": "9287bb83",
+      "nextId": 823,
+      "state": "efe713e2",
       "events": "741638a5",
       "rng": {
-        "draws": 1691,
-        "digest": "fac85de1"
+        "draws": 1700,
+        "digest": "6e91c003"
       }
     },
     {
       "tick": 201,
       "time": 10.05,
-      "nextId": 822,
-      "state": "bac1ee87",
+      "nextId": 823,
+      "state": "562afc4e",
       "events": "741638a5",
       "rng": {
-        "draws": 1702,
-        "digest": "b65ffbe3"
+        "draws": 1711,
+        "digest": "5d4cfbf1"
       },
       "label": "final",
       "players": [
@@ -272,14 +272,14 @@
           "cls": "paladin",
           "companionUpgrades": {},
           "counters": {
-            "damageDealt": 163,
+            "damageDealt": 164,
             "damageTaken": 50
           },
           "craftSkills": {},
           "craftThrottle": {},
           "deedStats": {
             "counters": {
-              "damageDealt": 163
+              "damageDealt": 164
             },
             "dungeonClears": {},
             "itemsDiscovered": [
@@ -320,7 +320,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 816,
+          "entityId": 817,
           "equipment": {
             "chest": "recruit_tunic",
             "mainhand": "training_mace"
@@ -362,7 +362,7 @@
           "fallStartY": 1.5,
           "fiveSecondRule": 10,
           "hp": 49950,
-          "id": 816,
+          "id": 817,
           "inCombat": true,
           "kind": "player",
           "level": 20,
@@ -395,7 +395,7 @@
             "sta": 60,
             "str": 60
           },
-          "targetId": 821,
+          "targetId": 822,
           "templateId": "paladin",
           "weapon": {
             "max": 5,
@@ -404,7 +404,7 @@
           }
         },
         {
-          "aggroTargetId": 816,
+          "aggroTargetId": 817,
           "aiState": "attack",
           "combatTimer": 1.95,
           "comboUntil": -1,
@@ -415,8 +415,8 @@
           "fallStartY": 1.5,
           "fiveSecondRule": 99,
           "hostile": true,
-          "hp": 39837,
-          "id": 821,
+          "hp": 39836,
+          "id": 822,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -446,12 +446,12 @@
             "armor": 40
           },
           "swingTimer": 0.05,
-          "tappedById": 816,
+          "tappedById": 817,
           "templateId": "forest_wolf",
           "threat": [
             [
-              816,
-              164
+              817,
+              165
             ]
           ],
           "wanderTarget": {

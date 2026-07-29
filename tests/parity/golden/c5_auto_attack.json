@@ -14,13 +14,13 @@
     "rangedSwing Wand (mage, arcane, no armor, no dead zone)",
     "stopAutoAttack public entry"
   ],
-  "draws": 871,
-  "drawDigest": "dffc95e5",
+  "draws": 872,
+  "drawDigest": "d62aa61c",
   "frames": [
     {
       "tick": 0,
       "time": 0,
-      "nextId": 820,
+      "nextId": 821,
       "state": "5bc471b0",
       "events": "741638a5",
       "rng": {
@@ -34,9 +34,9 @@
     {
       "tick": 5,
       "time": 0.25,
-      "nextId": 830,
-      "state": "6b4141ad",
-      "events": "806ab797",
+      "nextId": 831,
+      "state": "74f7ade7",
+      "events": "dcdafbd2",
       "rng": {
         "draws": 26,
         "digest": "2a2df2c5"
@@ -45,8 +45,8 @@
     {
       "tick": 10,
       "time": 0.5,
-      "nextId": 830,
-      "state": "28b69026",
+      "nextId": 831,
+      "state": "f0a6e378",
       "events": "741638a5",
       "rng": {
         "draws": 26,
@@ -56,9 +56,9 @@
     {
       "tick": 15,
       "time": 0.75,
-      "nextId": 830,
-      "state": "e1eb978e",
-      "events": "236038e6",
+      "nextId": 831,
+      "state": "74ac1d45",
+      "events": "77d012c8",
       "rng": {
         "draws": 29,
         "digest": "a813472c"
@@ -67,9 +67,9 @@
     {
       "tick": 20,
       "time": 1,
-      "nextId": 830,
-      "state": "5750b108",
-      "events": "1321282d",
+      "nextId": 831,
+      "state": "0c68705a",
+      "events": "1979cba2",
       "rng": {
         "draws": 32,
         "digest": "a7a54b91"
@@ -78,9 +78,9 @@
     {
       "tick": 25,
       "time": 1.25,
-      "nextId": 830,
-      "state": "eee20383",
-      "events": "1ff61360",
+      "nextId": 831,
+      "state": "a801cac5",
+      "events": "98430e8d",
       "rng": {
         "draws": 32,
         "digest": "a7a54b91"
@@ -89,8 +89,8 @@
     {
       "tick": 30,
       "time": 1.5,
-      "nextId": 830,
-      "state": "2853d80a",
+      "nextId": 831,
+      "state": "d342a460",
       "events": "741638a5",
       "rng": {
         "draws": 32,
@@ -100,9 +100,9 @@
     {
       "tick": 35,
       "time": 1.75,
-      "nextId": 830,
-      "state": "e824d540",
-      "events": "1ff61360",
+      "nextId": 831,
+      "state": "bd9974aa",
+      "events": "98430e8d",
       "rng": {
         "draws": 32,
         "digest": "a7a54b91"
@@ -111,9 +111,9 @@
     {
       "tick": 40,
       "time": 2,
-      "nextId": 830,
-      "state": "ce4cac65",
-      "events": "5ff45ed4",
+      "nextId": 831,
+      "state": "39f40817",
+      "events": "8664192d",
       "rng": {
         "draws": 38,
         "digest": "f1934baf"
@@ -122,9 +122,9 @@
     {
       "tick": 45,
       "time": 2.25,
-      "nextId": 830,
-      "state": "c61d4877",
-      "events": "a41db48e",
+      "nextId": 831,
+      "state": "5bbcb1f9",
+      "events": "080662f1",
       "rng": {
         "draws": 92,
         "digest": "c2dbf725"
@@ -133,9 +133,9 @@
     {
       "tick": 50,
       "time": 2.5,
-      "nextId": 830,
-      "state": "f54d201d",
-      "events": "89f7771b",
+      "nextId": 831,
+      "state": "8fa0bf5d",
+      "events": "17db6118",
       "rng": {
         "draws": 135,
         "digest": "275f605e"
@@ -144,9 +144,9 @@
     {
       "tick": 55,
       "time": 2.75,
-      "nextId": 830,
-      "state": "82f56b1f",
-      "events": "1ff61360",
+      "nextId": 831,
+      "state": "0e09dc63",
+      "events": "98430e8d",
       "rng": {
         "draws": 164,
         "digest": "bbbf5bfa"
@@ -155,9 +155,9 @@
     {
       "tick": 60,
       "time": 3,
-      "nextId": 830,
-      "state": "6572b744",
-      "events": "ba680e64",
+      "nextId": 831,
+      "state": "479337bc",
+      "events": "7ad8da90",
       "rng": {
         "draws": 209,
         "digest": "109cf7ac"
@@ -166,9 +166,9 @@
     {
       "tick": 65,
       "time": 3.25,
-      "nextId": 830,
-      "state": "7b87a20b",
-      "events": "1ff61360",
+      "nextId": 831,
+      "state": "7e717bbf",
+      "events": "98430e8d",
       "rng": {
         "draws": 249,
         "digest": "82d0aae6"
@@ -177,8 +177,8 @@
     {
       "tick": 70,
       "time": 3.5,
-      "nextId": 830,
-      "state": "79fc3aea",
+      "nextId": 831,
+      "state": "b875fe7e",
       "events": "741638a5",
       "rng": {
         "draws": 280,
@@ -188,9 +188,9 @@
     {
       "tick": 75,
       "time": 3.75,
-      "nextId": 830,
-      "state": "07c176b5",
-      "events": "561a9dde",
+      "nextId": 831,
+      "state": "a76d1075",
+      "events": "2c389df4",
       "rng": {
         "draws": 320,
         "digest": "e24ff582"
@@ -199,8 +199,8 @@
     {
       "tick": 80,
       "time": 4,
-      "nextId": 830,
-      "state": "7554b99e",
+      "nextId": 831,
+      "state": "0a40d2ae",
       "events": "741638a5",
       "rng": {
         "draws": 361,
@@ -210,9 +210,9 @@
     {
       "tick": 85,
       "time": 4.25,
-      "nextId": 830,
-      "state": "073de9cc",
-      "events": "b237c670",
+      "nextId": 831,
+      "state": "66609e54",
+      "events": "f8ea2810",
       "rng": {
         "draws": 423,
         "digest": "f5af6f8a"
@@ -221,9 +221,9 @@
     {
       "tick": 90,
       "time": 4.5,
-      "nextId": 830,
-      "state": "e9ed734b",
-      "events": "2a2951c0",
+      "nextId": 831,
+      "state": "64839a07",
+      "events": "f115a578",
       "rng": {
         "draws": 479,
         "digest": "18e760d0"
@@ -232,9 +232,9 @@
     {
       "tick": 95,
       "time": 4.75,
-      "nextId": 830,
-      "state": "a4cb68d1",
-      "events": "1ff61360",
+      "nextId": 831,
+      "state": "ef563081",
+      "events": "98430e8d",
       "rng": {
         "draws": 521,
         "digest": "a07e836e"
@@ -243,8 +243,8 @@
     {
       "tick": 100,
       "time": 5,
-      "nextId": 830,
-      "state": "58ddf3e6",
+      "nextId": 831,
+      "state": "a4b9809a",
       "events": "741638a5",
       "rng": {
         "draws": 571,
@@ -254,9 +254,9 @@
     {
       "tick": 105,
       "time": 5.25,
-      "nextId": 830,
-      "state": "dac19003",
-      "events": "1ae7a09a",
+      "nextId": 831,
+      "state": "26a4d133",
+      "events": "c1eedf73",
       "rng": {
         "draws": 633,
         "digest": "68ec4c5c"
@@ -265,9 +265,9 @@
     {
       "tick": 110,
       "time": 5.5,
-      "nextId": 830,
-      "state": "faf520c6",
-      "events": "43dd84ae",
+      "nextId": 831,
+      "state": "61f3d3ea",
+      "events": "879b8863",
       "rng": {
         "draws": 696,
         "digest": "98a0bd97"
@@ -276,34 +276,34 @@
     {
       "tick": 115,
       "time": 5.75,
-      "nextId": 830,
-      "state": "7c9e0535",
-      "events": "1ff61360",
+      "nextId": 831,
+      "state": "32f8af5d",
+      "events": "98430e8d",
       "rng": {
-        "draws": 738,
-        "digest": "8534fde5"
+        "draws": 739,
+        "digest": "f622eedc"
       }
     },
     {
       "tick": 120,
       "time": 6,
-      "nextId": 830,
-      "state": "43c6a59e",
-      "events": "22c0a372",
+      "nextId": 831,
+      "state": "b9bb494e",
+      "events": "a305f072",
       "rng": {
-        "draws": 807,
-        "digest": "d54de2ac"
+        "draws": 808,
+        "digest": "ca7ec7fa"
       }
     },
     {
       "tick": 120,
       "time": 6,
-      "nextId": 830,
-      "state": "43c6a59e",
+      "nextId": 831,
+      "state": "b9bb494e",
       "events": "741638a5",
       "rng": {
-        "draws": 807,
-        "digest": "d54de2ac"
+        "draws": 808,
+        "digest": "ca7ec7fa"
       },
       "label": "swings",
       "players": [
@@ -359,7 +359,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 820,
+          "entityId": 821,
           "equipment": {
             "chest": "recruit_tunic",
             "mainhand": "worn_sword",
@@ -437,7 +437,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 821,
+          "entityId": 822,
           "equipment": {
             "chest": "footpad_jerkin",
             "mainhand": "rusty_dagger",
@@ -518,7 +518,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 822,
+          "entityId": 823,
           "equipment": {
             "chest": "footpad_jerkin",
             "mainhand": "rusty_hatchet"
@@ -598,7 +598,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 823,
+          "entityId": 824,
           "equipment": {
             "chest": "footpad_jerkin",
             "mainhand": "rusty_hatchet"
@@ -642,14 +642,13 @@
           "cls": "mage",
           "companionUpgrades": {},
           "counters": {
-            "damageDealt": 25
+            "damageDealt": 18
           },
           "craftSkills": {},
           "craftThrottle": {},
           "deedStats": {
             "counters": {
-              "crits": 1,
-              "damageDealt": 25
+              "damageDealt": 18
             },
             "dungeonClears": {},
             "itemsDiscovered": [
@@ -679,7 +678,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 824,
+          "entityId": 825,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -721,7 +720,7 @@
               "name": "Battle Stance",
               "remaining": 3594,
               "school": "physical",
-              "sourceId": 820
+              "sourceId": 821
             }
           ],
           "autoAttack": true,
@@ -735,7 +734,7 @@
           "fallStartY": -0.927754,
           "fiveSecondRule": 105,
           "hp": 79984,
-          "id": 820,
+          "id": 821,
           "inCombat": true,
           "kind": "player",
           "level": 15,
@@ -771,7 +770,7 @@
             "str": 51
           },
           "swingTimer": 0.05,
-          "targetId": 825,
+          "targetId": 826,
           "templateId": "warrior",
           "weapon": {
             "max": 5,
@@ -792,7 +791,7 @@
           "fallStartY": -3.077898,
           "fiveSecondRule": 105,
           "hp": 79963,
-          "id": 821,
+          "id": 822,
           "inCombat": true,
           "kind": "player",
           "level": 15,
@@ -834,7 +833,7 @@
             "str": 31
           },
           "swingTimer": 1.25,
-          "targetId": 826,
+          "targetId": 827,
           "templateId": "rogue",
           "weapon": {
             "dagger": true,
@@ -861,7 +860,7 @@
           "fallStartY": -3.063027,
           "fiveSecondRule": 6,
           "hp": 79975,
-          "id": 822,
+          "id": 823,
           "inCombat": true,
           "kind": "player",
           "level": 15,
@@ -895,7 +894,7 @@
             "str": 28
           },
           "swingTimer": 0.65,
-          "targetId": 827,
+          "targetId": 828,
           "templateId": "hunter",
           "weapon": {
             "max": 5,
@@ -915,7 +914,7 @@
           "fallStartY": 1.247885,
           "fiveSecondRule": 105,
           "hp": 80000,
-          "id": 823,
+          "id": 824,
           "inCombat": true,
           "kind": "player",
           "level": 15,
@@ -950,7 +949,7 @@
             "str": 28
           },
           "swingTimer": 0.65,
-          "targetId": 828,
+          "targetId": 829,
           "templateId": "hunter",
           "weapon": {
             "max": 5,
@@ -970,7 +969,7 @@
           "fallStartY": 1.630524,
           "fiveSecondRule": 105,
           "hp": 80000,
-          "id": 824,
+          "id": 825,
           "inCombat": true,
           "kind": "player",
           "level": 15,
@@ -1004,7 +1003,7 @@
             "str": 10
           },
           "swingTimer": 1.25,
-          "targetId": 829,
+          "targetId": 830,
           "templateId": "mage",
           "weapon": {
             "max": 6,
@@ -1013,7 +1012,7 @@
           }
         },
         {
-          "aggroTargetId": 820,
+          "aggroTargetId": 821,
           "aiState": "attack",
           "combatTimer": 2,
           "comboUntil": -1,
@@ -1025,7 +1024,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 499849,
-          "id": 825,
+          "id": 826,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -1055,11 +1054,11 @@
             "armor": 28
           },
           "swingTimer": 0.65,
-          "tappedById": 820,
+          "tappedById": 821,
           "templateId": "wild_boar",
           "threat": [
             [
-              820,
+              821,
               330
             ]
           ],
@@ -1070,7 +1069,7 @@
           }
         },
         {
-          "aggroTargetId": 821,
+          "aggroTargetId": 822,
           "aiState": "attack",
           "combatTimer": 0.6,
           "comboUntil": -1,
@@ -1082,7 +1081,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 499885,
-          "id": 826,
+          "id": 827,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -1112,11 +1111,11 @@
             "armor": 50
           },
           "swingTimer": 0.05,
-          "tappedById": 821,
+          "tappedById": 822,
           "templateId": "forest_wolf",
           "threat": [
             [
-              821,
+              822,
               117
             ]
           ],
@@ -1127,7 +1126,7 @@
           }
         },
         {
-          "aggroTargetId": 822,
+          "aggroTargetId": 823,
           "aiState": "attack",
           "combatTimer": 1.6,
           "comboUntil": -1,
@@ -1139,7 +1138,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 499927,
-          "id": 827,
+          "id": 828,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -1166,11 +1165,11 @@
             "armor": 50
           },
           "swingTimer": 0.05,
-          "tappedById": 822,
+          "tappedById": 823,
           "templateId": "forest_wolf",
           "threat": [
             [
-              822,
+              823,
               75
             ]
           ],
@@ -1181,7 +1180,7 @@
           }
         },
         {
-          "aggroTargetId": 823,
+          "aggroTargetId": 824,
           "aiState": "chase",
           "combatTimer": 0.85,
           "comboUntil": -1,
@@ -1193,7 +1192,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 499933,
-          "id": 828,
+          "id": 829,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -1222,11 +1221,11 @@
           "stats": {
             "armor": 70
           },
-          "tappedById": 823,
+          "tappedById": 824,
           "templateId": "forest_wolf",
           "threat": [
             [
-              823,
+              824,
               68
             ]
           ],
@@ -1243,7 +1242,7 @@
           }
         },
         {
-          "aggroTargetId": 824,
+          "aggroTargetId": 825,
           "aiState": "chase",
           "combatTimer": 0.1,
           "comboUntil": -1,
@@ -1254,8 +1253,8 @@
           "fallStartY": 0.865514,
           "fiveSecondRule": 99,
           "hostile": true,
-          "hp": 499975,
-          "id": 829,
+          "hp": 499982,
+          "id": 830,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -1284,12 +1283,12 @@
           "stats": {
             "armor": 70
           },
-          "tappedById": 824,
+          "tappedById": 825,
           "templateId": "forest_wolf",
           "threat": [
             [
-              824,
-              26
+              825,
+              19
             ]
           ],
           "wanderTarget": {
@@ -1309,23 +1308,23 @@
     {
       "tick": 125,
       "time": 6.25,
-      "nextId": 830,
-      "state": "f2a0b40f",
-      "events": "3873d341",
+      "nextId": 831,
+      "state": "0b3e567e",
+      "events": "e8e291e1",
       "rng": {
-        "draws": 859,
-        "digest": "0db9b37e"
+        "draws": 860,
+        "digest": "a6fca14f"
       }
     },
     {
       "tick": 126,
       "time": 6.3,
-      "nextId": 830,
-      "state": "0e09f9f4",
+      "nextId": 831,
+      "state": "ae1f3672",
       "events": "741638a5",
       "rng": {
-        "draws": 871,
-        "digest": "dffc95e5"
+        "draws": 872,
+        "digest": "d62aa61c"
       },
       "label": "after-stop",
       "players": [
@@ -1344,14 +1343,14 @@
           "cls": "warrior",
           "companionUpgrades": {},
           "counters": {
-            "damageDealt": 199,
+            "damageDealt": 201,
             "damageTaken": 18
           },
           "craftSkills": {},
           "craftThrottle": {},
           "deedStats": {
             "counters": {
-              "damageDealt": 199
+              "damageDealt": 201
             },
             "dungeonClears": {},
             "itemsDiscovered": [
@@ -1381,7 +1380,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 820,
+          "entityId": 821,
           "equipment": {
             "chest": "recruit_tunic",
             "mainhand": "worn_sword",
@@ -1423,7 +1422,7 @@
           "companionUpgrades": {},
           "counters": {
             "damageDealt": 115,
-            "damageTaken": 37
+            "damageTaken": 46
           },
           "craftSkills": {},
           "craftThrottle": {},
@@ -1459,7 +1458,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 821,
+          "entityId": 822,
           "equipment": {
             "chest": "footpad_jerkin",
             "mainhand": "rusty_dagger",
@@ -1501,7 +1500,7 @@
           "companionUpgrades": {},
           "counters": {
             "damageDealt": 73,
-            "damageTaken": 34
+            "damageTaken": 25
           },
           "craftSkills": {},
           "craftThrottle": {},
@@ -1540,7 +1539,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 822,
+          "entityId": 823,
           "equipment": {
             "chest": "footpad_jerkin",
             "mainhand": "rusty_hatchet"
@@ -1620,7 +1619,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 823,
+          "entityId": 824,
           "equipment": {
             "chest": "footpad_jerkin",
             "mainhand": "rusty_hatchet"
@@ -1664,14 +1663,13 @@
           "cls": "mage",
           "companionUpgrades": {},
           "counters": {
-            "damageDealt": 25
+            "damageDealt": 18
           },
           "craftSkills": {},
           "craftThrottle": {},
           "deedStats": {
             "counters": {
-              "crits": 1,
-              "damageDealt": 25
+              "damageDealt": 18
             },
             "dungeonClears": {},
             "itemsDiscovered": [
@@ -1701,7 +1699,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 824,
+          "entityId": 825,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -1743,16 +1741,7 @@
               "name": "Battle Stance",
               "remaining": 3593.7,
               "school": "physical",
-              "sourceId": 820
-            },
-            {
-              "duration": 10,
-              "id": "battle_trance",
-              "kind": "battle_trance",
-              "name": "Battle Trance",
-              "remaining": 9.7,
-              "school": "physical",
-              "sourceId": 820
+              "sourceId": 821
             }
           ],
           "autoAttack": true,
@@ -1765,13 +1754,13 @@
           "dodgeChance": 0.067,
           "fallStartY": -0.927754,
           "fiveSecondRule": 105.3,
-          "hp": 632,
-          "id": 820,
+          "hp": 79982,
+          "id": 821,
           "inCombat": true,
           "kind": "player",
           "level": 15,
           "lootFfaTimer": "Infinity",
-          "maxHp": 632,
+          "maxHp": 80000,
           "maxResource": 100,
           "moveSpeed": 7,
           "offhandItemId": "eastbrook_buckler",
@@ -1801,7 +1790,7 @@
             "str": 51
           },
           "swingTimer": 1.75,
-          "targetId": 825,
+          "targetId": 826,
           "templateId": "warrior",
           "weapon": {
             "max": 5,
@@ -1812,7 +1801,7 @@
         {
           "aiState": "idle",
           "attackPower": 98,
-          "combatTimer": 0.9,
+          "combatTimer": 0.25,
           "comboUntil": -1,
           "critChance": 0.0835,
           "detonateTimer": "Infinity",
@@ -1820,8 +1809,8 @@
           "dualWielding": true,
           "fallStartY": -3.077898,
           "fiveSecondRule": 105.3,
-          "hp": 79963,
-          "id": 821,
+          "hp": 79954,
+          "id": 822,
           "inCombat": true,
           "kind": "player",
           "level": 15,
@@ -1863,7 +1852,7 @@
             "str": 31
           },
           "swingTimer": 0.95,
-          "targetId": 826,
+          "targetId": 827,
           "templateId": "rogue",
           "weapon": {
             "dagger": true,
@@ -1876,15 +1865,15 @@
           "aiState": "idle",
           "attackPower": 95,
           "autoAttack": true,
-          "combatTimer": 0.25,
+          "combatTimer": 1.9,
           "comboUntil": -1,
           "critChance": 0.0835,
           "detonateTimer": "Infinity",
           "dodgeChance": 0.0835,
           "fallStartY": -3.063027,
           "fiveSecondRule": 6.3,
-          "hp": 79966,
-          "id": 822,
+          "hp": 79975,
+          "id": 823,
           "inCombat": true,
           "kind": "player",
           "level": 15,
@@ -1918,7 +1907,7 @@
             "str": 28
           },
           "swingTimer": 0.35,
-          "targetId": 827,
+          "targetId": 828,
           "templateId": "hunter",
           "weapon": {
             "max": 5,
@@ -1938,7 +1927,7 @@
           "fallStartY": 1.247885,
           "fiveSecondRule": 105.3,
           "hp": 80000,
-          "id": 823,
+          "id": 824,
           "inCombat": true,
           "kind": "player",
           "level": 15,
@@ -1973,7 +1962,7 @@
             "str": 28
           },
           "swingTimer": 0.35,
-          "targetId": 828,
+          "targetId": 829,
           "templateId": "hunter",
           "weapon": {
             "max": 5,
@@ -1993,7 +1982,7 @@
           "fallStartY": 1.630524,
           "fiveSecondRule": 105.3,
           "hp": 80000,
-          "id": 824,
+          "id": 825,
           "inCombat": true,
           "kind": "player",
           "level": 15,
@@ -2027,7 +2016,7 @@
             "str": 10
           },
           "swingTimer": 0.95,
-          "targetId": 829,
+          "targetId": 830,
           "templateId": "mage",
           "weapon": {
             "max": 6,
@@ -2036,7 +2025,7 @@
           }
         },
         {
-          "aggroTargetId": 820,
+          "aggroTargetId": 821,
           "aiState": "attack",
           "combatTimer": 0.3,
           "comboUntil": -1,
@@ -2047,8 +2036,8 @@
           "fallStartY": -0.935789,
           "fiveSecondRule": 99,
           "hostile": true,
-          "hp": 499801,
-          "id": 825,
+          "hp": 499799,
+          "id": 826,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -2078,12 +2067,12 @@
             "armor": 28
           },
           "swingTimer": 0.35,
-          "tappedById": 820,
+          "tappedById": 821,
           "templateId": "wild_boar",
           "threat": [
             [
-              820,
-              437
+              821,
+              439
             ]
           ],
           "weapon": {
@@ -2093,9 +2082,9 @@
           }
         },
         {
-          "aggroTargetId": 821,
+          "aggroTargetId": 822,
           "aiState": "attack",
-          "combatTimer": 0.9,
+          "combatTimer": 0.25,
           "comboUntil": -1,
           "critChance": 0.05,
           "detonateTimer": "Infinity",
@@ -2105,7 +2094,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 499885,
-          "id": 826,
+          "id": 827,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -2135,11 +2124,11 @@
             "armor": 50
           },
           "swingTimer": 1.75,
-          "tappedById": 821,
+          "tappedById": 822,
           "templateId": "forest_wolf",
           "threat": [
             [
-              821,
+              822,
               117
             ]
           ],
@@ -2150,9 +2139,9 @@
           }
         },
         {
-          "aggroTargetId": 822,
+          "aggroTargetId": 823,
           "aiState": "attack",
-          "combatTimer": 0.25,
+          "combatTimer": 1.9,
           "comboUntil": -1,
           "critChance": 0.05,
           "detonateTimer": "Infinity",
@@ -2162,7 +2151,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 499927,
-          "id": 827,
+          "id": 828,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -2189,11 +2178,11 @@
             "armor": 50
           },
           "swingTimer": 1.75,
-          "tappedById": 822,
+          "tappedById": 823,
           "templateId": "forest_wolf",
           "threat": [
             [
-              822,
+              823,
               75
             ]
           ],
@@ -2204,7 +2193,7 @@
           }
         },
         {
-          "aggroTargetId": 823,
+          "aggroTargetId": 824,
           "aiState": "chase",
           "combatTimer": 1.15,
           "comboUntil": -1,
@@ -2216,7 +2205,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 499933,
-          "id": 828,
+          "id": 829,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -2245,11 +2234,11 @@
           "stats": {
             "armor": 70
           },
-          "tappedById": 823,
+          "tappedById": 824,
           "templateId": "forest_wolf",
           "threat": [
             [
-              823,
+              824,
               68
             ]
           ],
@@ -2266,7 +2255,7 @@
           }
         },
         {
-          "aggroTargetId": 824,
+          "aggroTargetId": 825,
           "aiState": "chase",
           "combatTimer": 0.4,
           "comboUntil": -1,
@@ -2277,8 +2266,8 @@
           "fallStartY": 0.865514,
           "fiveSecondRule": 99,
           "hostile": true,
-          "hp": 499975,
-          "id": 829,
+          "hp": 499982,
+          "id": 830,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -2307,12 +2296,12 @@
           "stats": {
             "armor": 70
           },
-          "tappedById": 824,
+          "tappedById": 825,
           "templateId": "forest_wolf",
           "threat": [
             [
-              824,
-              26
+              825,
+              19
             ]
           ],
           "wanderTarget": {
@@ -2332,12 +2321,12 @@
     {
       "tick": 126,
       "time": 6.3,
-      "nextId": 830,
-      "state": "0e09f9f4",
+      "nextId": 831,
+      "state": "ae1f3672",
       "events": "741638a5",
       "rng": {
-        "draws": 871,
-        "digest": "dffc95e5"
+        "draws": 872,
+        "digest": "d62aa61c"
       },
       "label": "final",
       "players": [
@@ -2356,14 +2345,14 @@
           "cls": "warrior",
           "companionUpgrades": {},
           "counters": {
-            "damageDealt": 199,
+            "damageDealt": 201,
             "damageTaken": 18
           },
           "craftSkills": {},
           "craftThrottle": {},
           "deedStats": {
             "counters": {
-              "damageDealt": 199
+              "damageDealt": 201
             },
             "dungeonClears": {},
             "itemsDiscovered": [
@@ -2393,7 +2382,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 820,
+          "entityId": 821,
           "equipment": {
             "chest": "recruit_tunic",
             "mainhand": "worn_sword",
@@ -2435,7 +2424,7 @@
           "companionUpgrades": {},
           "counters": {
             "damageDealt": 115,
-            "damageTaken": 37
+            "damageTaken": 46
           },
           "craftSkills": {},
           "craftThrottle": {},
@@ -2471,7 +2460,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 821,
+          "entityId": 822,
           "equipment": {
             "chest": "footpad_jerkin",
             "mainhand": "rusty_dagger",
@@ -2513,7 +2502,7 @@
           "companionUpgrades": {},
           "counters": {
             "damageDealt": 73,
-            "damageTaken": 34
+            "damageTaken": 25
           },
           "craftSkills": {},
           "craftThrottle": {},
@@ -2552,7 +2541,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 822,
+          "entityId": 823,
           "equipment": {
             "chest": "footpad_jerkin",
             "mainhand": "rusty_hatchet"
@@ -2632,7 +2621,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 823,
+          "entityId": 824,
           "equipment": {
             "chest": "footpad_jerkin",
             "mainhand": "rusty_hatchet"
@@ -2676,14 +2665,13 @@
           "cls": "mage",
           "companionUpgrades": {},
           "counters": {
-            "damageDealt": 25
+            "damageDealt": 18
           },
           "craftSkills": {},
           "craftThrottle": {},
           "deedStats": {
             "counters": {
-              "crits": 1,
-              "damageDealt": 25
+              "damageDealt": 18
             },
             "dungeonClears": {},
             "itemsDiscovered": [
@@ -2713,7 +2701,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 824,
+          "entityId": 825,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -2755,16 +2743,7 @@
               "name": "Battle Stance",
               "remaining": 3593.7,
               "school": "physical",
-              "sourceId": 820
-            },
-            {
-              "duration": 10,
-              "id": "battle_trance",
-              "kind": "battle_trance",
-              "name": "Battle Trance",
-              "remaining": 9.7,
-              "school": "physical",
-              "sourceId": 820
+              "sourceId": 821
             }
           ],
           "autoAttack": true,
@@ -2777,13 +2756,13 @@
           "dodgeChance": 0.067,
           "fallStartY": -0.927754,
           "fiveSecondRule": 105.3,
-          "hp": 632,
-          "id": 820,
+          "hp": 79982,
+          "id": 821,
           "inCombat": true,
           "kind": "player",
           "level": 15,
           "lootFfaTimer": "Infinity",
-          "maxHp": 632,
+          "maxHp": 80000,
           "maxResource": 100,
           "moveSpeed": 7,
           "offhandItemId": "eastbrook_buckler",
@@ -2813,7 +2792,7 @@
             "str": 51
           },
           "swingTimer": 1.75,
-          "targetId": 825,
+          "targetId": 826,
           "templateId": "warrior",
           "weapon": {
             "max": 5,
@@ -2824,7 +2803,7 @@
         {
           "aiState": "idle",
           "attackPower": 98,
-          "combatTimer": 0.9,
+          "combatTimer": 0.25,
           "comboUntil": -1,
           "critChance": 0.0835,
           "detonateTimer": "Infinity",
@@ -2832,8 +2811,8 @@
           "dualWielding": true,
           "fallStartY": -3.077898,
           "fiveSecondRule": 105.3,
-          "hp": 79963,
-          "id": 821,
+          "hp": 79954,
+          "id": 822,
           "inCombat": true,
           "kind": "player",
           "level": 15,
@@ -2875,7 +2854,7 @@
             "str": 31
           },
           "swingTimer": 0.95,
-          "targetId": 826,
+          "targetId": 827,
           "templateId": "rogue",
           "weapon": {
             "dagger": true,
@@ -2888,15 +2867,15 @@
           "aiState": "idle",
           "attackPower": 95,
           "autoAttack": true,
-          "combatTimer": 0.25,
+          "combatTimer": 1.9,
           "comboUntil": -1,
           "critChance": 0.0835,
           "detonateTimer": "Infinity",
           "dodgeChance": 0.0835,
           "fallStartY": -3.063027,
           "fiveSecondRule": 6.3,
-          "hp": 79966,
-          "id": 822,
+          "hp": 79975,
+          "id": 823,
           "inCombat": true,
           "kind": "player",
           "level": 15,
@@ -2930,7 +2909,7 @@
             "str": 28
           },
           "swingTimer": 0.35,
-          "targetId": 827,
+          "targetId": 828,
           "templateId": "hunter",
           "weapon": {
             "max": 5,
@@ -2950,7 +2929,7 @@
           "fallStartY": 1.247885,
           "fiveSecondRule": 105.3,
           "hp": 80000,
-          "id": 823,
+          "id": 824,
           "inCombat": true,
           "kind": "player",
           "level": 15,
@@ -2985,7 +2964,7 @@
             "str": 28
           },
           "swingTimer": 0.35,
-          "targetId": 828,
+          "targetId": 829,
           "templateId": "hunter",
           "weapon": {
             "max": 5,
@@ -3005,7 +2984,7 @@
           "fallStartY": 1.630524,
           "fiveSecondRule": 105.3,
           "hp": 80000,
-          "id": 824,
+          "id": 825,
           "inCombat": true,
           "kind": "player",
           "level": 15,
@@ -3039,7 +3018,7 @@
             "str": 10
           },
           "swingTimer": 0.95,
-          "targetId": 829,
+          "targetId": 830,
           "templateId": "mage",
           "weapon": {
             "max": 6,
@@ -3048,7 +3027,7 @@
           }
         },
         {
-          "aggroTargetId": 820,
+          "aggroTargetId": 821,
           "aiState": "attack",
           "combatTimer": 0.3,
           "comboUntil": -1,
@@ -3059,8 +3038,8 @@
           "fallStartY": -0.935789,
           "fiveSecondRule": 99,
           "hostile": true,
-          "hp": 499801,
-          "id": 825,
+          "hp": 499799,
+          "id": 826,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -3090,12 +3069,12 @@
             "armor": 28
           },
           "swingTimer": 0.35,
-          "tappedById": 820,
+          "tappedById": 821,
           "templateId": "wild_boar",
           "threat": [
             [
-              820,
-              437
+              821,
+              439
             ]
           ],
           "weapon": {
@@ -3105,9 +3084,9 @@
           }
         },
         {
-          "aggroTargetId": 821,
+          "aggroTargetId": 822,
           "aiState": "attack",
-          "combatTimer": 0.9,
+          "combatTimer": 0.25,
           "comboUntil": -1,
           "critChance": 0.05,
           "detonateTimer": "Infinity",
@@ -3117,7 +3096,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 499885,
-          "id": 826,
+          "id": 827,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -3147,11 +3126,11 @@
             "armor": 50
           },
           "swingTimer": 1.75,
-          "tappedById": 821,
+          "tappedById": 822,
           "templateId": "forest_wolf",
           "threat": [
             [
-              821,
+              822,
               117
             ]
           ],
@@ -3162,9 +3141,9 @@
           }
         },
         {
-          "aggroTargetId": 822,
+          "aggroTargetId": 823,
           "aiState": "attack",
-          "combatTimer": 0.25,
+          "combatTimer": 1.9,
           "comboUntil": -1,
           "critChance": 0.05,
           "detonateTimer": "Infinity",
@@ -3174,7 +3153,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 499927,
-          "id": 827,
+          "id": 828,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -3201,11 +3180,11 @@
             "armor": 50
           },
           "swingTimer": 1.75,
-          "tappedById": 822,
+          "tappedById": 823,
           "templateId": "forest_wolf",
           "threat": [
             [
-              822,
+              823,
               75
             ]
           ],
@@ -3216,7 +3195,7 @@
           }
         },
         {
-          "aggroTargetId": 823,
+          "aggroTargetId": 824,
           "aiState": "chase",
           "combatTimer": 1.15,
           "comboUntil": -1,
@@ -3228,7 +3207,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 499933,
-          "id": 828,
+          "id": 829,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -3257,11 +3236,11 @@
           "stats": {
             "armor": 70
           },
-          "tappedById": 823,
+          "tappedById": 824,
           "templateId": "forest_wolf",
           "threat": [
             [
-              823,
+              824,
               68
             ]
           ],
@@ -3278,7 +3257,7 @@
           }
         },
         {
-          "aggroTargetId": 824,
+          "aggroTargetId": 825,
           "aiState": "chase",
           "combatTimer": 0.4,
           "comboUntil": -1,
@@ -3289,8 +3268,8 @@
           "fallStartY": 0.865514,
           "fiveSecondRule": 99,
           "hostile": true,
-          "hp": 499975,
-          "id": 829,
+          "hp": 499982,
+          "id": 830,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -3319,12 +3298,12 @@
           "stats": {
             "armor": 70
           },
-          "tappedById": 824,
+          "tappedById": 825,
           "templateId": "forest_wolf",
           "threat": [
             [
-              824,
-              26
+              825,
+              19
             ]
           ],
           "wanderTarget": {

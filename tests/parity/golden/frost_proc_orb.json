@@ -15,8 +15,8 @@
     {
       "tick": 0,
       "time": 0,
-      "nextId": 821,
-      "state": "1d9c4d78",
+      "nextId": 822,
+      "state": "35daf4d8",
       "events": "741638a5",
       "rng": {
         "draws": 0,
@@ -54,7 +54,7 @@
           },
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 816,
+          "entityId": 817,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -94,7 +94,7 @@
           "fallStartY": 1.5,
           "fiveSecondRule": 99,
           "hp": 54,
-          "id": 816,
+          "id": 817,
           "kind": "player",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -138,9 +138,9 @@
     {
       "tick": 20,
       "time": 1,
-      "nextId": 822,
-      "state": "953cc48e",
-      "events": "851dc1b2",
+      "nextId": 823,
+      "state": "30f976a8",
+      "events": "55c53a67",
       "rng": {
         "draws": 1,
         "digest": "a5a623d7"
@@ -149,9 +149,9 @@
     {
       "tick": 40,
       "time": 2,
-      "nextId": 822,
-      "state": "0fb60dee",
-      "events": "f30a9298",
+      "nextId": 823,
+      "state": "1d1de6c1",
+      "events": "46f33364",
       "rng": {
         "draws": 2,
         "digest": "26adb9c5"
@@ -160,9 +160,9 @@
     {
       "tick": 60,
       "time": 3,
-      "nextId": 822,
-      "state": "a96ca18d",
-      "events": "5e264a36",
+      "nextId": 823,
+      "state": "a3f09d7e",
+      "events": "9a0db3cb",
       "rng": {
         "draws": 145,
         "digest": "499243f8"
@@ -171,9 +171,9 @@
     {
       "tick": 80,
       "time": 4,
-      "nextId": 822,
-      "state": "ea97b8b3",
-      "events": "0dbe71d8",
+      "nextId": 823,
+      "state": "a2c3ef4d",
+      "events": "bf4bed04",
       "rng": {
         "draws": 301,
         "digest": "8cb426c3"
@@ -182,9 +182,9 @@
     {
       "tick": 84,
       "time": 4.2,
-      "nextId": 822,
-      "state": "597bf35c",
-      "events": "be60b8ca",
+      "nextId": 823,
+      "state": "024989dd",
+      "events": "2fb3c1c3",
       "rng": {
         "draws": 345,
         "digest": "603e5a6c"
@@ -258,7 +258,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 816,
+          "entityId": 817,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -301,7 +301,7 @@
               "name": "Icicles",
               "remaining": 29.95,
               "school": "frost",
-              "sourceId": 816,
+              "sourceId": 817,
               "stacks": 5
             }
           ],
@@ -320,7 +320,7 @@
           "fallStartY": 1.5,
           "fiveSecondRule": 0.25,
           "hp": 418,
-          "id": 816,
+          "id": 817,
           "inCombat": true,
           "kind": "player",
           "level": 20,
@@ -353,7 +353,7 @@
             "sta": 33,
             "str": 10
           },
-          "targetId": 821,
+          "targetId": 822,
           "templateId": "mage",
           "weapon": {
             "max": 6,
@@ -371,7 +371,7 @@
               "name": "Frozen Orb",
               "remaining": 2.25,
               "school": "frost",
-              "sourceId": 816,
+              "sourceId": 817,
               "value": 0.7
             },
             {
@@ -381,7 +381,7 @@
               "name": "Rimelance",
               "remaining": 8.95,
               "school": "frost",
-              "sourceId": 816,
+              "sourceId": 817,
               "value": 0.6
             }
           ],
@@ -394,7 +394,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 499792,
-          "id": 821,
+          "id": 822,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -420,11 +420,11 @@
             "z": 2
           },
           "stats": {},
-          "tappedById": 816,
+          "tappedById": 817,
           "templateId": "training_dummy",
           "threat": [
             [
-              816,
+              817,
               208
             ]
           ],
@@ -437,8 +437,8 @@
     {
       "tick": 84,
       "time": 4.2,
-      "nextId": 822,
-      "state": "597bf35c",
+      "nextId": 823,
+      "state": "024989dd",
       "events": "741638a5",
       "rng": {
         "draws": 345,
@@ -513,7 +513,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 816,
+          "entityId": 817,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -556,7 +556,7 @@
               "name": "Icicles",
               "remaining": 29.95,
               "school": "frost",
-              "sourceId": 816,
+              "sourceId": 817,
               "stacks": 5
             }
           ],
@@ -575,7 +575,7 @@
           "fallStartY": 1.5,
           "fiveSecondRule": 0.25,
           "hp": 418,
-          "id": 816,
+          "id": 817,
           "inCombat": true,
           "kind": "player",
           "level": 20,
@@ -608,7 +608,7 @@
             "sta": 33,
             "str": 10
           },
-          "targetId": 821,
+          "targetId": 822,
           "templateId": "mage",
           "weapon": {
             "max": 6,
@@ -626,7 +626,7 @@
               "name": "Frozen Orb",
               "remaining": 2.25,
               "school": "frost",
-              "sourceId": 816,
+              "sourceId": 817,
               "value": 0.7
             },
             {
@@ -636,7 +636,7 @@
               "name": "Rimelance",
               "remaining": 8.95,
               "school": "frost",
-              "sourceId": 816,
+              "sourceId": 817,
               "value": 0.6
             }
           ],
@@ -649,7 +649,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 499792,
-          "id": 821,
+          "id": 822,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -675,11 +675,11 @@
             "z": 2
           },
           "stats": {},
-          "tappedById": 816,
+          "tappedById": 817,
           "templateId": "training_dummy",
           "threat": [
             [
-              816,
+              817,
               208
             ]
           ],
