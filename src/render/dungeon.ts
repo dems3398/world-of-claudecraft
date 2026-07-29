@@ -20,6 +20,7 @@ import { isLitanyModuleId, polygonWallSegments } from '../sim/delve_litany_layou
 import {
   arenaMapForSlot,
   CRYPT_LAYOUT,
+  DAIS_HEIGHT,
   DAWNHOLD_LAYOUT,
   DUNGEON_END_WALL_HW,
   DUNGEON_WALL_HEIGHT,
@@ -33,6 +34,7 @@ import {
   SANCTUM_LAYOUT,
   TEMPLE_LAYOUT,
   TOMB_HD,
+  tombSlotRoll,
   type WallStub,
 } from '../sim/dungeon_layout';
 import { polygonContainsPoint, polygonXAtZ } from '../sim/geometry2d';
@@ -59,7 +61,6 @@ import {
 import { rectShellWallSegments, stubFaceSegments } from './dungeon_wall_segments';
 import { sharedUniforms } from './gfx';
 import { buildLastKeepDressing, ensureLastKeepDressing } from './lastkeep_dressing';
-import { buildOrkadiaFieldInterior } from './orkadia_props';
 import { buildInfernalDecor, ensureInfernalDecorAssets } from './rift_decor';
 import { radialGlowTexture } from './textures';
 import { buildWildheartFieldInterior } from './wildheart_props';
@@ -106,9 +107,6 @@ export type DungeonInteriorVariant =
   // rooms route through the ossuary dressing path, the apse through the finale).
   | 'delve_marsh'
   | 'delve_marsh_apse';
-// NOTE: the 'orkadia' DungeonDef interior is NOT a room-kit variant: it is an
-// open-air war-camp field built by orkadia_props.ts (see buildInterior's early
-// route), so it has no entry in this union.
 
 /** True for any delve module variant (Collapsed Reliquary or Drowned Litany). */
 export function isDelveVariant(variant: DungeonInteriorVariant): boolean {
@@ -771,21 +769,6 @@ export class DungeonInteriors {
     },
   ): Promise<THREE.Group> {
     await ensureDungeonAssets();
-    // Orkadia is the first OPEN-AIR interior (a war-camp field, not a room
-    // kit): it builds from its own preloaded prop GLBs and shared placement
-    // table (src/sim/orkadia_field.ts), so it needs none of the KayKit room
-    // machinery below. Same lazy per-slot contract: the group is positioned at
-    // the claimed slot's origin and added to the scene.
-    if (interior === 'orkadia') {
-      const group = buildOrkadiaFieldInterior({
-        lowGfx: this.lowGfx,
-        flames: this.flames,
-        fireLights: this.fireLights,
-      });
-      group.position.set(ox, 0, oz);
-      this.scene.add(group);
-      return group;
-    }
     if (interior === 'wildheart') {
       const group = buildWildheartFieldInterior({
         lowGfx: this.lowGfx,
@@ -2247,7 +2230,9 @@ export class DungeonInteriors {
       return;
     }
     for (const t of layout.tombs) {
-      const r = hash2(t.x * 3.7, t.z);
+      // The shared per-slot roll: the sim builds the slot's standable collider
+      // from the SAME draw, so the prop drawn here is the surface stood on.
+      const r = tombSlotRoll(t.x, t.z);
       if (variant === 'bastion') {
         if (r < 0.5) {
           p.add('crates_stacked', t.x, 0, t.z - 1.0, hash2(t.z, t.x) * 0.4 - 0.2, 1.0);
@@ -2377,8 +2362,10 @@ export class DungeonInteriors {
     }
   }
 
-  // Boss dais: chunky circular platform of foundation blocks (0.6u high,
-  // walkable — deliberately NO collider, matching the layout contract).
+  // Boss dais: chunky circular platform of foundation blocks (DAIS_HEIGHT
+  // high). The platform is REAL elevation: the sim's interior floor rises to
+  // the same height (world.ts groundHeight via dungeon_floor.ts), so bodies
+  // stand ON these blocks; there is still no obstacle collider.
   private placeDais(
     group: THREE.Group,
     p: Placements,
@@ -2420,26 +2407,48 @@ export class DungeonInteriors {
       const ang = (i / 6) * Math.PI * 2 + 0.35;
       const x = d.x + Math.sin(ang) * rim;
       const z = d.z + Math.cos(ang) * rim;
-      if (variant === 'bastion') p.add('candle_triple', x, 0.6, z, hash2(x, z) * Math.PI, 1.3);
+      if (variant === 'bastion')
+        p.add('candle_triple', x, DAIS_HEIGHT, z, hash2(x, z) * Math.PI, 1.3);
       else if (variant === 'sanctum')
-        p.add(i % 2 ? 'skull_candle' : 'candle_triple', x, 0.6, z, hash2(x, z) * Math.PI, 1.4);
+        p.add(
+          i % 2 ? 'skull_candle' : 'candle_triple',
+          x,
+          DAIS_HEIGHT,
+          z,
+          hash2(x, z) * Math.PI,
+          1.4,
+        );
       else if (variant === 'temple')
-        p.add(i % 2 ? 'candle_triple' : 'shrine_candles', x, 0.6, z, hash2(x, z) * Math.PI, 1.3);
+        p.add(
+          i % 2 ? 'candle_triple' : 'shrine_candles',
+          x,
+          DAIS_HEIGHT,
+          z,
+          hash2(x, z) * Math.PI,
+          1.3,
+        );
       else if (variant === 'delve_finale' || variant === 'delve_marsh_apse')
-        p.add(i % 2 ? 'skull_candle' : 'candle_triple', x, 0.6, z, hash2(x, z) * Math.PI, 1.4);
-      else p.add(i % 2 ? 'skull' : 'candle_lit', x, 0.6, z, hash2(x, z) * Math.PI, 1.3);
+        p.add(
+          i % 2 ? 'skull_candle' : 'candle_triple',
+          x,
+          DAIS_HEIGHT,
+          z,
+          hash2(x, z) * Math.PI,
+          1.4,
+        );
+      else p.add(i % 2 ? 'skull' : 'candle_lit', x, DAIS_HEIGHT, z, hash2(x, z) * Math.PI, 1.3);
     }
     if (variant === 'bastion') {
       // the drowned keep's plunder, heaped behind the dais
-      p.add('chest_gold', d.x - 2.2, 0.6, d.z + d.r - 3.4, Math.PI + 0.3, 1.4);
-      p.add('coin_stack_medium', d.x + 1.8, 0.6, d.z + d.r - 3.2, 0.8, 1.5);
+      p.add('chest_gold', d.x - 2.2, DAIS_HEIGHT, d.z + d.r - 3.4, Math.PI + 0.3, 1.4);
+      p.add('coin_stack_medium', d.x + 1.8, DAIS_HEIGHT, d.z + d.r - 3.2, 0.8, 1.5);
       p.add('trunk_large_A', d.x + 4.6, 0, d.z + d.r + 1.2, Math.PI - 0.4, 1.5);
     }
     if (variant === 'temple') {
       // the goddess's tithe: pearls and coin heaped before the altar
-      p.add('chest_gold', d.x + 2.4, 0.6, d.z + d.r - 3.6, Math.PI - 0.3, 1.4);
-      p.add('coin_stack_medium', d.x - 2.0, 0.6, d.z + d.r - 3.4, -0.7, 1.5);
-      p.add('skull_candle', d.x, 0.68, d.z, 0, 1.6); // the moon-idol at the altar's heart
+      p.add('chest_gold', d.x + 2.4, DAIS_HEIGHT, d.z + d.r - 3.6, Math.PI - 0.3, 1.4);
+      p.add('coin_stack_medium', d.x - 2.0, DAIS_HEIGHT, d.z + d.r - 3.4, -0.7, 1.5);
+      p.add('skull_candle', d.x, DAIS_HEIGHT + 0.08, d.z, 0, 1.6); // the moon-idol at the altar's heart
     }
     if (variant === 'delve_finale' || variant === 'delve_marsh_apse') {
       // Deacon Varric's bell-chamber: low ribcage trophies flanking the south

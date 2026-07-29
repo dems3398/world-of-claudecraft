@@ -56,9 +56,11 @@ const PREFIX_CATEGORY: Record<string, DeedCategory> = {
 };
 
 describe('audited launch totals (literals: update deliberately with the catalog)', () => {
-  it('ships exactly 225 deeds worth 2760 total Renown', () => {
-    expect(DEED_ORDER.length).toBe(225);
-    expect(ALL.reduce((sum, d) => sum + d.renown, 0)).toBe(2760);
+  it('ships exactly 223 deeds worth 2740 total Renown', () => {
+    // The rift loot/deed rebalance base (221 deeds, 2730 Renown) plus the
+    // appended walk-in castle visit pair (2 deeds, renown 5 each).
+    expect(DEED_ORDER.length).toBe(223);
+    expect(ALL.reduce((sum, d) => sum + d.renown, 0)).toBe(2740);
   });
 
   it('ships the audited per-category counts', () => {
@@ -67,7 +69,7 @@ describe('audited launch totals (literals: update deliberately with the catalog)
     expect(byCategory).toEqual({
       progression: 50,
       combat: 10,
-      dungeon: 31,
+      dungeon: 29,
       delve: 13,
       chronicle: 24,
       collection: 28,
@@ -118,10 +120,8 @@ describe('audited launch totals (literals: update deliberately with the catalog)
       'col_perfect_specimen',
       'soc_first_salvage',
       'soc_salvage_50',
-      // The Orkadia and Wildheart Basin dungeon deeds append after the
+      // The Wildheart Basin dungeon deeds append after the
       // Professions 2.0 tail (the release base merge put that tail first).
-      'dgn_orkadia',
-      'dgn_orkadia_heroic',
       'dgn_wildheart_basin',
       'dgn_wildheart_basin_heroic',
       // The walk-in castle visit pair appends last: the Last Keep's deed
@@ -130,13 +130,6 @@ describe('audited launch totals (literals: update deliberately with the catalog)
       'exp_the_last_keep',
       'exp_dawnhold_castle',
     ]);
-    expect(DEEDS.dgn_orkadia.renown).toBe(10);
-    expect(DEEDS.dgn_orkadia_heroic.renown).toBe(10);
-    expect(DEEDS.dgn_orkadia.trigger).toEqual({
-      kind: 'dungeonClears',
-      dungeonId: 'orkadia',
-      count: 1,
-    });
     expect(DEEDS.dgn_wildheart_basin.renown).toBe(10);
     expect(DEEDS.dgn_wildheart_basin_heroic.renown).toBe(10);
     expect(DEEDS.dgn_wildheart_basin.trigger).toEqual({
@@ -354,12 +347,13 @@ describe('frozen trigger + renown catalog (design rule 9: never retro-edit a tri
   // trigger or renown changed; prog_master_gatherer had only its English desc
   // reworded, which this digest deliberately does not cover.
   // Re-baselined at the release/v0.30.0 base merge: the catalog appends the
-  // Orkadia and Wildheart Basin dungeon deed pairs (4 new deeds); no shipped
+  // Wildheart Basin dungeon deed pair (2 new deeds); no shipped
   // trigger or renown changed.
-  // Re-baselined for the walk-in castles: the catalog appends the
-  // exp_the_last_keep / exp_dawnhold_castle visit pair (2 new deeds); no
-  // shipped trigger or renown changed.
-  const FROZEN_CATALOG_SHA256 = 'ba81d5e4e70fe024a0f5d9516e52f2952c7fed778c10251355a164696890e088';
+  // Re-baselined at the procedural-dungeons base merge: the catalog now
+  // carries the upstream rift loot/deed rebalance AND appends the
+  // exp_the_last_keep / exp_dawnhold_castle visit pair (2 new deeds) after
+  // it; regenerated over the merged catalog with the one-liner above.
+  const FROZEN_CATALOG_SHA256 = 'd32d2d0fa69af9846531bba828d43ee06b2aa8b41097fd9a873b68ed227f1d1b';
 
   it('every shipped deed keeps its trigger and renown unchanged', () => {
     const canonical = JSON.stringify(

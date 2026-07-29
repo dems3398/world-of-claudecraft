@@ -27,6 +27,7 @@ import type {
 
 export type { FishingEntry } from './content/items';
 
+import { CASTLE_BLOCKERS } from './castle_layout';
 import {
   AMBERFALL_CAMPS,
   AMBERFALL_ITEMS,
@@ -146,7 +147,6 @@ import {
   NIGHTBLOOM_ZONE,
 } from './content/nightbloom';
 import { NOTICEBOARDS } from './content/noticeboards';
-import { ORKADIA_DUNGEON_DEFS, ORKADIA_MOBS } from './content/orkadia';
 import {
   PALMREACH_CAMPS,
   PALMREACH_ESCORTS,
@@ -367,7 +367,6 @@ export const MOBS: Record<string, MobTemplate> = {
   ...YUMI_MOBS,
   ...REALM_MOBS,
   ...DRAKELANDS_MOBS,
-  ...ORKADIA_MOBS,
   ...WILDHEART_MOBS,
   ...FROSTVEIL_MOBS,
   ...AMBERFALL_MOBS,
@@ -594,6 +593,7 @@ function mergeProps(sets: ZonePropsDef[]): ZonePropsDef {
     mines: sets.flatMap((s) => s.mines),
     docks: sets.flatMap((s) => s.docks),
     tents: sets.flatMap((s) => s.tents),
+    marshReeds: sets.flatMap((s) => s.marshReeds),
     crates: sets.flatMap((s) => s.crates),
     campfires: sets.flatMap((s) => s.campfires),
     mudHuts: sets.flatMap((s) => s.mudHuts),
@@ -710,7 +710,9 @@ export const BUILTIN_WORLD: WorldContent = {
     noticeboards: NOTICEBOARDS,
     graveyards: OVERWORLD_GRAVEYARDS,
   },
-  blockers: JAIL_BLOCKERS,
+  // invisible collision walls: the moderation cage plus the Last Keep's
+  // sealed building slot (castle_layout.ts CASTLE_BLOCKERS)
+  blockers: [...JAIL_BLOCKERS, ...CASTLE_BLOCKERS],
   terrainEdits: JAIL_TERRAIN_EDITS,
 };
 
@@ -869,24 +871,22 @@ export function instanceSlotForZ(z: number): number {
 export const DUNGEONS: Record<string, DungeonDef> = {
   ...DUNGEON_DEFS,
   ...TEMPLE_DUNGEON_DEFS,
-  ...ORKADIA_DUNGEON_DEFS,
   ...WILDHEART_DUNGEON_DEFS,
 };
 
 export const DUNGEON_LIST: DungeonDef[] = Object.values(DUNGEONS).sort((a, b) => a.index - b.index);
 
+// Indexed lookup: dungeonAt runs inside groundHeight's dungeon branch (per
+// entity per tick in a populated instance), so the per-call find() scan and
+// its closure are not welcome there.
+const DUNGEON_BY_INDEX: (DungeonDef | undefined)[] = [];
+for (const d of DUNGEON_LIST) DUNGEON_BY_INDEX[d.index] = d;
+
 export function dungeonByIndex(index: number): DungeonDef | null {
-  return DUNGEON_LIST.find((d) => d.index === index) ?? null;
+  return DUNGEON_BY_INDEX[index] ?? null;
 }
 
 // Which dungeon a far-off instance position belongs to, by x-band.
-// Dungeons occupy the instance x-band from the first slot up to (but not
-// including) the delve band. The Ashen Coliseum sits at a half-slot inside that
-// range (ARENA_X, between dungeon index 5 and 6), so its own tight band is
-// excluded explicitly. This lets the Orkadia slot (index 6, instance origin
-// ARENA_X + 300: past the arena footprint, west of the delve band) resolve as a
-// dungeon instead of being swallowed by the old `x >= ARENA_X_MIN` cutoff, which
-// left its interior unbuilt and its colliders unresolved (a pitch-black room).
 export function dungeonAt(x: number): DungeonDef | null {
   if (x >= DUNGEON_OVERFLOW_X_BASE - 300) {
     const index = DUNGEON_OVERFLOW_INDEX + Math.round((x - DUNGEON_OVERFLOW_X_BASE) / 600);
@@ -912,11 +912,6 @@ export const ARENA_X = INSTANCE_X_BASE + 4200; // arena instances share this x; 
 // geometry through this boundary, so using the centreline would leave the
 // arena's entire west half attached to the neighboring dungeon band.
 export const ARENA_X_MIN = ARENA_X - (DUNGEON_WALL_X + DUNGEON_WALL_HW + 1);
-// The band's EAST bound stays tight: the gap east of the arena holds the
-// Orkadia dungeon slot (index 6, origin ARENA_X + 300), which must classify
-// as a dungeon, not the arena. The bound sits at the midpoint between the
-// arena and the Orkadia slot so each footprint stays comfortably on its own
-// side.
 export const ARENA_X_MAX = ARENA_X + 150; // x at/after this = past the arena band
 export const ARENA_SLOT_COUNT = 4; // concurrent 1v1 matches the world can host
 const ARENA_Z0 = -1250;
@@ -927,7 +922,7 @@ export function arenaOrigin(slot: number): { x: number; z: number } {
 }
 
 export function isArenaPos(x: number): boolean {
-  return x >= ARENA_X_MIN && x < ARENA_X_MAX;
+  return x >= ARENA_X_MIN && x < DELVE_BAND_X_MIN;
 }
 
 // Nearest arena instance origin to a far-off position, matched by z-band (the

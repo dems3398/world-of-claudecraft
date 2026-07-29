@@ -344,6 +344,7 @@ export const ja_JP: EnTranslations = {
       "countdown": "スタック解除：{seconds}",
       "completed": "到達可能な最寄りの安全な場所へ移動しました。",
       "completedAtGraveyard": "魂は最寄りの墓地へ戻りました。霊魂の癒し手に話しかけ、番人の代償を受けてください。",
+      "revivedAtGraveyard": "最寄りの墓地へ戻され、蘇生しました。番人の代償があなたにのしかかっています。",
       "cancelledMoved": "移動したため、スタック解除をキャンセルしました。",
       "cancelledDamaged": "ダメージを受けたため、スタック解除をキャンセルしました。",
       "cancelledCombat": "戦闘に入ったため、スタック解除をキャンセルしました。",
@@ -692,7 +693,7 @@ export const ja_JP: EnTranslations = {
       "railSol": "SOL",
       "railUsdc": "USDC",
       "railWoc": "WOC",
-      "railWocDiscount": "20%オフ",
+      "railWocDiscount": "{percent}%オフ",
       "railWocUnavailable": "WOC価格は現在利用できません。",
       "railNativeUnavailable": "SOL/WOCは利用不可",
       "amountLabel": "数量",
@@ -1561,6 +1562,7 @@ export const ja_JP: EnTranslations = {
       "harvestButton": "採取",
       "harvestTooltip": "チェックした部位を採取します。各死体は早い者勝ちで一度だけ採取できます。戦利品は取りません。",
       "concentrateHint": "選ぶ部位が少ないほど、各部位の品質が高くなります。",
+      "nothingSelectedYields": "選んだ部位はどれも、この死体から採取できません。",
       "alreadyHarvested": "この死体はすでに採取されています。",
       "componentAria": "{component}を採取",
       "components": {
@@ -2124,8 +2126,8 @@ export const ja_JP: EnTranslations = {
       }
     },
     "marketIndicator": {
-      "aria": "世界市場の受け取り待ち",
-      "tip": "ゴールドやアイテムが商人のもとで受け取りを待っています。"
+      "aria": "世界市場の売上またはアイテムが受け取り待ち",
+      "tip": "売上金または返品アイテムが商人のもとで受け取りを待っています。"
     },
     "noticeboard": {
       "empty": "何も貼られていないようだ。"
@@ -2269,6 +2271,9 @@ export const ja_JP: EnTranslations = {
       "notReady": "この資源ノードはまだあなたのために再生していません。",
       "gatherLine": "{name}を採集した。",
       "gatherLineQty": "{name}を{qty}個採集した。",
+      "harvestLine": "{name}を剥ぎ取った。",
+      "harvestLineQty": "{name}を{qty}個剥ぎ取った。",
+      "harvestSpecimenLine": "さらに{name}を得た。",
       "catchLine": "{name}を釣り上げた",
       "biteLine": "何かが食いついた！",
       "gotAwayLine": "逃げられてしまった。",
@@ -2450,6 +2455,7 @@ export const ja_JP: EnTranslations = {
       "empty": "既知のレシピはありません。",
       "resultAria": "{name}を製作",
       "craftedToast": "製作しました:{name}",
+      "craftedToastQty": "製作しました:{name} x{qty}",
       "insufficientMaterials": "材料が不足しています。",
       "unknownRecipe": "そのレシピは存在しません。",
       "comboRequirementUnmet": "その組み合わせレシピに必要な両方の生産スキルの熟練度に達していません。",
@@ -2542,7 +2548,13 @@ export const ja_JP: EnTranslations = {
     },
     "enchanting": {
       "disenchantedLine": "{item}を魔力分解した。",
+      "disenchantedYield": "{item}を魔力分解して{material}にした。",
+      "disenchantedYieldQty": "{item}を魔力分解して{material}{qty}個にした。",
+      "disenchantedAlso": "さらに{material}を得た。",
+      "disenchantedAlsoQty": "さらに{material}を{qty}個得た。",
       "salvagedLine": "{item}を解体した。",
+      "salvagedYield": "{item}を解体して{material}にした。",
+      "salvagedYieldQty": "{item}を解体して{material}{qty}個にした。",
       "enchantAppliedLine": "{item}に{enchant}をエンチャントした。",
       "notHeld": "そのアイテムを所持していません。",
       "notDisenchantable": "それは魔力分解できません。",
@@ -2579,9 +2591,14 @@ export const ja_JP: EnTranslations = {
       "sameEnchant": "そのアイテムにはすでに同じエンチャントが付与されています。",
       "replaceTag": "{enchant}を置き換え",
       "sameEnchantTag": "付与済み",
+      "plainTag": "エンチャントなし",
       "replaceConfirmTitle": "{item}のエンチャントを置き換えますか？",
       "replaceConfirmBody": "{item}の{old}を{new}に置き換えます。",
       "replaceConfirmNoRefund": "古いエンチャントは破棄され、素材は返却されません。この操作は取り消せません。",
+      "replaceConfirmKeeps": "保持: {kept}",
+      "replaceConfirmKeepsSigner": "製作者の刻印",
+      "replaceConfirmKeepsMasterwork": "傑作ボーナス",
+      "replaceConfirmKeepsBond": "受注品のバインド",
       "replaceConfirmCost": "費用: {cost}",
       "replaceConfirmCostItem": "{name} {count}個",
       "replaceConfirmAccept": "置き換える"
@@ -2792,6 +2809,14 @@ export const ja_JP: EnTranslations = {
       "lbEmpty": "ランク入りした年代記作家はまだいません。",
       "broadcastsLabel": "功績の達成をギルドとフレンドに共有する",
       "titledName": "{name}【{title}】"
+    },
+    "continentMap": {
+      "title": "ワールドマップ",
+      "summary": "ワールドマップ。地域を選ぶとその地図が開きます。",
+      "toWorld": "ワールドマップ",
+      "toZone": "Zone map",
+      "toggleAria": "ワールドマップとゾーンマップを切り替える",
+      "levels": "レベル {min} から {max}"
     }
   },
   "gatherEvent": {
@@ -3646,7 +3671,6 @@ export const ja_JP: EnTranslations = {
       "bastionBody": "沼地に呑まれて失われた水没の要塞。溺れた守備兵と、満ちゆく潮そのものに守られています。",
       "templeBody": "沼地の道から外れた場所に沈む祠。好奇心旺盛で、しっかり備えた者のための寄り道です。",
       "sanctumBody": "ソーンピークの暗き中心。カルトの長きにわたる企てが、おぞましい頂点に達する場所です。",
-      "orkadiaBody": "ドレイクランドの黒い火山岩に構えた残虐なオークの戦営。毒々しい緑の戦火が照らす開けた野原だ。血牙の兵卒と鉄皮の略奪者を斬り伏せ、髑髏の壇上に鎮座する軍団長グロモク・スカルクリーヴァーへと至れ。",
       "wildheartBody": "温かな雨に濡れた密林のカルデラ。翡翠色の泉を囲む二本の高い狩猟路を進み、獣の巣と祖霊の遺跡を越えて、儀式のピラミッドでズルガーに挑め。",
       "raidName": "エンドコンテンツのレイド",
       "raidBody": "封じられた王家の扉の奥で、10人用の試練が待ち受けます。複数段階の戦いと、レイド全員で力を合わせて封じねばならない不死の力です。挑む資格を勝ち取り、9人の仲間を連れて挑みましょう。",
@@ -6949,6 +6973,7 @@ export const ja_JP: EnTranslations = {
       "filterTypeAll": "すべての種類",
       "filterTypeWeapon": "武器",
       "filterTypeArmor": "防具",
+      "filterTypeBag": "バッグ",
       "filterTypeConsumable": "消耗品",
       "filterTypeMaterial": "素材",
       "filterTypeCosmetic": "外見",
@@ -6962,6 +6987,8 @@ export const ja_JP: EnTranslations = {
       "armorMail": "鎖防具",
       "filterWeaponType": "武器の種類",
       "filterWeaponAll": "すべての武器",
+      "filterBagSize": "バッグの容量",
+      "filterBagAll": "すべてのバッグ",
       "filterPrimaryStat": "メイン能力値",
       "filterPrimaryStatAll": "すべてのメイン能力値",
       "filterRarity": "レア度",
@@ -9513,6 +9540,9 @@ export const ja_JP: EnTranslations = {
       "heart_of_the_rift": {
         "name": "リフトの心臓"
       },
+      "voidsong_dirk": {
+        "name": "ヴォイドソング、裂かれし帳の短剣"
+      },
       "wildheart_tuskblade": {
         "name": "ワイルドハートの牙大剣"
       },
@@ -10987,30 +11017,6 @@ export const ja_JP: EnTranslations = {
       },
       "rift_boss_pitlord": {
         "name": "奈落の王アズゴラス"
-      },
-      "orkadia_grunt": {
-        "name": "血牙の兵卒"
-      },
-      "orkadia_marauder": {
-        "name": "鉄皮の略奪者"
-      },
-      "orkadia_axethrower": {
-        "name": "血牙の斧投げ"
-      },
-      "orkadia_fel_shaman": {
-        "name": "灰骨のフェルシャーマン"
-      },
-      "orkadia_beast_handler": {
-        "name": "鉄皮の戦獣使い"
-      },
-      "orkadia_siege_brute": {
-        "name": "オルカディアの攻城兵"
-      },
-      "orkadia_banner_captain": {
-        "name": "黒旗の隊長"
-      },
-      "orkadia_warlord": {
-        "name": "軍団長グロモク・スカルクリーヴァー"
       },
       "wildheart_stalker": {
         "name": "蔦爪の追跡者"
@@ -14123,11 +14129,6 @@ export const ja_JP: EnTranslations = {
         "name": "ナイスラクシスのレイドアリーナ",
         "enterText": "封印された王家の扉を通り抜けます。",
         "leaveText": "ソーンピークの冷たい空気へ戻ります。"
-      },
-      "orkadia": {
-        "name": "オルカディア",
-        "enterText": "戦火が緑に燃え上がる。オルカディアの戦営はお前の来訪を知った。",
-        "leaveText": "斬り開いて外へ出ると、ドレイクランドの灰混じりの風が吹きつけた。"
       },
       "wildheart_basin": {
         "name": "ワイルドハート盆地",

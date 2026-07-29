@@ -344,6 +344,7 @@ export const zh_TW: EnTranslations = {
       "countdown": "脫困：{seconds}",
       "completed": "已移動到最近且可到達的安全位置。",
       "completedAtGraveyard": "你的靈魂已返回最近的墓地。與靈魂醫者交談並接受守護者的代價。",
+      "revivedAtGraveyard": "你已被送回最近的墓地並復活。守護者的代價正壓在你身上。",
       "cancelledMoved": "你進行了移動，脫困已取消。",
       "cancelledDamaged": "你受到了傷害，脫困已取消。",
       "cancelledCombat": "你進入了戰鬥，脫困已取消。",
@@ -692,7 +693,7 @@ export const zh_TW: EnTranslations = {
       "railSol": "SOL",
       "railUsdc": "USDC",
       "railWoc": "WOC",
-      "railWocDiscount": "優惠 20%",
+      "railWocDiscount": "優惠 {percent}%",
       "railWocUnavailable": "WOC 定價目前無法使用。",
       "railNativeUnavailable": "SOL/WOC 無法使用",
       "amountLabel": "數量",
@@ -1561,6 +1562,7 @@ export const zh_TW: EnTranslations = {
       "harvestButton": "採集",
       "harvestTooltip": "採集勾選的部位。每具屍體只能被採集一次，先到先得。不會拾取戰利品。",
       "concentrateHint": "選擇的部位越少，每個部位的品質越高。",
+      "nothingSelectedYields": "你選擇的部位都無法從這具屍體上採集。",
       "alreadyHarvested": "這具屍體已經被採集過了。",
       "componentAria": "採集{component}",
       "components": {
@@ -2124,8 +2126,8 @@ export const zh_TW: EnTranslations = {
       }
     },
     "marketIndicator": {
-      "aria": "世界市場待領取物品",
-      "tip": "有金幣或物品正在商人處等待你領取。"
+      "aria": "世界市場收益或物品待領取",
+      "tip": "銷售收益或退回物品正在商人處等待你領取。"
     },
     "noticeboard": {
       "empty": "看起來沒有張貼任何內容。"
@@ -2269,6 +2271,9 @@ export const zh_TW: EnTranslations = {
       "notReady": "這個資源節點尚未為你重新生成。",
       "gatherLine": "你採集了：{name}。",
       "gatherLineQty": "你採集了：{name} x{qty}。",
+      "harvestLine": "你剝取了：{name}。",
+      "harvestLineQty": "你剝取了：{name} x{qty}。",
+      "harvestSpecimenLine": "你還獲得了 {name}。",
       "catchLine": "你釣上了：{name}",
       "biteLine": "有東西上鉤了！",
       "gotAwayLine": "牠跑掉了。",
@@ -2450,6 +2455,7 @@ export const zh_TW: EnTranslations = {
       "empty": "尚無已知配方。",
       "resultAria": "製作{name}",
       "craftedToast": "已製作:{name}",
+      "craftedToastQty": "已製作:{name} x{qty}",
       "insufficientMaterials": "你沒有足夠的材料。",
       "unknownRecipe": "該配方不存在。",
       "comboRequirementUnmet": "你尚未達到該配方所需組合的兩項製造技能等級。",
@@ -2542,7 +2548,13 @@ export const zh_TW: EnTranslations = {
     },
     "enchanting": {
       "disenchantedLine": "你分解了 {item}。",
+      "disenchantedYield": "你將 {item} 分解為 {material}。",
+      "disenchantedYieldQty": "你將 {item} 分解為 {material} x{qty}。",
+      "disenchantedAlso": "你還獲得了 {material}。",
+      "disenchantedAlsoQty": "你還獲得了 {material} x{qty}。",
       "salvagedLine": "你拆解了 {item}。",
+      "salvagedYield": "你將 {item} 拆解為 {material}。",
+      "salvagedYieldQty": "你將 {item} 拆解為 {material} x{qty}。",
       "enchantAppliedLine": "你為 {item} 施加了 {enchant}。",
       "notHeld": "你沒有那件物品。",
       "notDisenchantable": "你無法分解那件物品。",
@@ -2579,9 +2591,14 @@ export const zh_TW: EnTranslations = {
       "sameEnchant": "那件物品已經擁有該附魔。",
       "replaceTag": "替換{enchant}",
       "sameEnchantTag": "已施加",
+      "plainTag": "未附魔",
       "replaceConfirmTitle": "替換 {item} 上的附魔？",
       "replaceConfirmBody": "這會將 {item} 上的 {old} 替換為 {new}。",
       "replaceConfirmNoRefund": "舊附魔將被摧毀，材料不予退還。此操作無法復原。",
+      "replaceConfirmKeeps": "保留：{kept}",
+      "replaceConfirmKeepsSigner": "製作者印記",
+      "replaceConfirmKeepsMasterwork": "傑作加成",
+      "replaceConfirmKeepsBond": "委託綁定",
       "replaceConfirmCost": "費用：{cost}",
       "replaceConfirmCostItem": "{name} {count} 個",
       "replaceConfirmAccept": "替換"
@@ -2792,6 +2809,14 @@ export const zh_TW: EnTranslations = {
       "lbEmpty": "尚無上榜的編年史家。",
       "broadcastsLabel": "與公會和好友分享功績達成",
       "titledName": "{name}【{title}】"
+    },
+    "continentMap": {
+      "title": "世界地圖",
+      "summary": "世界地圖。選擇一個地區以開啟其地圖。",
+      "toWorld": "世界地圖",
+      "toZone": "Zone map",
+      "toggleAria": "在世界地圖與地區地圖之間切換",
+      "levels": "等級 {min} 至 {max}"
     }
   },
   "gatherEvent": {
@@ -3646,7 +3671,6 @@ export const zh_TW: EnTranslations = {
       "bastionBody": "一座沉入沼澤、被遺忘的要塞，由溺亡的守軍與不斷上漲的潮水本身所據守。",
       "templeBody": "沼澤大道旁一座沉沒的神龕，是為好奇且準備充分者預備的支線之路。",
       "sanctumBody": "棘峰的黑暗核心，邪教漫長的圖謀在此達到恐怖的頂點。",
-      "orkadiaBody": "一座盤踞在德雷克蘭黑色火山岩上的殘暴獸人戰營，開闊的戰場由劇毒的綠色戰火照亮。殺穿血牙兵卒與鐵皮劫掠者，直取盤踞在頭骨高台上的督軍格羅莫克·碎顱者。",
       "wildheartBody": "一座被暖雨浸透的叢林火山口，兩條高起的獵徑環繞著碧色深潭。穿過獸巢與先祖遺跡，在儀式金字塔上迎戰祖爾加。",
       "raidName": "最終團隊副本",
       "raidBody": "在一道封印的皇家大門之後，等待著一場十人試煉：一場多階段的戰鬥，以及一股整個團隊必須齊心遏止的不死力量。先掙得入內的資格，再帶上九位夥伴。",
@@ -6949,6 +6973,7 @@ export const zh_TW: EnTranslations = {
       "filterTypeAll": "全部類型",
       "filterTypeWeapon": "武器",
       "filterTypeArmor": "護甲",
+      "filterTypeBag": "背包",
       "filterTypeConsumable": "消耗品",
       "filterTypeMaterial": "材料",
       "filterTypeCosmetic": "外觀",
@@ -6962,6 +6987,8 @@ export const zh_TW: EnTranslations = {
       "armorMail": "鎖甲",
       "filterWeaponType": "武器類型",
       "filterWeaponAll": "全部武器",
+      "filterBagSize": "背包容量",
+      "filterBagAll": "全部背包",
       "filterPrimaryStat": "主要屬性",
       "filterPrimaryStatAll": "任意主要屬性",
       "filterRarity": "稀有度",
@@ -9513,6 +9540,9 @@ export const zh_TW: EnTranslations = {
       "heart_of_the_rift": {
         "name": "裂隙之心"
       },
+      "voidsong_dirk": {
+        "name": "虛空之歌，裂帷短匕"
+      },
       "wildheart_tuskblade": {
         "name": "荒野之心獠牙巨刃"
       },
@@ -10987,30 +11017,6 @@ export const zh_TW: EnTranslations = {
       },
       "rift_boss_pitlord": {
         "name": "深淵之主阿茲戈拉斯"
-      },
-      "orkadia_grunt": {
-        "name": "血牙兵卒"
-      },
-      "orkadia_marauder": {
-        "name": "鐵皮劫掠者"
-      },
-      "orkadia_axethrower": {
-        "name": "血牙擲斧手"
-      },
-      "orkadia_fel_shaman": {
-        "name": "灰骨邪能薩滿"
-      },
-      "orkadia_beast_handler": {
-        "name": "鐵皮戰獸馴獸師"
-      },
-      "orkadia_siege_brute": {
-        "name": "奧卡迪亞攻城蠻兵"
-      },
-      "orkadia_banner_captain": {
-        "name": "黑旗隊長"
-      },
-      "orkadia_warlord": {
-        "name": "督軍格羅莫克·碎顱者"
       },
       "wildheart_stalker": {
         "name": "藤爪潛獵者"
@@ -14123,11 +14129,6 @@ export const zh_TW: EnTranslations = {
         "name": "尼思拉克西斯團隊競技場",
         "enterText": "你穿過封印的王室之門。",
         "leaveText": "你回到荊峰的寒冷空氣中。"
-      },
-      "orkadia": {
-        "name": "奧卡迪亞",
-        "enterText": "戰火驟然泛起綠光。奧卡迪亞的戰營已知你到來。",
-        "leaveText": "你殺出重圍，回到德雷克蘭灰燼瀰漫的勁風之中。"
       },
       "wildheart_basin": {
         "name": "荒野之心盆地",

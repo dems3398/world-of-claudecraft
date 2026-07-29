@@ -13,13 +13,13 @@
     "Final Stand enrage at 5% + grantNythraxisLockout (raidLockouts) + onBossDeath death dialogue",
     "class:warrior"
   ],
-  "draws": 6183,
-  "drawDigest": "fa0d646a",
+  "draws": 6018,
+  "drawDigest": "5da34be4",
   "frames": [
     {
       "tick": 0,
       "time": 0,
-      "nextId": 834,
+      "nextId": 820,
       "state": "5bc471b0",
       "events": "741638a5",
       "rng": {
@@ -33,12 +33,12 @@
     {
       "tick": 1,
       "time": 0.05,
-      "nextId": 844,
-      "state": "3cdc9165",
-      "events": "45cdf1b8",
+      "nextId": 830,
+      "state": "7326a2bb",
+      "events": "3f8ea115",
       "rng": {
         "draws": 4,
-        "digest": "58a333ac"
+        "digest": "9261d156"
       },
       "label": "engage",
       "players": [
@@ -57,7 +57,7 @@
           "cls": "warrior",
           "companionUpgrades": {},
           "counters": {
-            "damageTaken": 1448
+            "damageTaken": 1720
           },
           "craftSkills": {},
           "craftThrottle": {},
@@ -109,7 +109,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 834,
+          "entityId": 820,
           "equipment": {
             "chest": "recruit_tunic",
             "mainhand": "worn_sword",
@@ -200,7 +200,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 835,
+          "entityId": 821,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -290,7 +290,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 836,
+          "entityId": 822,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -380,7 +380,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 837,
+          "entityId": 823,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -470,7 +470,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 838,
+          "entityId": 824,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -512,7 +512,7 @@
               "name": "Battle Stance",
               "remaining": 3599.95,
               "school": "physical",
-              "sourceId": 834
+              "sourceId": 820
             }
           ],
           "blockChance": 0.05,
@@ -523,7 +523,7 @@
           "dodgeChance": 0.0695,
           "fiveSecondRule": 99.05,
           "hp": 50000,
-          "id": 834,
+          "id": 820,
           "inCombat": true,
           "kind": "player",
           "level": 20,
@@ -540,7 +540,7 @@
             "z": -1160
           },
           "potionCooldownUntil": -1,
-          "resource": 79.64,
+          "resource": 94.6,
           "resourceType": "rage",
           "spawnPos": {
             "x": 2,
@@ -573,7 +573,7 @@
           "dodgeChance": 0.056,
           "fiveSecondRule": 99.05,
           "hp": 50000,
-          "id": 835,
+          "id": 821,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -621,7 +621,7 @@
           "dodgeChance": 0.056,
           "fiveSecondRule": 99.05,
           "hp": 50000,
-          "id": 836,
+          "id": 822,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -669,7 +669,7 @@
           "dodgeChance": 0.056,
           "fiveSecondRule": 99.05,
           "hp": 50000,
-          "id": 837,
+          "id": 823,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -717,7 +717,7 @@
           "dodgeChance": 0.056,
           "fiveSecondRule": 99.05,
           "hp": 50000,
-          "id": 838,
+          "id": 824,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -756,7 +756,7 @@
           }
         },
         {
-          "aggroTargetId": 834,
+          "aggroTargetId": 820,
           "aiState": "attack",
           "comboUntil": -1,
           "critChance": 0.05,
@@ -766,7 +766,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 120000,
-          "id": 839,
+          "id": 825,
           "inCombat": true,
           "kind": "mob",
           "level": 20,
@@ -804,7 +804,7 @@
           "templateId": "nythraxis_scourge_of_thornpeak",
           "threat": [
             [
-              834,
+              820,
               1000
             ]
           ],
@@ -819,56 +819,56 @@
     {
       "tick": 10,
       "time": 0.5,
-      "nextId": 844,
-      "state": "5b5fb297",
+      "nextId": 830,
+      "state": "fb864a41",
       "events": "741638a5",
       "rng": {
         "draws": 4,
-        "digest": "58a333ac"
+        "digest": "9261d156"
       }
     },
     {
       "tick": 20,
       "time": 1,
-      "nextId": 844,
-      "state": "ef52c88e",
-      "events": "b7b1a34e",
+      "nextId": 830,
+      "state": "70ba90fe",
+      "events": "bc665acf",
       "rng": {
         "draws": 4,
-        "digest": "58a333ac"
+        "digest": "9261d156"
       }
     },
     {
       "tick": 30,
       "time": 1.5,
-      "nextId": 844,
-      "state": "dd6c3a7c",
+      "nextId": 830,
+      "state": "2890b9f6",
       "events": "741638a5",
       "rng": {
         "draws": 4,
-        "digest": "58a333ac"
+        "digest": "9261d156"
       }
     },
     {
       "tick": 40,
       "time": 2,
-      "nextId": 844,
-      "state": "e172c9a5",
+      "nextId": 830,
+      "state": "985fbd1b",
       "events": "741638a5",
       "rng": {
         "draws": 4,
-        "digest": "58a333ac"
+        "digest": "9261d156"
       }
     },
     {
       "tick": 42,
       "time": 2.1,
-      "nextId": 846,
-      "state": "3ce9747c",
-      "events": "b622c37f",
+      "nextId": 832,
+      "state": "b469d3dc",
+      "events": "1eda8461",
       "rng": {
         "draws": 18,
-        "digest": "b9bbc00f"
+        "digest": "7c61dd67"
       },
       "label": "phase1-adds",
       "players": [
@@ -887,7 +887,7 @@
           "cls": "warrior",
           "companionUpgrades": {},
           "counters": {
-            "damageTaken": 1448
+            "damageTaken": 1720
           },
           "craftSkills": {},
           "craftThrottle": {},
@@ -939,7 +939,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 834,
+          "entityId": 820,
           "equipment": {
             "chest": "recruit_tunic",
             "mainhand": "worn_sword",
@@ -1030,7 +1030,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 835,
+          "entityId": 821,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -1120,7 +1120,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 836,
+          "entityId": 822,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -1210,7 +1210,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 837,
+          "entityId": 823,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -1300,7 +1300,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 838,
+          "entityId": 824,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -1342,7 +1342,7 @@
               "name": "Battle Stance",
               "remaining": 3597.9,
               "school": "physical",
-              "sourceId": 834
+              "sourceId": 820
             }
           ],
           "blockChance": 0.05,
@@ -1354,7 +1354,7 @@
           "dodgeChance": 0.0695,
           "fiveSecondRule": 101.1,
           "hp": 50000,
-          "id": 834,
+          "id": 820,
           "inCombat": true,
           "kind": "player",
           "level": 20,
@@ -1371,7 +1371,7 @@
             "z": -1160
           },
           "potionCooldownUntil": -1,
-          "resource": 79.64,
+          "resource": 94.6,
           "resourceType": "rage",
           "spawnPos": {
             "x": 2,
@@ -1404,7 +1404,7 @@
           "dodgeChance": 0.056,
           "fiveSecondRule": 101.1,
           "hp": 50000,
-          "id": 835,
+          "id": 821,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -1452,7 +1452,7 @@
           "dodgeChance": 0.056,
           "fiveSecondRule": 101.1,
           "hp": 50000,
-          "id": 836,
+          "id": 822,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -1500,7 +1500,7 @@
           "dodgeChance": 0.056,
           "fiveSecondRule": 101.1,
           "hp": 50000,
-          "id": 837,
+          "id": 823,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -1548,7 +1548,7 @@
           "dodgeChance": 0.056,
           "fiveSecondRule": 101.1,
           "hp": 50000,
-          "id": 838,
+          "id": 824,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -1587,7 +1587,7 @@
           }
         },
         {
-          "aggroTargetId": 834,
+          "aggroTargetId": 820,
           "aiState": "attack",
           "combatTimer": 2.05,
           "comboUntil": -1,
@@ -1598,7 +1598,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 120000,
-          "id": 839,
+          "id": 825,
           "inCombat": true,
           "kind": "mob",
           "level": 20,
@@ -1634,14 +1634,14 @@
             "armor": 798
           },
           "summonedIds": [
-            844,
-            845
+            830,
+            831
           ],
           "swingTimer": 0.55,
           "templateId": "nythraxis_scourge_of_thornpeak",
           "threat": [
             [
-              834,
+              820,
               1000
             ]
           ],
@@ -1652,7 +1652,7 @@
           }
         },
         {
-          "aggroTargetId": 834,
+          "aggroTargetId": 820,
           "aiState": "chase",
           "combatTimer": 99.05,
           "comboUntil": -1,
@@ -1663,7 +1663,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 3137,
-          "id": 844,
+          "id": 830,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -1694,7 +1694,7 @@
           "templateId": "nythraxis_skeleton_warrior",
           "threat": [
             [
-              834,
+              820,
               750
             ]
           ],
@@ -1705,7 +1705,7 @@
           }
         },
         {
-          "aggroTargetId": 834,
+          "aggroTargetId": 820,
           "aiState": "chase",
           "combatTimer": 99.05,
           "comboUntil": -1,
@@ -1716,7 +1716,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 3137,
-          "id": 845,
+          "id": 831,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -1747,7 +1747,7 @@
           "templateId": "nythraxis_skeleton_warrior",
           "threat": [
             [
-              834,
+              820,
               750
             ]
           ],
@@ -1762,12 +1762,12 @@
     {
       "tick": 43,
       "time": 2.15,
-      "nextId": 847,
-      "state": "5e686a14",
-      "events": "a1cf4288",
+      "nextId": 833,
+      "state": "2dffa52e",
+      "events": "c50a0153",
       "rng": {
         "draws": 28,
-        "digest": "373d07b2"
+        "digest": "ff14c56d"
       },
       "label": "transition",
       "players": [
@@ -1786,7 +1786,7 @@
           "cls": "warrior",
           "companionUpgrades": {},
           "counters": {
-            "damageTaken": 1448
+            "damageTaken": 1720
           },
           "craftSkills": {},
           "craftThrottle": {},
@@ -1838,7 +1838,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 834,
+          "entityId": 820,
           "equipment": {
             "chest": "recruit_tunic",
             "mainhand": "worn_sword",
@@ -1929,7 +1929,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 835,
+          "entityId": 821,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -2019,7 +2019,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 836,
+          "entityId": 822,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -2109,7 +2109,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 837,
+          "entityId": 823,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -2199,7 +2199,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 838,
+          "entityId": 824,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -2241,7 +2241,7 @@
               "name": "Battle Stance",
               "remaining": 3597.85,
               "school": "physical",
-              "sourceId": 834
+              "sourceId": 820
             },
             {
               "duration": 26,
@@ -2250,7 +2250,7 @@
               "name": "Shuddering Stomp",
               "remaining": 26,
               "school": "physical",
-              "sourceId": 839,
+              "sourceId": 825,
               "unbreakableControl": true
             }
           ],
@@ -2263,7 +2263,7 @@
           "dodgeChance": 0.0695,
           "fiveSecondRule": 101.15,
           "hp": 50000,
-          "id": 834,
+          "id": 820,
           "inCombat": true,
           "kind": "player",
           "level": 20,
@@ -2280,7 +2280,7 @@
             "z": -1160
           },
           "potionCooldownUntil": -1,
-          "resource": 79.64,
+          "resource": 94.6,
           "resourceType": "rage",
           "spawnPos": {
             "x": 2,
@@ -2314,7 +2314,7 @@
               "name": "Shuddering Stomp",
               "remaining": 26,
               "school": "physical",
-              "sourceId": 839,
+              "sourceId": 825,
               "unbreakableControl": true
             }
           ],
@@ -2325,7 +2325,7 @@
           "dodgeChance": 0.056,
           "fiveSecondRule": 101.15,
           "hp": 50000,
-          "id": 835,
+          "id": 821,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -2374,7 +2374,7 @@
               "name": "Shuddering Stomp",
               "remaining": 26,
               "school": "physical",
-              "sourceId": 839,
+              "sourceId": 825,
               "unbreakableControl": true
             }
           ],
@@ -2385,7 +2385,7 @@
           "dodgeChance": 0.056,
           "fiveSecondRule": 101.15,
           "hp": 50000,
-          "id": 836,
+          "id": 822,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -2434,7 +2434,7 @@
               "name": "Shuddering Stomp",
               "remaining": 26,
               "school": "physical",
-              "sourceId": 839,
+              "sourceId": 825,
               "unbreakableControl": true
             }
           ],
@@ -2445,7 +2445,7 @@
           "dodgeChance": 0.056,
           "fiveSecondRule": 101.15,
           "hp": 50000,
-          "id": 837,
+          "id": 823,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -2494,7 +2494,7 @@
               "name": "Shuddering Stomp",
               "remaining": 26,
               "school": "physical",
-              "sourceId": 839,
+              "sourceId": 825,
               "unbreakableControl": true
             }
           ],
@@ -2505,7 +2505,7 @@
           "dodgeChance": 0.056,
           "fiveSecondRule": 101.15,
           "hp": 50000,
-          "id": 838,
+          "id": 824,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -2544,7 +2544,7 @@
           }
         },
         {
-          "aggroTargetId": 834,
+          "aggroTargetId": 820,
           "aiState": "attack",
           "auras": [
             {
@@ -2554,7 +2554,7 @@
               "name": "Shuddering Stomp",
               "remaining": 25.95,
               "school": "physical",
-              "sourceId": 839
+              "sourceId": 825
             }
           ],
           "combatTimer": 2.1,
@@ -2566,7 +2566,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 82800,
-          "id": 839,
+          "id": 825,
           "inCombat": true,
           "kind": "mob",
           "level": 20,
@@ -2604,14 +2604,14 @@
             "armor": 798
           },
           "summonedIds": [
-            844,
-            845
+            830,
+            831
           ],
           "swingTimer": 0.55,
           "templateId": "nythraxis_scourge_of_thornpeak",
           "threat": [
             [
-              834,
+              820,
               1000
             ]
           ],
@@ -2631,7 +2631,7 @@
               "name": "Soul Ward",
               "remaining": 600,
               "school": "arcane",
-              "sourceId": 839,
+              "sourceId": 825,
               "value": 1
             }
           ],
@@ -2642,7 +2642,7 @@
           "dodgeChance": 0.05,
           "fiveSecondRule": 99,
           "hp": 1,
-          "id": 840,
+          "id": 826,
           "kind": "object",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -2680,7 +2680,7 @@
               "name": "Soul Ward",
               "remaining": 600,
               "school": "arcane",
-              "sourceId": 839,
+              "sourceId": 825,
               "value": 1
             }
           ],
@@ -2691,7 +2691,7 @@
           "dodgeChance": 0.05,
           "fiveSecondRule": 99,
           "hp": 1,
-          "id": 841,
+          "id": 827,
           "kind": "object",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -2729,7 +2729,7 @@
               "name": "Soul Ward",
               "remaining": 600,
               "school": "arcane",
-              "sourceId": 839,
+              "sourceId": 825,
               "value": 1
             }
           ],
@@ -2740,7 +2740,7 @@
           "dodgeChance": 0.05,
           "fiveSecondRule": 99,
           "hp": 1,
-          "id": 842,
+          "id": 828,
           "kind": "object",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -2769,7 +2769,7 @@
           }
         },
         {
-          "aggroTargetId": 834,
+          "aggroTargetId": 820,
           "aiState": "chase",
           "auras": [
             {
@@ -2779,7 +2779,7 @@
               "name": "Shuddering Stomp",
               "remaining": 25.95,
               "school": "physical",
-              "sourceId": 839,
+              "sourceId": 825,
               "unbreakableControl": true
             }
           ],
@@ -2792,7 +2792,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 3137,
-          "id": 844,
+          "id": 830,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -2823,7 +2823,7 @@
           "templateId": "nythraxis_skeleton_warrior",
           "threat": [
             [
-              834,
+              820,
               750
             ]
           ],
@@ -2834,7 +2834,7 @@
           }
         },
         {
-          "aggroTargetId": 834,
+          "aggroTargetId": 820,
           "aiState": "chase",
           "auras": [
             {
@@ -2844,7 +2844,7 @@
               "name": "Shuddering Stomp",
               "remaining": 25.95,
               "school": "physical",
-              "sourceId": 839,
+              "sourceId": 825,
               "unbreakableControl": true
             }
           ],
@@ -2857,7 +2857,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 3137,
-          "id": 845,
+          "id": 831,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -2888,7 +2888,7 @@
           "templateId": "nythraxis_skeleton_warrior",
           "threat": [
             [
-              834,
+              820,
               750
             ]
           ],
@@ -2907,7 +2907,7 @@
           "dodgeChance": 0.05,
           "fiveSecondRule": 99,
           "hp": 500,
-          "id": 846,
+          "id": 832,
           "kind": "npc",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -2941,188 +2941,188 @@
     {
       "tick": 50,
       "time": 2.5,
-      "nextId": 847,
-      "state": "ad887a3f",
+      "nextId": 833,
+      "state": "1c350573",
       "events": "741638a5",
       "rng": {
         "draws": 70,
-        "digest": "6b11e983"
+        "digest": "37efbe71"
       }
     },
     {
       "tick": 60,
       "time": 3,
-      "nextId": 847,
-      "state": "6f6f4ae7",
+      "nextId": 833,
+      "state": "cc9dbb39",
       "events": "741638a5",
       "rng": {
         "draws": 131,
-        "digest": "f06052a7"
+        "digest": "38d5170c"
       }
     },
     {
       "tick": 70,
       "time": 3.5,
-      "nextId": 847,
-      "state": "374878ce",
+      "nextId": 833,
+      "state": "c5b1cbea",
       "events": "741638a5",
       "rng": {
-        "draws": 233,
-        "digest": "7f37c065"
+        "draws": 231,
+        "digest": "af29a16b"
       }
     },
     {
       "tick": 80,
       "time": 4,
-      "nextId": 847,
-      "state": "a1638d23",
-      "events": "26a9ad9c",
+      "nextId": 833,
+      "state": "75d321b5",
+      "events": "88249c15",
       "rng": {
-        "draws": 331,
-        "digest": "5bf36a24"
+        "draws": 322,
+        "digest": "aa48adce"
       }
     },
     {
       "tick": 90,
       "time": 4.5,
-      "nextId": 847,
-      "state": "f6393db9",
-      "events": "42da98ef",
+      "nextId": 833,
+      "state": "db261d36",
+      "events": "c58a13ad",
       "rng": {
-        "draws": 423,
-        "digest": "7c4a17c5"
+        "draws": 420,
+        "digest": "8705eacf"
       }
     },
     {
       "tick": 100,
       "time": 5,
-      "nextId": 847,
-      "state": "ffbd61fb",
+      "nextId": 833,
+      "state": "582251b6",
       "events": "741638a5",
       "rng": {
-        "draws": 541,
-        "digest": "5b5aae14"
+        "draws": 523,
+        "digest": "7f3a5d9b"
       }
     },
     {
       "tick": 110,
       "time": 5.5,
-      "nextId": 847,
-      "state": "dd5f0b99",
+      "nextId": 833,
+      "state": "9db687da",
       "events": "741638a5",
       "rng": {
-        "draws": 639,
-        "digest": "8b5f54f6"
+        "draws": 620,
+        "digest": "3a306c56"
       }
     },
     {
       "tick": 120,
       "time": 6,
-      "nextId": 847,
-      "state": "be42cbcf",
+      "nextId": 833,
+      "state": "79693e0e",
       "events": "741638a5",
       "rng": {
-        "draws": 760,
-        "digest": "44f33c34"
+        "draws": 747,
+        "digest": "0e9e7c50"
       }
     },
     {
       "tick": 130,
       "time": 6.5,
-      "nextId": 847,
-      "state": "8802f9a8",
-      "events": "a49e0df7",
+      "nextId": 833,
+      "state": "a4593f6b",
+      "events": "c5188b39",
       "rng": {
-        "draws": 880,
-        "digest": "c714077e"
+        "draws": 856,
+        "digest": "faf001d8"
       }
     },
     {
       "tick": 140,
       "time": 7,
-      "nextId": 847,
-      "state": "17b0f878",
-      "events": "5c396b0d",
+      "nextId": 833,
+      "state": "4cabe6fe",
+      "events": "de66eae7",
       "rng": {
-        "draws": 981,
-        "digest": "209c35ad"
+        "draws": 960,
+        "digest": "748d4a61"
       }
     },
     {
       "tick": 150,
       "time": 7.5,
-      "nextId": 847,
-      "state": "73aec85e",
+      "nextId": 833,
+      "state": "91de92c7",
       "events": "741638a5",
       "rng": {
-        "draws": 1073,
-        "digest": "d396e262"
+        "draws": 1042,
+        "digest": "6925a832"
       }
     },
     {
       "tick": 160,
       "time": 8,
-      "nextId": 847,
-      "state": "197107e2",
+      "nextId": 833,
+      "state": "cb29fe14",
       "events": "741638a5",
       "rng": {
-        "draws": 1190,
-        "digest": "27eacfba"
+        "draws": 1152,
+        "digest": "b9691380"
       }
     },
     {
       "tick": 170,
       "time": 8.5,
-      "nextId": 847,
-      "state": "71336222",
-      "events": "f1833a71",
+      "nextId": 833,
+      "state": "a13d4386",
+      "events": "c84216b1",
       "rng": {
-        "draws": 1322,
-        "digest": "1f338f0f"
+        "draws": 1287,
+        "digest": "e47290bf"
       }
     },
     {
       "tick": 180,
       "time": 9,
-      "nextId": 847,
-      "state": "366206f1",
-      "events": "4181b546",
+      "nextId": 833,
+      "state": "9206299e",
+      "events": "17a87e4d",
       "rng": {
-        "draws": 1474,
-        "digest": "8632f6ba"
+        "draws": 1430,
+        "digest": "8fbc7f76"
       }
     },
     {
       "tick": 190,
       "time": 9.5,
-      "nextId": 847,
-      "state": "ad988026",
-      "events": "dcc78a2d",
+      "nextId": 833,
+      "state": "23d24473",
+      "events": "61c4a181",
       "rng": {
-        "draws": 1619,
-        "digest": "8188c484"
+        "draws": 1582,
+        "digest": "d7cce0be"
       }
     },
     {
       "tick": 200,
       "time": 10,
-      "nextId": 847,
-      "state": "0474e020",
+      "nextId": 833,
+      "state": "e387c96f",
       "events": "741638a5",
       "rng": {
-        "draws": 1744,
-        "digest": "a13a7d75"
+        "draws": 1707,
+        "digest": "9e79fcd5"
       }
     },
     {
       "tick": 203,
       "time": 10.15,
-      "nextId": 847,
-      "state": "fa6c67a4",
+      "nextId": 833,
+      "state": "c9f060c7",
       "events": "741638a5",
       "rng": {
-        "draws": 1757,
-        "digest": "4b97cdda"
+        "draws": 1719,
+        "digest": "b069980d"
       },
       "label": "phase2",
       "players": [
@@ -3141,7 +3141,7 @@
           "cls": "warrior",
           "companionUpgrades": {},
           "counters": {
-            "damageTaken": 8361
+            "damageTaken": 11105
           },
           "craftSkills": {},
           "craftThrottle": {},
@@ -3193,7 +3193,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 834,
+          "entityId": 820,
           "equipment": {
             "chest": "recruit_tunic",
             "mainhand": "worn_sword",
@@ -3284,7 +3284,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 835,
+          "entityId": 821,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -3374,7 +3374,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 836,
+          "entityId": 822,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -3464,7 +3464,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 837,
+          "entityId": 823,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -3554,7 +3554,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 838,
+          "entityId": 824,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -3596,7 +3596,7 @@
               "name": "Battle Stance",
               "remaining": 3589.85,
               "school": "physical",
-              "sourceId": 834
+              "sourceId": 820
             }
           ],
           "blockChance": 0.05,
@@ -3608,7 +3608,7 @@
           "dodgeChance": 0.0695,
           "fiveSecondRule": 109.15,
           "hp": 50000,
-          "id": 834,
+          "id": 820,
           "inCombat": true,
           "kind": "player",
           "level": 20,
@@ -3659,7 +3659,7 @@
               "name": "Soul Rend",
               "remaining": 6.05,
               "school": "shadow",
-              "sourceId": 839
+              "sourceId": 825
             }
           ],
           "combatTimer": 109.15,
@@ -3669,7 +3669,7 @@
           "dodgeChance": 0.056,
           "fiveSecondRule": 109.15,
           "hp": 50000,
-          "id": 835,
+          "id": 821,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -3710,6 +3710,17 @@
         {
           "aiState": "idle",
           "attackPower": 10,
+          "auras": [
+            {
+              "duration": 8,
+              "id": "nythraxis_soul_rend",
+              "kind": "vulnerability",
+              "name": "Soul Rend",
+              "remaining": 6.05,
+              "school": "shadow",
+              "sourceId": 825
+            }
+          ],
           "combatTimer": 109.15,
           "comboUntil": -1,
           "critChance": 0.056,
@@ -3717,7 +3728,7 @@
           "dodgeChance": 0.056,
           "fiveSecondRule": 109.15,
           "hp": 50000,
-          "id": 836,
+          "id": 822,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -3758,17 +3769,6 @@
         {
           "aiState": "idle",
           "attackPower": 10,
-          "auras": [
-            {
-              "duration": 8,
-              "id": "nythraxis_soul_rend",
-              "kind": "vulnerability",
-              "name": "Soul Rend",
-              "remaining": 6.05,
-              "school": "shadow",
-              "sourceId": 839
-            }
-          ],
           "combatTimer": 109.15,
           "comboUntil": -1,
           "critChance": 0.056,
@@ -3776,7 +3776,7 @@
           "dodgeChance": 0.056,
           "fiveSecondRule": 109.15,
           "hp": 50000,
-          "id": 837,
+          "id": 823,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -3825,7 +3825,7 @@
               "name": "Soul Rend",
               "remaining": 6.05,
               "school": "shadow",
-              "sourceId": 839
+              "sourceId": 825
             }
           ],
           "combatTimer": 109.15,
@@ -3835,7 +3835,7 @@
           "dodgeChance": 0.056,
           "fiveSecondRule": 109.15,
           "hp": 50000,
-          "id": 838,
+          "id": 824,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -3874,7 +3874,7 @@
           }
         },
         {
-          "aggroTargetId": 834,
+          "aggroTargetId": 820,
           "aiState": "attack",
           "combatTimer": 1.1,
           "comboUntil": -1,
@@ -3885,7 +3885,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 82800,
-          "id": 839,
+          "id": 825,
           "inCombat": true,
           "kind": "mob",
           "level": 20,
@@ -3905,15 +3905,15 @@
             "raiseFallenTimer": 30,
             "soulRendMarks": [
               {
-                "playerId": 837,
+                "playerId": 822,
                 "remaining": 6.05
               },
               {
-                "playerId": 835,
+                "playerId": 821,
                 "remaining": 6.05
               },
               {
-                "playerId": 838,
+                "playerId": 824,
                 "remaining": 6.05
               }
             ],
@@ -3937,14 +3937,14 @@
             "armor": 798
           },
           "summonedIds": [
-            844,
-            845
+            830,
+            831
           ],
           "swingTimer": 1.5,
           "templateId": "nythraxis_scourge_of_thornpeak",
           "threat": [
             [
-              834,
+              820,
               1000
             ]
           ],
@@ -3964,7 +3964,7 @@
               "name": "Soul Ward",
               "remaining": 600,
               "school": "arcane",
-              "sourceId": 839,
+              "sourceId": 825,
               "value": 1
             }
           ],
@@ -3975,7 +3975,7 @@
           "dodgeChance": 0.05,
           "fiveSecondRule": 99,
           "hp": 1,
-          "id": 840,
+          "id": 826,
           "kind": "object",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -4013,7 +4013,7 @@
               "name": "Soul Ward",
               "remaining": 600,
               "school": "arcane",
-              "sourceId": 839,
+              "sourceId": 825,
               "value": 1
             }
           ],
@@ -4024,7 +4024,7 @@
           "dodgeChance": 0.05,
           "fiveSecondRule": 99,
           "hp": 1,
-          "id": 841,
+          "id": 827,
           "kind": "object",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -4062,7 +4062,7 @@
               "name": "Soul Ward",
               "remaining": 600,
               "school": "arcane",
-              "sourceId": 839,
+              "sourceId": 825,
               "value": 1
             }
           ],
@@ -4073,7 +4073,7 @@
           "dodgeChance": 0.05,
           "fiveSecondRule": 99,
           "hp": 1,
-          "id": 842,
+          "id": 828,
           "kind": "object",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -4102,7 +4102,7 @@
           }
         },
         {
-          "aggroTargetId": 834,
+          "aggroTargetId": 820,
           "aiState": "attack",
           "combatTimer": 1.35,
           "comboUntil": -1,
@@ -4113,7 +4113,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 3137,
-          "id": 844,
+          "id": 830,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -4145,7 +4145,7 @@
           "templateId": "nythraxis_skeleton_warrior",
           "threat": [
             [
-              834,
+              820,
               750
             ]
           ],
@@ -4156,7 +4156,7 @@
           }
         },
         {
-          "aggroTargetId": 834,
+          "aggroTargetId": 820,
           "aiState": "attack",
           "combatTimer": 1.35,
           "comboUntil": -1,
@@ -4167,7 +4167,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 3137,
-          "id": 845,
+          "id": 831,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -4199,7 +4199,7 @@
           "templateId": "nythraxis_skeleton_warrior",
           "threat": [
             [
-              834,
+              820,
               750
             ]
           ],
@@ -4218,7 +4218,7 @@
           "dodgeChance": 0.05,
           "fiveSecondRule": 99,
           "hp": 500,
-          "id": 846,
+          "id": 832,
           "kind": "npc",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -4252,12 +4252,12 @@
     {
       "tick": 204,
       "time": 10.2,
-      "nextId": 847,
-      "state": "b5f0f931",
-      "events": "5777d0ad",
+      "nextId": 833,
+      "state": "fdd91849",
+      "events": "e139b529",
       "rng": {
-        "draws": 1767,
-        "digest": "f806481e"
+        "draws": 1723,
+        "digest": "5050bc1d"
       },
       "label": "soulrend",
       "players": [
@@ -4276,7 +4276,7 @@
           "cls": "warrior",
           "companionUpgrades": {},
           "counters": {
-            "damageTaken": 8361
+            "damageTaken": 11105
           },
           "craftSkills": {},
           "craftThrottle": {},
@@ -4328,7 +4328,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 834,
+          "entityId": 820,
           "equipment": {
             "chest": "recruit_tunic",
             "mainhand": "worn_sword",
@@ -4419,7 +4419,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 835,
+          "entityId": 821,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -4509,7 +4509,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 836,
+          "entityId": 822,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -4599,7 +4599,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 837,
+          "entityId": 823,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -4689,7 +4689,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 838,
+          "entityId": 824,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -4731,7 +4731,7 @@
               "name": "Battle Stance",
               "remaining": 3589.8,
               "school": "physical",
-              "sourceId": 834
+              "sourceId": 820
             }
           ],
           "blockChance": 0.05,
@@ -4743,7 +4743,7 @@
           "dodgeChance": 0.0695,
           "fiveSecondRule": 109.2,
           "hp": 50000,
-          "id": 834,
+          "id": 820,
           "inCombat": true,
           "kind": "player",
           "level": 20,
@@ -4794,7 +4794,7 @@
               "name": "Soul Rend",
               "remaining": 8,
               "school": "shadow",
-              "sourceId": 839
+              "sourceId": 825
             }
           ],
           "combatTimer": 109.2,
@@ -4804,7 +4804,7 @@
           "dodgeChance": 0.056,
           "fiveSecondRule": 109.2,
           "hp": 50000,
-          "id": 835,
+          "id": 821,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -4816,65 +4816,6 @@
           "petMode": "defensive",
           "pos": {
             "x": 103298.5,
-            "z": -1174
-          },
-          "potionCooldownUntil": -1,
-          "resource": 1506,
-          "resourceType": "mana",
-          "spawnPos": {
-            "x": 2,
-            "y": 1.5,
-            "z": -2
-          },
-          "spellPower": 41,
-          "stats": {
-            "agi": 12,
-            "armor": 133,
-            "int": 82,
-            "spi": 60,
-            "sta": 33,
-            "str": 10
-          },
-          "templateId": "mage",
-          "weapon": {
-            "max": 6,
-            "min": 3,
-            "speed": 2.9
-          }
-        },
-        {
-          "aiState": "idle",
-          "attackPower": 10,
-          "auras": [
-            {
-              "duration": 8,
-              "id": "nythraxis_soul_rend",
-              "kind": "vulnerability",
-              "name": "Soul Rend",
-              "remaining": 8,
-              "school": "shadow",
-              "sourceId": 839
-            }
-          ],
-          "combatTimer": 109.2,
-          "comboUntil": -1,
-          "critChance": 0.056,
-          "detonateTimer": "Infinity",
-          "dodgeChance": 0.056,
-          "fiveSecondRule": 109.2,
-          "hp": 50000,
-          "id": 836,
-          "kind": "player",
-          "level": 20,
-          "lootFfaTimer": "Infinity",
-          "maxHp": 50000,
-          "maxResource": 1506,
-          "moveSpeed": 7,
-          "onGround": true,
-          "overpowerUntil": -1,
-          "petMode": "defensive",
-          "pos": {
-            "x": 103299.5,
             "z": -1174
           },
           "potionCooldownUntil": -1,
@@ -4912,7 +4853,7 @@
               "name": "Soul Rend",
               "remaining": 6,
               "school": "shadow",
-              "sourceId": 839
+              "sourceId": 825
             }
           ],
           "combatTimer": 109.2,
@@ -4922,7 +4863,66 @@
           "dodgeChance": 0.056,
           "fiveSecondRule": 109.2,
           "hp": 50000,
-          "id": 837,
+          "id": 822,
+          "kind": "player",
+          "level": 20,
+          "lootFfaTimer": "Infinity",
+          "maxHp": 50000,
+          "maxResource": 1506,
+          "moveSpeed": 7,
+          "onGround": true,
+          "overpowerUntil": -1,
+          "petMode": "defensive",
+          "pos": {
+            "x": 103299.5,
+            "z": -1174
+          },
+          "potionCooldownUntil": -1,
+          "resource": 1506,
+          "resourceType": "mana",
+          "spawnPos": {
+            "x": 2,
+            "y": 1.5,
+            "z": -2
+          },
+          "spellPower": 41,
+          "stats": {
+            "agi": 12,
+            "armor": 133,
+            "int": 82,
+            "spi": 60,
+            "sta": 33,
+            "str": 10
+          },
+          "templateId": "mage",
+          "weapon": {
+            "max": 6,
+            "min": 3,
+            "speed": 2.9
+          }
+        },
+        {
+          "aiState": "idle",
+          "attackPower": 10,
+          "auras": [
+            {
+              "duration": 8,
+              "id": "nythraxis_soul_rend",
+              "kind": "vulnerability",
+              "name": "Soul Rend",
+              "remaining": 8,
+              "school": "shadow",
+              "sourceId": 825
+            }
+          ],
+          "combatTimer": 109.2,
+          "comboUntil": -1,
+          "critChance": 0.056,
+          "detonateTimer": "Infinity",
+          "dodgeChance": 0.056,
+          "fiveSecondRule": 109.2,
+          "hp": 50000,
+          "id": 823,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -4971,7 +4971,7 @@
               "name": "Soul Rend",
               "remaining": 8,
               "school": "shadow",
-              "sourceId": 839
+              "sourceId": 825
             }
           ],
           "combatTimer": 109.2,
@@ -4981,7 +4981,7 @@
           "dodgeChance": 0.056,
           "fiveSecondRule": 109.2,
           "hp": 50000,
-          "id": 838,
+          "id": 824,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -5020,7 +5020,7 @@
           }
         },
         {
-          "aggroTargetId": 834,
+          "aggroTargetId": 820,
           "aiState": "attack",
           "combatTimer": 1.15,
           "comboUntil": -1,
@@ -5031,7 +5031,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 82800,
-          "id": 839,
+          "id": 825,
           "inCombat": true,
           "kind": "mob",
           "level": 20,
@@ -5051,15 +5051,15 @@
             "raiseFallenTimer": 30,
             "soulRendMarks": [
               {
-                "playerId": 835,
+                "playerId": 821,
                 "remaining": 8
               },
               {
-                "playerId": 838,
+                "playerId": 823,
                 "remaining": 8
               },
               {
-                "playerId": 836,
+                "playerId": 824,
                 "remaining": 8
               }
             ],
@@ -5083,14 +5083,14 @@
             "armor": 798
           },
           "summonedIds": [
-            844,
-            845
+            830,
+            831
           ],
           "swingTimer": 1.45,
           "templateId": "nythraxis_scourge_of_thornpeak",
           "threat": [
             [
-              834,
+              820,
               1000
             ]
           ],
@@ -5110,7 +5110,7 @@
               "name": "Soul Ward",
               "remaining": 600,
               "school": "arcane",
-              "sourceId": 839,
+              "sourceId": 825,
               "value": 1
             }
           ],
@@ -5121,7 +5121,7 @@
           "dodgeChance": 0.05,
           "fiveSecondRule": 99,
           "hp": 1,
-          "id": 840,
+          "id": 826,
           "kind": "object",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -5159,7 +5159,7 @@
               "name": "Soul Ward",
               "remaining": 600,
               "school": "arcane",
-              "sourceId": 839,
+              "sourceId": 825,
               "value": 1
             }
           ],
@@ -5170,7 +5170,7 @@
           "dodgeChance": 0.05,
           "fiveSecondRule": 99,
           "hp": 1,
-          "id": 841,
+          "id": 827,
           "kind": "object",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -5208,7 +5208,7 @@
               "name": "Soul Ward",
               "remaining": 600,
               "school": "arcane",
-              "sourceId": 839,
+              "sourceId": 825,
               "value": 1
             }
           ],
@@ -5219,7 +5219,7 @@
           "dodgeChance": 0.05,
           "fiveSecondRule": 99,
           "hp": 1,
-          "id": 842,
+          "id": 828,
           "kind": "object",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -5248,7 +5248,7 @@
           }
         },
         {
-          "aggroTargetId": 834,
+          "aggroTargetId": 820,
           "aiState": "attack",
           "combatTimer": 1.4,
           "comboUntil": -1,
@@ -5259,7 +5259,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 3137,
-          "id": 844,
+          "id": 830,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -5291,7 +5291,7 @@
           "templateId": "nythraxis_skeleton_warrior",
           "threat": [
             [
-              834,
+              820,
               750
             ]
           ],
@@ -5302,7 +5302,7 @@
           }
         },
         {
-          "aggroTargetId": 834,
+          "aggroTargetId": 820,
           "aiState": "attack",
           "combatTimer": 1.4,
           "comboUntil": -1,
@@ -5313,7 +5313,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 3137,
-          "id": 845,
+          "id": 831,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -5345,7 +5345,7 @@
           "templateId": "nythraxis_skeleton_warrior",
           "threat": [
             [
-              834,
+              820,
               750
             ]
           ],
@@ -5364,7 +5364,7 @@
           "dodgeChance": 0.05,
           "fiveSecondRule": 99,
           "hp": 500,
-          "id": 846,
+          "id": 832,
           "kind": "npc",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -5398,210 +5398,210 @@
     {
       "tick": 210,
       "time": 10.5,
-      "nextId": 847,
-      "state": "67914864",
+      "nextId": 833,
+      "state": "495b9aee",
       "events": "741638a5",
       "rng": {
-        "draws": 1804,
-        "digest": "d19eac71"
+        "draws": 1775,
+        "digest": "0949fc52"
       }
     },
     {
       "tick": 220,
       "time": 11,
-      "nextId": 847,
-      "state": "1f9a6e02",
-      "events": "dc47b42d",
+      "nextId": 833,
+      "state": "18643cc4",
+      "events": "4615c76f",
       "rng": {
-        "draws": 1895,
-        "digest": "e91584bb"
+        "draws": 1859,
+        "digest": "39b0eacf"
       }
     },
     {
       "tick": 230,
       "time": 11.5,
-      "nextId": 847,
-      "state": "c57822e3",
+      "nextId": 833,
+      "state": "b674315a",
       "events": "741638a5",
       "rng": {
-        "draws": 1972,
-        "digest": "9730c685"
+        "draws": 1939,
+        "digest": "156d66ee"
       }
     },
     {
       "tick": 240,
       "time": 12,
-      "nextId": 847,
-      "state": "f0e910ce",
-      "events": "0f23452f",
+      "nextId": 833,
+      "state": "d550c336",
+      "events": "7074a05a",
       "rng": {
-        "draws": 2051,
-        "digest": "adbdb7da"
+        "draws": 2016,
+        "digest": "50a54467"
       }
     },
     {
       "tick": 250,
       "time": 12.5,
-      "nextId": 847,
-      "state": "66200b23",
+      "nextId": 833,
+      "state": "86d62609",
       "events": "741638a5",
       "rng": {
-        "draws": 2134,
-        "digest": "ac7a69ff"
+        "draws": 2098,
+        "digest": "14e7b66e"
       }
     },
     {
       "tick": 260,
       "time": 13,
-      "nextId": 847,
-      "state": "235287e7",
+      "nextId": 833,
+      "state": "5e9e2a77",
       "events": "741638a5",
       "rng": {
-        "draws": 2215,
-        "digest": "6189c713"
+        "draws": 2189,
+        "digest": "5444e399"
       }
     },
     {
       "tick": 270,
       "time": 13.5,
-      "nextId": 847,
-      "state": "d45096cf",
-      "events": "75bc1e05",
+      "nextId": 833,
+      "state": "e17a3222",
+      "events": "2b9d9f8f",
       "rng": {
-        "draws": 2307,
-        "digest": "f04973f3"
+        "draws": 2273,
+        "digest": "da399a8e"
       }
     },
     {
       "tick": 280,
       "time": 14,
-      "nextId": 847,
-      "state": "be4f0a1e",
+      "nextId": 833,
+      "state": "da1eba7f",
       "events": "741638a5",
       "rng": {
-        "draws": 2409,
-        "digest": "3529ef26"
+        "draws": 2360,
+        "digest": "6ac2f972"
       }
     },
     {
       "tick": 290,
       "time": 14.5,
-      "nextId": 847,
-      "state": "b40c4ffc",
-      "events": "6d58f780",
+      "nextId": 833,
+      "state": "77c82933",
+      "events": "fe10250a",
       "rng": {
-        "draws": 2526,
-        "digest": "b460a6db"
+        "draws": 2461,
+        "digest": "024ac146"
       }
     },
     {
       "tick": 300,
       "time": 15,
-      "nextId": 847,
-      "state": "82a8cb93",
+      "nextId": 833,
+      "state": "002d4f7d",
       "events": "741638a5",
       "rng": {
-        "draws": 2623,
-        "digest": "384319b9"
+        "draws": 2559,
+        "digest": "12f5148d"
       }
     },
     {
       "tick": 310,
       "time": 15.5,
-      "nextId": 847,
-      "state": "f7cf0253",
-      "events": "e0776d76",
+      "nextId": 833,
+      "state": "e60b772f",
+      "events": "c07ca88f",
       "rng": {
-        "draws": 2724,
-        "digest": "fa281fbc"
+        "draws": 2652,
+        "digest": "55609fb7"
       }
     },
     {
       "tick": 320,
       "time": 16,
-      "nextId": 847,
-      "state": "3ba659d2",
+      "nextId": 833,
+      "state": "cd261901",
       "events": "741638a5",
       "rng": {
-        "draws": 2841,
-        "digest": "ecd08ef7"
+        "draws": 2741,
+        "digest": "d1cb29ba"
       }
     },
     {
       "tick": 330,
       "time": 16.5,
-      "nextId": 847,
-      "state": "63ae6dbe",
-      "events": "810a7b46",
+      "nextId": 833,
+      "state": "102ceb31",
+      "events": "25cf8bec",
       "rng": {
-        "draws": 2926,
-        "digest": "d716e18e"
+        "draws": 2831,
+        "digest": "57d4deee"
       }
     },
     {
       "tick": 340,
       "time": 17,
-      "nextId": 847,
-      "state": "a00d1f69",
-      "events": "181835ce",
+      "nextId": 833,
+      "state": "54dd382b",
+      "events": "595f3589",
       "rng": {
-        "draws": 3050,
-        "digest": "d44521c5"
+        "draws": 2934,
+        "digest": "7249521f"
       }
     },
     {
       "tick": 350,
       "time": 17.5,
-      "nextId": 847,
-      "state": "5f531735",
+      "nextId": 833,
+      "state": "0c33105c",
       "events": "741638a5",
       "rng": {
-        "draws": 3148,
-        "digest": "639a996c"
+        "draws": 3040,
+        "digest": "fb0c82b8"
       }
     },
     {
       "tick": 360,
       "time": 18,
-      "nextId": 847,
-      "state": "2e9efbe0",
-      "events": "bb273a1b",
+      "nextId": 833,
+      "state": "d587e954",
+      "events": "3ec97ffb",
       "rng": {
-        "draws": 3244,
-        "digest": "04c4d5f5"
+        "draws": 3125,
+        "digest": "9ce5fac2"
       }
     },
     {
       "tick": 370,
       "time": 18.5,
-      "nextId": 847,
-      "state": "8d5aea9e",
-      "events": "65612ad2",
+      "nextId": 833,
+      "state": "38e63920",
+      "events": "c5ef9efc",
       "rng": {
-        "draws": 3339,
-        "digest": "ff373beb"
+        "draws": 3197,
+        "digest": "9ff287b2"
       }
     },
     {
       "tick": 380,
       "time": 19,
-      "nextId": 847,
-      "state": "ee71b1cb",
+      "nextId": 833,
+      "state": "387ed73e",
       "events": "741638a5",
       "rng": {
-        "draws": 3436,
-        "digest": "0c8b7921"
+        "draws": 3283,
+        "digest": "18519dfa"
       }
     },
     {
       "tick": 386,
       "time": 19.3,
-      "nextId": 847,
-      "state": "3245b866",
-      "events": "e28257cf",
+      "nextId": 833,
+      "state": "a087b983",
+      "events": "da9f4e61",
       "rng": {
-        "draws": 3498,
-        "digest": "5d8ce731"
+        "draws": 3345,
+        "digest": "41c466f7"
       },
       "label": "deathless-start",
       "players": [
@@ -5621,7 +5621,7 @@
           "companionUpgrades": {},
           "counters": {
             "damageDealt": 6276,
-            "damageTaken": 18635,
+            "damageTaken": 19422,
             "kills": 2,
             "xpGained": 166
           },
@@ -5681,7 +5681,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 834,
+          "entityId": 820,
           "equipment": {
             "chest": "recruit_tunic",
             "mainhand": "worn_sword",
@@ -5733,6 +5733,7 @@
           "craftThrottle": {},
           "deedStats": {
             "counters": {
+              "kills": 2,
               "partiesJoined": 1
             },
             "dungeonClears": {},
@@ -5744,6 +5745,10 @@
             ]
           },
           "deedsEarned": [
+            [
+              "cmb_first_blood",
+              ""
+            ],
             [
               "feat_era_cap",
               ""
@@ -5775,7 +5780,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 835,
+          "entityId": 821,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -5797,7 +5802,104 @@
           "mailWelcomed": true,
           "nodeHarvestReadyAt": {},
           "recipesGrandfathered": true,
-          "renown": 60,
+          "renown": 65,
+          "selectedMount": "valorsteed",
+          "talents": {
+            "rows": {}
+          },
+          "townFocus": {}
+        },
+        {
+          "activeLoadout": -1,
+          "archetype": {},
+          "arena2v2Rating": 1500,
+          "arenaRating": 1500,
+          "bags": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "bank": {},
+          "cls": "mage",
+          "companionUpgrades": {},
+          "counters": {
+            "xpGained": 166
+          },
+          "craftSkills": {},
+          "craftThrottle": {},
+          "deedStats": {
+            "counters": {
+              "kills": 2,
+              "partiesJoined": 1
+            },
+            "dungeonClears": {},
+            "itemsDiscovered": [
+              "apprentice_robe",
+              "baked_bread",
+              "gnarled_staff",
+              "spring_water"
+            ]
+          },
+          "deedsEarned": [
+            [
+              "cmb_first_blood",
+              ""
+            ],
+            [
+              "feat_era_cap",
+              ""
+            ],
+            [
+              "prog_double_digits",
+              ""
+            ],
+            [
+              "prog_finding_your_feet",
+              ""
+            ],
+            [
+              "prog_first_steps",
+              ""
+            ],
+            [
+              "prog_level_cap",
+              ""
+            ],
+            [
+              "prog_the_long_middle",
+              ""
+            ],
+            [
+              "soc_first_party",
+              ""
+            ]
+          ],
+          "delveClears": {},
+          "delveDaily": {},
+          "entityId": 822,
+          "equipment": {
+            "chest": "apprentice_robe",
+            "mainhand": "gnarled_staff"
+          },
+          "equipmentInstance": {},
+          "gatheringProficiency": {},
+          "heroicDaily": {},
+          "inventory": [
+            {
+              "count": 5,
+              "itemId": "baked_bread"
+            },
+            {
+              "count": 5,
+              "itemId": "spring_water"
+            }
+          ],
+          "lifetimeXp": 167366,
+          "mailWelcomed": true,
+          "nodeHarvestReadyAt": {},
+          "recipesGrandfathered": true,
+          "renown": 65,
           "selectedMount": "valorsteed",
           "talents": {
             "rows": {}
@@ -5826,6 +5928,7 @@
           "craftThrottle": {},
           "deedStats": {
             "counters": {
+              "kills": 2,
               "partiesJoined": 1
             },
             "dungeonClears": {},
@@ -5837,6 +5940,10 @@
             ]
           },
           "deedsEarned": [
+            [
+              "cmb_first_blood",
+              ""
+            ],
             [
               "feat_era_cap",
               ""
@@ -5868,7 +5975,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 836,
+          "entityId": 823,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -5890,99 +5997,7 @@
           "mailWelcomed": true,
           "nodeHarvestReadyAt": {},
           "recipesGrandfathered": true,
-          "renown": 60,
-          "selectedMount": "valorsteed",
-          "talents": {
-            "rows": {}
-          },
-          "townFocus": {}
-        },
-        {
-          "activeLoadout": -1,
-          "archetype": {},
-          "arena2v2Rating": 1500,
-          "arenaRating": 1500,
-          "bags": [
-            null,
-            null,
-            null,
-            null
-          ],
-          "bank": {},
-          "cls": "mage",
-          "companionUpgrades": {},
-          "counters": {
-            "xpGained": 166
-          },
-          "craftSkills": {},
-          "craftThrottle": {},
-          "deedStats": {
-            "counters": {
-              "partiesJoined": 1
-            },
-            "dungeonClears": {},
-            "itemsDiscovered": [
-              "apprentice_robe",
-              "baked_bread",
-              "gnarled_staff",
-              "spring_water"
-            ]
-          },
-          "deedsEarned": [
-            [
-              "feat_era_cap",
-              ""
-            ],
-            [
-              "prog_double_digits",
-              ""
-            ],
-            [
-              "prog_finding_your_feet",
-              ""
-            ],
-            [
-              "prog_first_steps",
-              ""
-            ],
-            [
-              "prog_level_cap",
-              ""
-            ],
-            [
-              "prog_the_long_middle",
-              ""
-            ],
-            [
-              "soc_first_party",
-              ""
-            ]
-          ],
-          "delveClears": {},
-          "delveDaily": {},
-          "entityId": 837,
-          "equipment": {
-            "chest": "apprentice_robe",
-            "mainhand": "gnarled_staff"
-          },
-          "equipmentInstance": {},
-          "gatheringProficiency": {},
-          "heroicDaily": {},
-          "inventory": [
-            {
-              "count": 5,
-              "itemId": "baked_bread"
-            },
-            {
-              "count": 5,
-              "itemId": "spring_water"
-            }
-          ],
-          "lifetimeXp": 167366,
-          "mailWelcomed": true,
-          "nodeHarvestReadyAt": {},
-          "recipesGrandfathered": true,
-          "renown": 60,
+          "renown": 65,
           "selectedMount": "valorsteed",
           "talents": {
             "rows": {}
@@ -6011,6 +6026,7 @@
           "craftThrottle": {},
           "deedStats": {
             "counters": {
+              "kills": 2,
               "partiesJoined": 1
             },
             "dungeonClears": {},
@@ -6022,6 +6038,10 @@
             ]
           },
           "deedsEarned": [
+            [
+              "cmb_first_blood",
+              ""
+            ],
             [
               "feat_era_cap",
               ""
@@ -6053,7 +6073,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 838,
+          "entityId": 824,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -6075,7 +6095,7 @@
           "mailWelcomed": true,
           "nodeHarvestReadyAt": {},
           "recipesGrandfathered": true,
-          "renown": 60,
+          "renown": 65,
           "selectedMount": "valorsteed",
           "talents": {
             "rows": {}
@@ -6095,7 +6115,7 @@
               "name": "Battle Stance",
               "remaining": 3580.7,
               "school": "physical",
-              "sourceId": 834
+              "sourceId": 820
             }
           ],
           "blockChance": 0.05,
@@ -6107,7 +6127,7 @@
           "dodgeChance": 0.0695,
           "fiveSecondRule": 118.3,
           "hp": 50000,
-          "id": 834,
+          "id": 820,
           "inCombat": true,
           "kind": "player",
           "level": 20,
@@ -6157,7 +6177,7 @@
           "dodgeChance": 0.056,
           "fiveSecondRule": 118.3,
           "hp": 50000,
-          "id": 835,
+          "id": 821,
           "inCombat": true,
           "kind": "player",
           "level": 20,
@@ -6199,15 +6219,14 @@
         {
           "aiState": "idle",
           "attackPower": 10,
-          "combatTimer": 1.05,
+          "combatTimer": 118.3,
           "comboUntil": -1,
           "critChance": 0.056,
           "detonateTimer": "Infinity",
           "dodgeChance": 0.056,
           "fiveSecondRule": 118.3,
           "hp": 50000,
-          "id": 836,
-          "inCombat": true,
+          "id": 822,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -6248,14 +6267,15 @@
         {
           "aiState": "idle",
           "attackPower": 10,
-          "combatTimer": 118.3,
+          "combatTimer": 1.05,
           "comboUntil": -1,
           "critChance": 0.056,
           "detonateTimer": "Infinity",
           "dodgeChance": 0.056,
           "fiveSecondRule": 118.3,
           "hp": 50000,
-          "id": 837,
+          "id": 823,
+          "inCombat": true,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -6303,7 +6323,7 @@
           "dodgeChance": 0.056,
           "fiveSecondRule": 118.3,
           "hp": 50000,
-          "id": 838,
+          "id": 824,
           "inCombat": true,
           "kind": "player",
           "level": 20,
@@ -6343,7 +6363,7 @@
           }
         },
         {
-          "aggroTargetId": 834,
+          "aggroTargetId": 820,
           "aiState": "attack",
           "castRemaining": 10,
           "castTotal": 10,
@@ -6357,7 +6377,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 82800,
-          "id": 839,
+          "id": 825,
           "inCombat": true,
           "kind": "mob",
           "level": 20,
@@ -6383,15 +6403,15 @@
             "transitionStarted": true,
             "wardChannels": [
               {
-                "objectId": 840,
+                "objectId": 826,
                 "remaining": 5
               },
               {
-                "objectId": 841,
+                "objectId": 827,
                 "remaining": 5
               },
               {
-                "objectId": 842,
+                "objectId": 828,
                 "remaining": 5
               }
             ]
@@ -6412,14 +6432,14 @@
             "armor": 798
           },
           "summonedIds": [
-            844,
-            845
+            830,
+            831
           ],
           "swingTimer": 0.35,
           "templateId": "nythraxis_scourge_of_thornpeak",
           "threat": [
             [
-              834,
+              820,
               1000
             ]
           ],
@@ -6439,7 +6459,7 @@
               "name": "Soul Ward",
               "remaining": 600,
               "school": "arcane",
-              "sourceId": 839,
+              "sourceId": 825,
               "value": 1
             }
           ],
@@ -6450,7 +6470,7 @@
           "dodgeChance": 0.05,
           "fiveSecondRule": 99,
           "hp": 1,
-          "id": 840,
+          "id": 826,
           "kind": "object",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -6488,7 +6508,7 @@
               "name": "Soul Ward",
               "remaining": 600,
               "school": "arcane",
-              "sourceId": 839,
+              "sourceId": 825,
               "value": 1
             }
           ],
@@ -6499,7 +6519,7 @@
           "dodgeChance": 0.05,
           "fiveSecondRule": 99,
           "hp": 1,
-          "id": 841,
+          "id": 827,
           "kind": "object",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -6537,7 +6557,7 @@
               "name": "Soul Ward",
               "remaining": 600,
               "school": "arcane",
-              "sourceId": 839,
+              "sourceId": 825,
               "value": 1
             }
           ],
@@ -6548,7 +6568,7 @@
           "dodgeChance": 0.05,
           "fiveSecondRule": 99,
           "hp": 1,
-          "id": 842,
+          "id": 828,
           "kind": "object",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -6587,7 +6607,7 @@
           "facing": 2.642246,
           "fiveSecondRule": 99,
           "hostile": true,
-          "id": 844,
+          "id": 830,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -6597,11 +6617,11 @@
           "level": 20,
           "lootFfaTimer": "Infinity",
           "lootRecipientIds": [
-            834,
-            835,
-            836,
-            837,
-            838
+            820,
+            821,
+            822,
+            823,
+            824
           ],
           "maxHp": 3137,
           "mechanicDamageMult": 5,
@@ -6624,7 +6644,7 @@
             "armor": 456
           },
           "swingTimer": 0.6,
-          "tappedById": 834,
+          "tappedById": 820,
           "templateId": "nythraxis_skeleton_warrior",
           "weapon": {
             "max": 1241,
@@ -6643,7 +6663,7 @@
           "facing": -2.642246,
           "fiveSecondRule": 99,
           "hostile": true,
-          "id": 845,
+          "id": 831,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -6653,11 +6673,11 @@
           "level": 20,
           "lootFfaTimer": "Infinity",
           "lootRecipientIds": [
-            834,
-            835,
-            836,
-            837,
-            838
+            820,
+            821,
+            822,
+            823,
+            824
           ],
           "maxHp": 3137,
           "mechanicDamageMult": 5,
@@ -6680,7 +6700,7 @@
             "armor": 456
           },
           "swingTimer": 0.6,
-          "tappedById": 834,
+          "tappedById": 820,
           "templateId": "nythraxis_skeleton_warrior",
           "weapon": {
             "max": 1241,
@@ -6697,7 +6717,7 @@
           "dodgeChance": 0.05,
           "fiveSecondRule": 99,
           "hp": 500,
-          "id": 846,
+          "id": 832,
           "kind": "npc",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -6731,144 +6751,144 @@
     {
       "tick": 390,
       "time": 19.5,
-      "nextId": 847,
-      "state": "b330aed2",
-      "events": "60df934f",
+      "nextId": 833,
+      "state": "dcbc43b8",
+      "events": "ec368426",
       "rng": {
-        "draws": 3543,
-        "digest": "7732ee9c"
+        "draws": 3389,
+        "digest": "49226e91"
       }
     },
     {
       "tick": 400,
       "time": 20,
-      "nextId": 847,
-      "state": "445128c8",
-      "events": "7568b119",
+      "nextId": 833,
+      "state": "4b419bcc",
+      "events": "7feed20f",
       "rng": {
-        "draws": 3631,
-        "digest": "3919be02"
+        "draws": 3489,
+        "digest": "e15be891"
       }
     },
     {
       "tick": 410,
       "time": 20.5,
-      "nextId": 847,
-      "state": "e661466b",
-      "events": "7568b119",
+      "nextId": 833,
+      "state": "a7ec8775",
+      "events": "7feed20f",
       "rng": {
-        "draws": 3702,
-        "digest": "01c7e624"
+        "draws": 3579,
+        "digest": "3e256f2e"
       }
     },
     {
       "tick": 420,
       "time": 21,
-      "nextId": 847,
-      "state": "3fb446f9",
-      "events": "7568b119",
+      "nextId": 833,
+      "state": "b1a3d15f",
+      "events": "7feed20f",
       "rng": {
-        "draws": 3784,
-        "digest": "32a2cd4b"
+        "draws": 3671,
+        "digest": "30dbf093"
       }
     },
     {
       "tick": 430,
       "time": 21.5,
-      "nextId": 847,
-      "state": "e61b7467",
-      "events": "7568b119",
+      "nextId": 833,
+      "state": "36feb903",
+      "events": "7feed20f",
       "rng": {
-        "draws": 3865,
-        "digest": "f9bab67a"
+        "draws": 3762,
+        "digest": "df2ddf11"
       }
     },
     {
       "tick": 440,
       "time": 22,
-      "nextId": 847,
-      "state": "a3b3dbc9",
-      "events": "7568b119",
+      "nextId": 833,
+      "state": "6c7b44df",
+      "events": "7feed20f",
       "rng": {
-        "draws": 3959,
-        "digest": "45d7f728"
+        "draws": 3845,
+        "digest": "04dbf847"
       }
     },
     {
       "tick": 450,
       "time": 22.5,
-      "nextId": 847,
-      "state": "657636d3",
-      "events": "7568b119",
+      "nextId": 833,
+      "state": "27ab1187",
+      "events": "7feed20f",
       "rng": {
-        "draws": 4042,
-        "digest": "14f2e80d"
+        "draws": 3899,
+        "digest": "05fdcdd4"
       }
     },
     {
       "tick": 460,
       "time": 23,
-      "nextId": 847,
-      "state": "646a7cf9",
-      "events": "7568b119",
+      "nextId": 833,
+      "state": "2031f38b",
+      "events": "7feed20f",
       "rng": {
-        "draws": 4132,
-        "digest": "87323598"
+        "draws": 4003,
+        "digest": "e2334598"
       }
     },
     {
       "tick": 470,
       "time": 23.5,
-      "nextId": 847,
-      "state": "dc29a9fc",
-      "events": "7568b119",
+      "nextId": 833,
+      "state": "daa7454e",
+      "events": "7feed20f",
       "rng": {
-        "draws": 4218,
-        "digest": "a6f92889"
+        "draws": 4090,
+        "digest": "0ee66f31"
       }
     },
     {
       "tick": 480,
       "time": 24,
-      "nextId": 847,
-      "state": "6ed062d6",
-      "events": "7568b119",
+      "nextId": 833,
+      "state": "9876268a",
+      "events": "7feed20f",
       "rng": {
-        "draws": 4290,
-        "digest": "1c4bfde7"
+        "draws": 4175,
+        "digest": "ba84d77b"
       }
     },
     {
       "tick": 490,
       "time": 24.5,
-      "nextId": 847,
-      "state": "22adfbb7",
-      "events": "3e383048",
+      "nextId": 833,
+      "state": "5d31377e",
+      "events": "56343f5f",
       "rng": {
-        "draws": 4399,
-        "digest": "decdfd13"
+        "draws": 4253,
+        "digest": "3cf2aaaa"
       }
     },
     {
       "tick": 500,
       "time": 25,
-      "nextId": 847,
-      "state": "e18c2984",
+      "nextId": 833,
+      "state": "1b042a1d",
       "events": "741638a5",
       "rng": {
-        "draws": 4489,
-        "digest": "5a3c50c8"
+        "draws": 4362,
+        "digest": "660d3d0f"
       }
     },
     {
       "tick": 506,
       "time": 25.3,
-      "nextId": 847,
-      "state": "c5023d49",
+      "nextId": 833,
+      "state": "676c939c",
       "events": "741638a5",
       "rng": {
-        "draws": 4535,
-        "digest": "522a6b6c"
+        "draws": 4409,
+        "digest": "a5bad35c"
       },
       "label": "deathless-interrupt",
       "players": [
@@ -6888,7 +6908,7 @@
           "companionUpgrades": {},
           "counters": {
             "damageDealt": 6276,
-            "damageTaken": 18635,
+            "damageTaken": 19422,
             "kills": 2,
             "xpGained": 166
           },
@@ -6948,7 +6968,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 834,
+          "entityId": 820,
           "equipment": {
             "chest": "recruit_tunic",
             "mainhand": "worn_sword",
@@ -7000,6 +7020,7 @@
           "craftThrottle": {},
           "deedStats": {
             "counters": {
+              "kills": 2,
               "partiesJoined": 1
             },
             "dungeonClears": {},
@@ -7011,6 +7032,10 @@
             ]
           },
           "deedsEarned": [
+            [
+              "cmb_first_blood",
+              ""
+            ],
             [
               "feat_era_cap",
               ""
@@ -7042,7 +7067,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 835,
+          "entityId": 821,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -7064,7 +7089,104 @@
           "mailWelcomed": true,
           "nodeHarvestReadyAt": {},
           "recipesGrandfathered": true,
-          "renown": 60,
+          "renown": 65,
+          "selectedMount": "valorsteed",
+          "talents": {
+            "rows": {}
+          },
+          "townFocus": {}
+        },
+        {
+          "activeLoadout": -1,
+          "archetype": {},
+          "arena2v2Rating": 1500,
+          "arenaRating": 1500,
+          "bags": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "bank": {},
+          "cls": "mage",
+          "companionUpgrades": {},
+          "counters": {
+            "xpGained": 166
+          },
+          "craftSkills": {},
+          "craftThrottle": {},
+          "deedStats": {
+            "counters": {
+              "kills": 2,
+              "partiesJoined": 1
+            },
+            "dungeonClears": {},
+            "itemsDiscovered": [
+              "apprentice_robe",
+              "baked_bread",
+              "gnarled_staff",
+              "spring_water"
+            ]
+          },
+          "deedsEarned": [
+            [
+              "cmb_first_blood",
+              ""
+            ],
+            [
+              "feat_era_cap",
+              ""
+            ],
+            [
+              "prog_double_digits",
+              ""
+            ],
+            [
+              "prog_finding_your_feet",
+              ""
+            ],
+            [
+              "prog_first_steps",
+              ""
+            ],
+            [
+              "prog_level_cap",
+              ""
+            ],
+            [
+              "prog_the_long_middle",
+              ""
+            ],
+            [
+              "soc_first_party",
+              ""
+            ]
+          ],
+          "delveClears": {},
+          "delveDaily": {},
+          "entityId": 822,
+          "equipment": {
+            "chest": "apprentice_robe",
+            "mainhand": "gnarled_staff"
+          },
+          "equipmentInstance": {},
+          "gatheringProficiency": {},
+          "heroicDaily": {},
+          "inventory": [
+            {
+              "count": 5,
+              "itemId": "baked_bread"
+            },
+            {
+              "count": 5,
+              "itemId": "spring_water"
+            }
+          ],
+          "lifetimeXp": 167366,
+          "mailWelcomed": true,
+          "nodeHarvestReadyAt": {},
+          "recipesGrandfathered": true,
+          "renown": 65,
           "selectedMount": "valorsteed",
           "talents": {
             "rows": {}
@@ -7093,6 +7215,7 @@
           "craftThrottle": {},
           "deedStats": {
             "counters": {
+              "kills": 2,
               "partiesJoined": 1
             },
             "dungeonClears": {},
@@ -7104,6 +7227,10 @@
             ]
           },
           "deedsEarned": [
+            [
+              "cmb_first_blood",
+              ""
+            ],
             [
               "feat_era_cap",
               ""
@@ -7135,7 +7262,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 836,
+          "entityId": 823,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -7157,99 +7284,7 @@
           "mailWelcomed": true,
           "nodeHarvestReadyAt": {},
           "recipesGrandfathered": true,
-          "renown": 60,
-          "selectedMount": "valorsteed",
-          "talents": {
-            "rows": {}
-          },
-          "townFocus": {}
-        },
-        {
-          "activeLoadout": -1,
-          "archetype": {},
-          "arena2v2Rating": 1500,
-          "arenaRating": 1500,
-          "bags": [
-            null,
-            null,
-            null,
-            null
-          ],
-          "bank": {},
-          "cls": "mage",
-          "companionUpgrades": {},
-          "counters": {
-            "xpGained": 166
-          },
-          "craftSkills": {},
-          "craftThrottle": {},
-          "deedStats": {
-            "counters": {
-              "partiesJoined": 1
-            },
-            "dungeonClears": {},
-            "itemsDiscovered": [
-              "apprentice_robe",
-              "baked_bread",
-              "gnarled_staff",
-              "spring_water"
-            ]
-          },
-          "deedsEarned": [
-            [
-              "feat_era_cap",
-              ""
-            ],
-            [
-              "prog_double_digits",
-              ""
-            ],
-            [
-              "prog_finding_your_feet",
-              ""
-            ],
-            [
-              "prog_first_steps",
-              ""
-            ],
-            [
-              "prog_level_cap",
-              ""
-            ],
-            [
-              "prog_the_long_middle",
-              ""
-            ],
-            [
-              "soc_first_party",
-              ""
-            ]
-          ],
-          "delveClears": {},
-          "delveDaily": {},
-          "entityId": 837,
-          "equipment": {
-            "chest": "apprentice_robe",
-            "mainhand": "gnarled_staff"
-          },
-          "equipmentInstance": {},
-          "gatheringProficiency": {},
-          "heroicDaily": {},
-          "inventory": [
-            {
-              "count": 5,
-              "itemId": "baked_bread"
-            },
-            {
-              "count": 5,
-              "itemId": "spring_water"
-            }
-          ],
-          "lifetimeXp": 167366,
-          "mailWelcomed": true,
-          "nodeHarvestReadyAt": {},
-          "recipesGrandfathered": true,
-          "renown": 60,
+          "renown": 65,
           "selectedMount": "valorsteed",
           "talents": {
             "rows": {}
@@ -7278,6 +7313,7 @@
           "craftThrottle": {},
           "deedStats": {
             "counters": {
+              "kills": 2,
               "partiesJoined": 1
             },
             "dungeonClears": {},
@@ -7289,6 +7325,10 @@
             ]
           },
           "deedsEarned": [
+            [
+              "cmb_first_blood",
+              ""
+            ],
             [
               "feat_era_cap",
               ""
@@ -7320,7 +7360,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 838,
+          "entityId": 824,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -7342,7 +7382,7 @@
           "mailWelcomed": true,
           "nodeHarvestReadyAt": {},
           "recipesGrandfathered": true,
-          "renown": 60,
+          "renown": 65,
           "selectedMount": "valorsteed",
           "talents": {
             "rows": {}
@@ -7362,7 +7402,7 @@
               "name": "Battle Stance",
               "remaining": 3574.7,
               "school": "physical",
-              "sourceId": 834
+              "sourceId": 820
             }
           ],
           "blockChance": 0.05,
@@ -7374,7 +7414,7 @@
           "dodgeChance": 0.0695,
           "fiveSecondRule": 124.3,
           "hp": 50000,
-          "id": 834,
+          "id": 820,
           "inCombat": true,
           "kind": "player",
           "level": 20,
@@ -7425,7 +7465,7 @@
           "dodgeChance": 0.056,
           "fiveSecondRule": 124.3,
           "hp": 50000,
-          "id": 835,
+          "id": 821,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -7437,55 +7477,6 @@
           "petMode": "defensive",
           "pos": {
             "x": 103260,
-            "z": -1171
-          },
-          "potionCooldownUntil": -1,
-          "resource": 1506,
-          "resourceType": "mana",
-          "spawnPos": {
-            "x": 2,
-            "y": 1.5,
-            "z": -2
-          },
-          "spellPower": 41,
-          "stats": {
-            "agi": 12,
-            "armor": 133,
-            "int": 82,
-            "spi": 60,
-            "sta": 33,
-            "str": 10
-          },
-          "templateId": "mage",
-          "weapon": {
-            "max": 6,
-            "min": 3,
-            "speed": 2.9
-          }
-        },
-        {
-          "aiState": "idle",
-          "attackPower": 10,
-          "channelTickTimer": -5.05,
-          "combatTimer": 7.05,
-          "comboUntil": -1,
-          "critChance": 0.056,
-          "detonateTimer": "Infinity",
-          "dodgeChance": 0.056,
-          "fiveSecondRule": 124.3,
-          "hp": 50000,
-          "id": 836,
-          "kind": "player",
-          "level": 20,
-          "lootFfaTimer": "Infinity",
-          "maxHp": 50000,
-          "maxResource": 1506,
-          "moveSpeed": 7,
-          "onGround": true,
-          "overpowerUntil": -1,
-          "petMode": "defensive",
-          "pos": {
-            "x": 103340,
             "z": -1171
           },
           "potionCooldownUntil": -1,
@@ -7523,7 +7514,56 @@
           "dodgeChance": 0.056,
           "fiveSecondRule": 124.3,
           "hp": 50000,
-          "id": 837,
+          "id": 822,
+          "kind": "player",
+          "level": 20,
+          "lootFfaTimer": "Infinity",
+          "maxHp": 50000,
+          "maxResource": 1506,
+          "moveSpeed": 7,
+          "onGround": true,
+          "overpowerUntil": -1,
+          "petMode": "defensive",
+          "pos": {
+            "x": 103340,
+            "z": -1171
+          },
+          "potionCooldownUntil": -1,
+          "resource": 1506,
+          "resourceType": "mana",
+          "spawnPos": {
+            "x": 2,
+            "y": 1.5,
+            "z": -2
+          },
+          "spellPower": 41,
+          "stats": {
+            "agi": 12,
+            "armor": 133,
+            "int": 82,
+            "spi": 60,
+            "sta": 33,
+            "str": 10
+          },
+          "templateId": "mage",
+          "weapon": {
+            "max": 6,
+            "min": 3,
+            "speed": 2.9
+          }
+        },
+        {
+          "aiState": "idle",
+          "attackPower": 10,
+          "channelTickTimer": -5.05,
+          "combatTimer": 7.05,
+          "comboUntil": -1,
+          "critChance": 0.056,
+          "detonateTimer": "Infinity",
+          "dodgeChance": 0.056,
+          "fiveSecondRule": 124.3,
+          "hp": 50000,
+          "id": 823,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -7571,7 +7611,7 @@
           "dodgeChance": 0.056,
           "fiveSecondRule": 124.3,
           "hp": 50000,
-          "id": 838,
+          "id": 824,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -7610,7 +7650,7 @@
           }
         },
         {
-          "aggroTargetId": 834,
+          "aggroTargetId": 820,
           "aiState": "attack",
           "auras": [
             {
@@ -7620,7 +7660,7 @@
               "name": "Deathless Rage Interrupted",
               "remaining": 4,
               "school": "arcane",
-              "sourceId": 839
+              "sourceId": 825
             }
           ],
           "combatTimer": 7.05,
@@ -7632,7 +7672,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 82800,
-          "id": 839,
+          "id": 825,
           "inCombat": true,
           "kind": "mob",
           "level": 20,
@@ -7659,18 +7699,18 @@
             "wardChannels": [
               {
                 "complete": true,
-                "objectId": 840,
-                "playerId": 835
+                "objectId": 826,
+                "playerId": 821
               },
               {
                 "complete": true,
-                "objectId": 841,
-                "playerId": 836
+                "objectId": 827,
+                "playerId": 822
               },
               {
                 "complete": true,
-                "objectId": 842,
-                "playerId": 837
+                "objectId": 828,
+                "playerId": 823
               }
             ]
           },
@@ -7690,14 +7730,14 @@
             "armor": 798
           },
           "summonedIds": [
-            844,
-            845
+            830,
+            831
           ],
           "swingTimer": 0.35,
           "templateId": "nythraxis_scourge_of_thornpeak",
           "threat": [
             [
-              834,
+              820,
               1000
             ]
           ],
@@ -7717,7 +7757,7 @@
               "name": "Soul Ward",
               "remaining": 600,
               "school": "arcane",
-              "sourceId": 839,
+              "sourceId": 825,
               "value": 1
             }
           ],
@@ -7728,7 +7768,7 @@
           "dodgeChance": 0.05,
           "fiveSecondRule": 99,
           "hp": 1,
-          "id": 840,
+          "id": 826,
           "kind": "object",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -7766,7 +7806,7 @@
               "name": "Soul Ward",
               "remaining": 600,
               "school": "arcane",
-              "sourceId": 839,
+              "sourceId": 825,
               "value": 1
             }
           ],
@@ -7777,7 +7817,7 @@
           "dodgeChance": 0.05,
           "fiveSecondRule": 99,
           "hp": 1,
-          "id": 841,
+          "id": 827,
           "kind": "object",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -7815,7 +7855,7 @@
               "name": "Soul Ward",
               "remaining": 600,
               "school": "arcane",
-              "sourceId": 839,
+              "sourceId": 825,
               "value": 1
             }
           ],
@@ -7826,7 +7866,7 @@
           "dodgeChance": 0.05,
           "fiveSecondRule": 99,
           "hp": 1,
-          "id": 842,
+          "id": 828,
           "kind": "object",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -7865,7 +7905,7 @@
           "facing": 2.642246,
           "fiveSecondRule": 99,
           "hostile": true,
-          "id": 844,
+          "id": 830,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -7875,11 +7915,11 @@
           "level": 20,
           "lootFfaTimer": "Infinity",
           "lootRecipientIds": [
-            834,
-            835,
-            836,
-            837,
-            838
+            820,
+            821,
+            822,
+            823,
+            824
           ],
           "maxHp": 3137,
           "mechanicDamageMult": 5,
@@ -7902,7 +7942,7 @@
             "armor": 456
           },
           "swingTimer": 0.6,
-          "tappedById": 834,
+          "tappedById": 820,
           "templateId": "nythraxis_skeleton_warrior",
           "weapon": {
             "max": 1241,
@@ -7921,7 +7961,7 @@
           "facing": -2.642246,
           "fiveSecondRule": 99,
           "hostile": true,
-          "id": 845,
+          "id": 831,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -7931,11 +7971,11 @@
           "level": 20,
           "lootFfaTimer": "Infinity",
           "lootRecipientIds": [
-            834,
-            835,
-            836,
-            837,
-            838
+            820,
+            821,
+            822,
+            823,
+            824
           ],
           "maxHp": 3137,
           "mechanicDamageMult": 5,
@@ -7958,7 +7998,7 @@
             "armor": 456
           },
           "swingTimer": 0.6,
-          "tappedById": 834,
+          "tappedById": 820,
           "templateId": "nythraxis_skeleton_warrior",
           "weapon": {
             "max": 1241,
@@ -7975,7 +8015,7 @@
           "dodgeChance": 0.05,
           "fiveSecondRule": 99,
           "hp": 500,
-          "id": 846,
+          "id": 832,
           "kind": "npc",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -8009,144 +8049,144 @@
     {
       "tick": 510,
       "time": 25.5,
-      "nextId": 847,
-      "state": "c78bc030",
+      "nextId": 833,
+      "state": "a0f2d149",
       "events": "741638a5",
       "rng": {
-        "draws": 4575,
-        "digest": "f2985a30"
+        "draws": 4445,
+        "digest": "7011374b"
       }
     },
     {
       "tick": 520,
       "time": 26,
-      "nextId": 847,
-      "state": "2621996f",
+      "nextId": 833,
+      "state": "eef1908e",
       "events": "741638a5",
       "rng": {
-        "draws": 4674,
-        "digest": "c8524956"
+        "draws": 4521,
+        "digest": "ec95c8ab"
       }
     },
     {
       "tick": 530,
       "time": 26.5,
-      "nextId": 847,
-      "state": "d083a2d5",
+      "nextId": 833,
+      "state": "40e3e8f8",
       "events": "741638a5",
       "rng": {
-        "draws": 4778,
-        "digest": "9442f658"
+        "draws": 4621,
+        "digest": "8754e726"
       }
     },
     {
       "tick": 540,
       "time": 27,
-      "nextId": 847,
-      "state": "71b1f546",
+      "nextId": 833,
+      "state": "e7f7677f",
       "events": "741638a5",
       "rng": {
-        "draws": 4872,
-        "digest": "bfe58455"
+        "draws": 4704,
+        "digest": "c88828de"
       }
     },
     {
       "tick": 550,
       "time": 27.5,
-      "nextId": 847,
-      "state": "17cd2a36",
+      "nextId": 833,
+      "state": "23a865b3",
       "events": "741638a5",
       "rng": {
-        "draws": 4972,
-        "digest": "e389f08c"
+        "draws": 4805,
+        "digest": "1b6af8b9"
       }
     },
     {
       "tick": 560,
       "time": 28,
-      "nextId": 847,
-      "state": "89e29669",
+      "nextId": 833,
+      "state": "bc0bada8",
       "events": "741638a5",
       "rng": {
-        "draws": 5071,
-        "digest": "b6c52cb4"
+        "draws": 4878,
+        "digest": "f052b525"
       }
     },
     {
       "tick": 570,
       "time": 28.5,
-      "nextId": 847,
-      "state": "b85b4ec7",
+      "nextId": 833,
+      "state": "2c392d9c",
       "events": "741638a5",
       "rng": {
-        "draws": 5149,
-        "digest": "fc4a5f25"
+        "draws": 4972,
+        "digest": "02b1635d"
       }
     },
     {
       "tick": 580,
       "time": 29,
-      "nextId": 847,
-      "state": "d1562bf6",
+      "nextId": 833,
+      "state": "09204f1d",
       "events": "741638a5",
       "rng": {
-        "draws": 5224,
-        "digest": "d3ecd305"
+        "draws": 5055,
+        "digest": "d174297d"
       }
     },
     {
       "tick": 590,
       "time": 29.5,
-      "nextId": 847,
-      "state": "2c974a28",
-      "events": "ec06b2f6",
+      "nextId": 833,
+      "state": "d2d0131c",
+      "events": "0a143e37",
       "rng": {
-        "draws": 5314,
-        "digest": "00baaa51"
+        "draws": 5145,
+        "digest": "d49b0190"
       }
     },
     {
       "tick": 600,
       "time": 30,
-      "nextId": 847,
-      "state": "f87a3172",
-      "events": "2264be69",
+      "nextId": 833,
+      "state": "541f0984",
+      "events": "0ae91127",
       "rng": {
-        "draws": 5413,
-        "digest": "e119229e"
+        "draws": 5238,
+        "digest": "88f6d088"
       }
     },
     {
       "tick": 610,
       "time": 30.5,
-      "nextId": 847,
-      "state": "fc8e708d",
+      "nextId": 833,
+      "state": "339d613b",
       "events": "741638a5",
       "rng": {
-        "draws": 5506,
-        "digest": "9d759368"
+        "draws": 5351,
+        "digest": "4aa3f07d"
       }
     },
     {
       "tick": 620,
       "time": 31,
-      "nextId": 847,
-      "state": "74a9c86e",
+      "nextId": 833,
+      "state": "e71d283c",
       "events": "741638a5",
       "rng": {
-        "draws": 5588,
-        "digest": "42a83d92"
+        "draws": 5433,
+        "digest": "b79d71f1"
       }
     },
     {
       "tick": 627,
       "time": 31.35,
-      "nextId": 847,
-      "state": "c926fb7d",
-      "events": "4163f509",
+      "nextId": 833,
+      "state": "4450301a",
+      "events": "ba829b90",
       "rng": {
-        "draws": 5648,
-        "digest": "bb07b8d5"
+        "draws": 5514,
+        "digest": "2aed2240"
       },
       "label": "finalstand",
       "players": [
@@ -8166,7 +8206,7 @@
           "companionUpgrades": {},
           "counters": {
             "damageDealt": 6276,
-            "damageTaken": 20032,
+            "damageTaken": 21425,
             "kills": 2,
             "xpGained": 166
           },
@@ -8226,7 +8266,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 834,
+          "entityId": 820,
           "equipment": {
             "chest": "recruit_tunic",
             "mainhand": "worn_sword",
@@ -8278,6 +8318,7 @@
           "craftThrottle": {},
           "deedStats": {
             "counters": {
+              "kills": 2,
               "partiesJoined": 1
             },
             "dungeonClears": {},
@@ -8289,6 +8330,10 @@
             ]
           },
           "deedsEarned": [
+            [
+              "cmb_first_blood",
+              ""
+            ],
             [
               "feat_era_cap",
               ""
@@ -8320,7 +8365,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 835,
+          "entityId": 821,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -8342,7 +8387,104 @@
           "mailWelcomed": true,
           "nodeHarvestReadyAt": {},
           "recipesGrandfathered": true,
-          "renown": 60,
+          "renown": 65,
+          "selectedMount": "valorsteed",
+          "talents": {
+            "rows": {}
+          },
+          "townFocus": {}
+        },
+        {
+          "activeLoadout": -1,
+          "archetype": {},
+          "arena2v2Rating": 1500,
+          "arenaRating": 1500,
+          "bags": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "bank": {},
+          "cls": "mage",
+          "companionUpgrades": {},
+          "counters": {
+            "xpGained": 166
+          },
+          "craftSkills": {},
+          "craftThrottle": {},
+          "deedStats": {
+            "counters": {
+              "kills": 2,
+              "partiesJoined": 1
+            },
+            "dungeonClears": {},
+            "itemsDiscovered": [
+              "apprentice_robe",
+              "baked_bread",
+              "gnarled_staff",
+              "spring_water"
+            ]
+          },
+          "deedsEarned": [
+            [
+              "cmb_first_blood",
+              ""
+            ],
+            [
+              "feat_era_cap",
+              ""
+            ],
+            [
+              "prog_double_digits",
+              ""
+            ],
+            [
+              "prog_finding_your_feet",
+              ""
+            ],
+            [
+              "prog_first_steps",
+              ""
+            ],
+            [
+              "prog_level_cap",
+              ""
+            ],
+            [
+              "prog_the_long_middle",
+              ""
+            ],
+            [
+              "soc_first_party",
+              ""
+            ]
+          ],
+          "delveClears": {},
+          "delveDaily": {},
+          "entityId": 822,
+          "equipment": {
+            "chest": "apprentice_robe",
+            "mainhand": "gnarled_staff"
+          },
+          "equipmentInstance": {},
+          "gatheringProficiency": {},
+          "heroicDaily": {},
+          "inventory": [
+            {
+              "count": 5,
+              "itemId": "baked_bread"
+            },
+            {
+              "count": 5,
+              "itemId": "spring_water"
+            }
+          ],
+          "lifetimeXp": 167366,
+          "mailWelcomed": true,
+          "nodeHarvestReadyAt": {},
+          "recipesGrandfathered": true,
+          "renown": 65,
           "selectedMount": "valorsteed",
           "talents": {
             "rows": {}
@@ -8371,6 +8513,7 @@
           "craftThrottle": {},
           "deedStats": {
             "counters": {
+              "kills": 2,
               "partiesJoined": 1
             },
             "dungeonClears": {},
@@ -8382,6 +8525,10 @@
             ]
           },
           "deedsEarned": [
+            [
+              "cmb_first_blood",
+              ""
+            ],
             [
               "feat_era_cap",
               ""
@@ -8413,7 +8560,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 836,
+          "entityId": 823,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -8435,99 +8582,7 @@
           "mailWelcomed": true,
           "nodeHarvestReadyAt": {},
           "recipesGrandfathered": true,
-          "renown": 60,
-          "selectedMount": "valorsteed",
-          "talents": {
-            "rows": {}
-          },
-          "townFocus": {}
-        },
-        {
-          "activeLoadout": -1,
-          "archetype": {},
-          "arena2v2Rating": 1500,
-          "arenaRating": 1500,
-          "bags": [
-            null,
-            null,
-            null,
-            null
-          ],
-          "bank": {},
-          "cls": "mage",
-          "companionUpgrades": {},
-          "counters": {
-            "xpGained": 166
-          },
-          "craftSkills": {},
-          "craftThrottle": {},
-          "deedStats": {
-            "counters": {
-              "partiesJoined": 1
-            },
-            "dungeonClears": {},
-            "itemsDiscovered": [
-              "apprentice_robe",
-              "baked_bread",
-              "gnarled_staff",
-              "spring_water"
-            ]
-          },
-          "deedsEarned": [
-            [
-              "feat_era_cap",
-              ""
-            ],
-            [
-              "prog_double_digits",
-              ""
-            ],
-            [
-              "prog_finding_your_feet",
-              ""
-            ],
-            [
-              "prog_first_steps",
-              ""
-            ],
-            [
-              "prog_level_cap",
-              ""
-            ],
-            [
-              "prog_the_long_middle",
-              ""
-            ],
-            [
-              "soc_first_party",
-              ""
-            ]
-          ],
-          "delveClears": {},
-          "delveDaily": {},
-          "entityId": 837,
-          "equipment": {
-            "chest": "apprentice_robe",
-            "mainhand": "gnarled_staff"
-          },
-          "equipmentInstance": {},
-          "gatheringProficiency": {},
-          "heroicDaily": {},
-          "inventory": [
-            {
-              "count": 5,
-              "itemId": "baked_bread"
-            },
-            {
-              "count": 5,
-              "itemId": "spring_water"
-            }
-          ],
-          "lifetimeXp": 167366,
-          "mailWelcomed": true,
-          "nodeHarvestReadyAt": {},
-          "recipesGrandfathered": true,
-          "renown": 60,
+          "renown": 65,
           "selectedMount": "valorsteed",
           "talents": {
             "rows": {}
@@ -8556,6 +8611,7 @@
           "craftThrottle": {},
           "deedStats": {
             "counters": {
+              "kills": 2,
               "partiesJoined": 1
             },
             "dungeonClears": {},
@@ -8567,6 +8623,10 @@
             ]
           },
           "deedsEarned": [
+            [
+              "cmb_first_blood",
+              ""
+            ],
             [
               "feat_era_cap",
               ""
@@ -8598,7 +8658,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 838,
+          "entityId": 824,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -8620,7 +8680,7 @@
           "mailWelcomed": true,
           "nodeHarvestReadyAt": {},
           "recipesGrandfathered": true,
-          "renown": 60,
+          "renown": 65,
           "selectedMount": "valorsteed",
           "talents": {
             "rows": {}
@@ -8640,7 +8700,7 @@
               "name": "Battle Stance",
               "remaining": 3568.65,
               "school": "physical",
-              "sourceId": 834
+              "sourceId": 820
             }
           ],
           "blockChance": 0.05,
@@ -8652,7 +8712,7 @@
           "dodgeChance": 0.0695,
           "fiveSecondRule": 130.35,
           "hp": 50000,
-          "id": 834,
+          "id": 820,
           "inCombat": true,
           "kind": "player",
           "level": 20,
@@ -8703,7 +8763,7 @@
           "dodgeChance": 0.056,
           "fiveSecondRule": 130.35,
           "hp": 50000,
-          "id": 835,
+          "id": 821,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -8745,14 +8805,14 @@
           "aiState": "idle",
           "attackPower": 10,
           "channelTickTimer": -5.05,
-          "combatTimer": 13.1,
+          "combatTimer": 130.35,
           "comboUntil": -1,
           "critChance": 0.056,
           "detonateTimer": "Infinity",
           "dodgeChance": 0.056,
           "fiveSecondRule": 130.35,
           "hp": 50000,
-          "id": 836,
+          "id": 822,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -8794,14 +8854,14 @@
           "aiState": "idle",
           "attackPower": 10,
           "channelTickTimer": -5.05,
-          "combatTimer": 130.35,
+          "combatTimer": 13.1,
           "comboUntil": -1,
           "critChance": 0.056,
           "detonateTimer": "Infinity",
           "dodgeChance": 0.056,
           "fiveSecondRule": 130.35,
           "hp": 50000,
-          "id": 837,
+          "id": 823,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -8849,7 +8909,7 @@
           "dodgeChance": 0.056,
           "fiveSecondRule": 130.35,
           "hp": 50000,
-          "id": 838,
+          "id": 824,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -8888,7 +8948,7 @@
           }
         },
         {
-          "aggroTargetId": 834,
+          "aggroTargetId": 820,
           "aiState": "attack",
           "auras": [
             {
@@ -8898,7 +8958,7 @@
               "name": "Final Stand",
               "remaining": 599.95,
               "school": "shadow",
-              "sourceId": 839,
+              "sourceId": 825,
               "value": 1.45
             }
           ],
@@ -8912,7 +8972,7 @@
           "fiveSecondRule": 99,
           "hostile": true,
           "hp": 4800,
-          "id": 839,
+          "id": 825,
           "inCombat": true,
           "kind": "mob",
           "level": 20,
@@ -8938,18 +8998,18 @@
             "wardChannels": [
               {
                 "complete": true,
-                "objectId": 840,
-                "playerId": 835
+                "objectId": 826,
+                "playerId": 821
               },
               {
                 "complete": true,
-                "objectId": 841,
-                "playerId": 836
+                "objectId": 827,
+                "playerId": 822
               },
               {
                 "complete": true,
-                "objectId": 842,
-                "playerId": 837
+                "objectId": 828,
+                "playerId": 823
               }
             ]
           },
@@ -8969,14 +9029,14 @@
             "armor": 798
           },
           "summonedIds": [
-            844,
-            845
+            830,
+            831
           ],
           "swingTimer": 1.05,
           "templateId": "nythraxis_scourge_of_thornpeak",
           "threat": [
             [
-              834,
+              820,
               1000
             ]
           ],
@@ -8996,7 +9056,7 @@
               "name": "Soul Ward",
               "remaining": 600,
               "school": "arcane",
-              "sourceId": 839,
+              "sourceId": 825,
               "value": 1
             }
           ],
@@ -9007,7 +9067,7 @@
           "dodgeChance": 0.05,
           "fiveSecondRule": 99,
           "hp": 1,
-          "id": 840,
+          "id": 826,
           "kind": "object",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -9045,7 +9105,7 @@
               "name": "Soul Ward",
               "remaining": 600,
               "school": "arcane",
-              "sourceId": 839,
+              "sourceId": 825,
               "value": 1
             }
           ],
@@ -9056,7 +9116,7 @@
           "dodgeChance": 0.05,
           "fiveSecondRule": 99,
           "hp": 1,
-          "id": 841,
+          "id": 827,
           "kind": "object",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -9094,7 +9154,7 @@
               "name": "Soul Ward",
               "remaining": 600,
               "school": "arcane",
-              "sourceId": 839,
+              "sourceId": 825,
               "value": 1
             }
           ],
@@ -9105,7 +9165,7 @@
           "dodgeChance": 0.05,
           "fiveSecondRule": 99,
           "hp": 1,
-          "id": 842,
+          "id": 828,
           "kind": "object",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -9144,7 +9204,7 @@
           "facing": 2.642246,
           "fiveSecondRule": 99,
           "hostile": true,
-          "id": 844,
+          "id": 830,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -9154,11 +9214,11 @@
           "level": 20,
           "lootFfaTimer": "Infinity",
           "lootRecipientIds": [
-            834,
-            835,
-            836,
-            837,
-            838
+            820,
+            821,
+            822,
+            823,
+            824
           ],
           "maxHp": 3137,
           "mechanicDamageMult": 5,
@@ -9181,7 +9241,7 @@
             "armor": 456
           },
           "swingTimer": 0.6,
-          "tappedById": 834,
+          "tappedById": 820,
           "templateId": "nythraxis_skeleton_warrior",
           "weapon": {
             "max": 1241,
@@ -9200,7 +9260,7 @@
           "facing": -2.642246,
           "fiveSecondRule": 99,
           "hostile": true,
-          "id": 845,
+          "id": 831,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -9210,11 +9270,11 @@
           "level": 20,
           "lootFfaTimer": "Infinity",
           "lootRecipientIds": [
-            834,
-            835,
-            836,
-            837,
-            838
+            820,
+            821,
+            822,
+            823,
+            824
           ],
           "maxHp": 3137,
           "mechanicDamageMult": 5,
@@ -9237,7 +9297,7 @@
             "armor": 456
           },
           "swingTimer": 0.6,
-          "tappedById": 834,
+          "tappedById": 820,
           "templateId": "nythraxis_skeleton_warrior",
           "weapon": {
             "max": 1241,
@@ -9254,7 +9314,7 @@
           "dodgeChance": 0.05,
           "fiveSecondRule": 99,
           "hp": 500,
-          "id": 846,
+          "id": 832,
           "kind": "npc",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -9288,12 +9348,12 @@
     {
       "tick": 628,
       "time": 31.4,
-      "nextId": 847,
-      "state": "091b777b",
-      "events": "3eb8dd07",
+      "nextId": 833,
+      "state": "6e290219",
+      "events": "0726e16a",
       "rng": {
-        "draws": 5660,
-        "digest": "25a36fb3"
+        "draws": 5528,
+        "digest": "243b8d72"
       },
       "label": "death",
       "players": [
@@ -9313,7 +9373,7 @@
           "companionUpgrades": {},
           "counters": {
             "damageDealt": 11076,
-            "damageTaken": 20032,
+            "damageTaken": 21425,
             "kills": 3,
             "xpGained": 249
           },
@@ -9388,7 +9448,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 834,
+          "entityId": 820,
           "equipment": {
             "chest": "recruit_tunic",
             "mainhand": "worn_sword",
@@ -9447,6 +9507,7 @@
           "deedStats": {
             "counters": {
               "dungeonFinalBossKills": 1,
+              "kills": 3,
               "partiesJoined": 1
             },
             "dungeonClears": {
@@ -9460,6 +9521,10 @@
             ]
           },
           "deedsEarned": [
+            [
+              "cmb_first_blood",
+              ""
+            ],
             [
               "dgn_nythraxis",
               ""
@@ -9503,7 +9568,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 835,
+          "entityId": 821,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -9531,7 +9596,125 @@
             ]
           ],
           "recipesGrandfathered": true,
-          "renown": 120,
+          "renown": 125,
+          "selectedMount": "valorsteed",
+          "talents": {
+            "rows": {}
+          },
+          "townFocus": {}
+        },
+        {
+          "activeLoadout": -1,
+          "archetype": {},
+          "arena2v2Rating": 1500,
+          "arenaRating": 1500,
+          "bags": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "bank": {},
+          "cls": "mage",
+          "companionUpgrades": {},
+          "counters": {
+            "xpGained": 249
+          },
+          "craftSkills": {},
+          "craftThrottle": {},
+          "deedStats": {
+            "counters": {
+              "dungeonFinalBossKills": 1,
+              "kills": 3,
+              "partiesJoined": 1
+            },
+            "dungeonClears": {
+              "nythraxis_boss_arena": 1
+            },
+            "itemsDiscovered": [
+              "apprentice_robe",
+              "baked_bread",
+              "gnarled_staff",
+              "spring_water"
+            ]
+          },
+          "deedsEarned": [
+            [
+              "cmb_first_blood",
+              ""
+            ],
+            [
+              "dgn_nythraxis",
+              ""
+            ],
+            [
+              "dgn_nythraxis_gravebreaker",
+              ""
+            ],
+            [
+              "dgn_nythraxis_wardens",
+              ""
+            ],
+            [
+              "feat_era_cap",
+              ""
+            ],
+            [
+              "prog_double_digits",
+              ""
+            ],
+            [
+              "prog_finding_your_feet",
+              ""
+            ],
+            [
+              "prog_first_steps",
+              ""
+            ],
+            [
+              "prog_level_cap",
+              ""
+            ],
+            [
+              "prog_the_long_middle",
+              ""
+            ],
+            [
+              "soc_first_party",
+              ""
+            ]
+          ],
+          "delveClears": {},
+          "delveDaily": {},
+          "entityId": 822,
+          "equipment": {
+            "chest": "apprentice_robe",
+            "mainhand": "gnarled_staff"
+          },
+          "equipmentInstance": {},
+          "gatheringProficiency": {},
+          "heroicDaily": {},
+          "inventory": [
+            {
+              "count": 5,
+              "itemId": "baked_bread"
+            },
+            {
+              "count": 5,
+              "itemId": "spring_water"
+            }
+          ],
+          "lifetimeXp": 167449,
+          "mailWelcomed": true,
+          "nodeHarvestReadyAt": {},
+          "raidLockouts": [
+            [
+              "nythraxis_boss_arena",
+              86431350
+            ]
+          ],
+          "recipesGrandfathered": true,
+          "renown": 125,
           "selectedMount": "valorsteed",
           "talents": {
             "rows": {}
@@ -9561,6 +9744,7 @@
           "deedStats": {
             "counters": {
               "dungeonFinalBossKills": 1,
+              "kills": 3,
               "partiesJoined": 1
             },
             "dungeonClears": {
@@ -9574,6 +9758,10 @@
             ]
           },
           "deedsEarned": [
+            [
+              "cmb_first_blood",
+              ""
+            ],
             [
               "dgn_nythraxis",
               ""
@@ -9617,7 +9805,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 836,
+          "entityId": 823,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -9645,120 +9833,7 @@
             ]
           ],
           "recipesGrandfathered": true,
-          "renown": 120,
-          "selectedMount": "valorsteed",
-          "talents": {
-            "rows": {}
-          },
-          "townFocus": {}
-        },
-        {
-          "activeLoadout": -1,
-          "archetype": {},
-          "arena2v2Rating": 1500,
-          "arenaRating": 1500,
-          "bags": [
-            null,
-            null,
-            null,
-            null
-          ],
-          "bank": {},
-          "cls": "mage",
-          "companionUpgrades": {},
-          "counters": {
-            "xpGained": 249
-          },
-          "craftSkills": {},
-          "craftThrottle": {},
-          "deedStats": {
-            "counters": {
-              "dungeonFinalBossKills": 1,
-              "partiesJoined": 1
-            },
-            "dungeonClears": {
-              "nythraxis_boss_arena": 1
-            },
-            "itemsDiscovered": [
-              "apprentice_robe",
-              "baked_bread",
-              "gnarled_staff",
-              "spring_water"
-            ]
-          },
-          "deedsEarned": [
-            [
-              "dgn_nythraxis",
-              ""
-            ],
-            [
-              "dgn_nythraxis_gravebreaker",
-              ""
-            ],
-            [
-              "dgn_nythraxis_wardens",
-              ""
-            ],
-            [
-              "feat_era_cap",
-              ""
-            ],
-            [
-              "prog_double_digits",
-              ""
-            ],
-            [
-              "prog_finding_your_feet",
-              ""
-            ],
-            [
-              "prog_first_steps",
-              ""
-            ],
-            [
-              "prog_level_cap",
-              ""
-            ],
-            [
-              "prog_the_long_middle",
-              ""
-            ],
-            [
-              "soc_first_party",
-              ""
-            ]
-          ],
-          "delveClears": {},
-          "delveDaily": {},
-          "entityId": 837,
-          "equipment": {
-            "chest": "apprentice_robe",
-            "mainhand": "gnarled_staff"
-          },
-          "equipmentInstance": {},
-          "gatheringProficiency": {},
-          "heroicDaily": {},
-          "inventory": [
-            {
-              "count": 5,
-              "itemId": "baked_bread"
-            },
-            {
-              "count": 5,
-              "itemId": "spring_water"
-            }
-          ],
-          "lifetimeXp": 167449,
-          "mailWelcomed": true,
-          "nodeHarvestReadyAt": {},
-          "raidLockouts": [
-            [
-              "nythraxis_boss_arena",
-              86431350
-            ]
-          ],
-          "recipesGrandfathered": true,
-          "renown": 120,
+          "renown": 125,
           "selectedMount": "valorsteed",
           "talents": {
             "rows": {}
@@ -9788,6 +9863,7 @@
           "deedStats": {
             "counters": {
               "dungeonFinalBossKills": 1,
+              "kills": 3,
               "partiesJoined": 1
             },
             "dungeonClears": {
@@ -9801,6 +9877,10 @@
             ]
           },
           "deedsEarned": [
+            [
+              "cmb_first_blood",
+              ""
+            ],
             [
               "dgn_nythraxis",
               ""
@@ -9844,7 +9924,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 838,
+          "entityId": 824,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -9872,7 +9952,7 @@
             ]
           ],
           "recipesGrandfathered": true,
-          "renown": 120,
+          "renown": 125,
           "selectedMount": "valorsteed",
           "talents": {
             "rows": {}
@@ -9892,7 +9972,7 @@
               "name": "Battle Stance",
               "remaining": 3568.6,
               "school": "physical",
-              "sourceId": 834
+              "sourceId": 820
             }
           ],
           "blockChance": 0.05,
@@ -9904,7 +9984,7 @@
           "dodgeChance": 0.0695,
           "fiveSecondRule": 130.4,
           "hp": 50000,
-          "id": 834,
+          "id": 820,
           "inCombat": true,
           "kind": "player",
           "level": 20,
@@ -9955,7 +10035,7 @@
           "dodgeChance": 0.056,
           "fiveSecondRule": 130.4,
           "hp": 50000,
-          "id": 835,
+          "id": 821,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -9997,14 +10077,14 @@
           "aiState": "idle",
           "attackPower": 10,
           "channelTickTimer": -5.05,
-          "combatTimer": 13.15,
+          "combatTimer": 130.4,
           "comboUntil": -1,
           "critChance": 0.056,
           "detonateTimer": "Infinity",
           "dodgeChance": 0.056,
           "fiveSecondRule": 130.4,
           "hp": 50000,
-          "id": 836,
+          "id": 822,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -10046,14 +10126,14 @@
           "aiState": "idle",
           "attackPower": 10,
           "channelTickTimer": -5.05,
-          "combatTimer": 130.4,
+          "combatTimer": 13.15,
           "comboUntil": -1,
           "critChance": 0.056,
           "detonateTimer": "Infinity",
           "dodgeChance": 0.056,
           "fiveSecondRule": 130.4,
           "hp": 50000,
-          "id": 837,
+          "id": 823,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -10101,7 +10181,7 @@
           "dodgeChance": 0.056,
           "fiveSecondRule": 130.4,
           "hp": 50000,
-          "id": 838,
+          "id": 824,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -10151,7 +10231,7 @@
           "facing": 3.141593,
           "fiveSecondRule": 99,
           "hostile": true,
-          "id": 839,
+          "id": 825,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -10160,37 +10240,33 @@
           },
           "level": 20,
           "loot": {
-            "copper": 143581,
+            "copper": 131606,
             "items": [
               {
                 "count": 1,
-                "itemId": "stormcallers_crown"
+                "itemId": "bonewrought_greatsword"
               },
               {
                 "count": 1,
-                "itemId": "soulflame_mantle"
+                "itemId": "stormcallers_spaulders"
               },
               {
                 "count": 1,
-                "itemId": "nighttalon_shoulderguards"
+                "itemId": "crownforged_dreadhelm"
               },
               {
                 "count": 1,
-                "itemId": "crownforged_warspaulders"
-              },
-              {
-                "count": 1,
-                "itemId": "maul_of_the_scourged_wilds"
+                "itemId": "nighttalon_crown"
               }
             ]
           },
           "lootFfaTimer": 59.95,
           "lootRecipientIds": [
-            834,
-            835,
-            836,
-            837,
-            838
+            820,
+            821,
+            822,
+            823,
+            824
           ],
           "lootable": true,
           "maxHp": 120000,
@@ -10215,18 +10291,18 @@
             "wardChannels": [
               {
                 "complete": true,
-                "objectId": 840,
-                "playerId": 835
+                "objectId": 826,
+                "playerId": 821
               },
               {
                 "complete": true,
-                "objectId": 841,
-                "playerId": 836
+                "objectId": 827,
+                "playerId": 822
               },
               {
                 "complete": true,
-                "objectId": 842,
-                "playerId": 837
+                "objectId": 828,
+                "playerId": 823
               }
             ]
           },
@@ -10247,11 +10323,11 @@
             "armor": 798
           },
           "summonedIds": [
-            844,
-            845
+            830,
+            831
           ],
           "swingTimer": 1.05,
-          "tappedById": 834,
+          "tappedById": 820,
           "templateId": "nythraxis_scourge_of_thornpeak",
           "weapon": {
             "max": 2537,
@@ -10269,7 +10345,7 @@
               "name": "Soul Ward",
               "remaining": 600,
               "school": "arcane",
-              "sourceId": 839,
+              "sourceId": 825,
               "value": 1
             }
           ],
@@ -10280,7 +10356,7 @@
           "dodgeChance": 0.05,
           "fiveSecondRule": 99,
           "hp": 1,
-          "id": 840,
+          "id": 826,
           "kind": "object",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -10318,7 +10394,7 @@
               "name": "Soul Ward",
               "remaining": 600,
               "school": "arcane",
-              "sourceId": 839,
+              "sourceId": 825,
               "value": 1
             }
           ],
@@ -10329,7 +10405,7 @@
           "dodgeChance": 0.05,
           "fiveSecondRule": 99,
           "hp": 1,
-          "id": 841,
+          "id": 827,
           "kind": "object",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -10367,7 +10443,7 @@
               "name": "Soul Ward",
               "remaining": 600,
               "school": "arcane",
-              "sourceId": 839,
+              "sourceId": 825,
               "value": 1
             }
           ],
@@ -10378,7 +10454,7 @@
           "dodgeChance": 0.05,
           "fiveSecondRule": 99,
           "hp": 1,
-          "id": 842,
+          "id": 828,
           "kind": "object",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -10417,7 +10493,7 @@
           "facing": 2.642246,
           "fiveSecondRule": 99,
           "hostile": true,
-          "id": 844,
+          "id": 830,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -10427,11 +10503,11 @@
           "level": 20,
           "lootFfaTimer": "Infinity",
           "lootRecipientIds": [
-            834,
-            835,
-            836,
-            837,
-            838
+            820,
+            821,
+            822,
+            823,
+            824
           ],
           "maxHp": 3137,
           "mechanicDamageMult": 5,
@@ -10454,7 +10530,7 @@
             "armor": 456
           },
           "swingTimer": 0.6,
-          "tappedById": 834,
+          "tappedById": 820,
           "templateId": "nythraxis_skeleton_warrior",
           "weapon": {
             "max": 1241,
@@ -10473,7 +10549,7 @@
           "facing": -2.642246,
           "fiveSecondRule": 99,
           "hostile": true,
-          "id": 845,
+          "id": 831,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -10483,11 +10559,11 @@
           "level": 20,
           "lootFfaTimer": "Infinity",
           "lootRecipientIds": [
-            834,
-            835,
-            836,
-            837,
-            838
+            820,
+            821,
+            822,
+            823,
+            824
           ],
           "maxHp": 3137,
           "mechanicDamageMult": 5,
@@ -10510,7 +10586,7 @@
             "armor": 456
           },
           "swingTimer": 0.6,
-          "tappedById": 834,
+          "tappedById": 820,
           "templateId": "nythraxis_skeleton_warrior",
           "weapon": {
             "max": 1241,
@@ -10527,7 +10603,7 @@
           "dodgeChance": 0.05,
           "fiveSecondRule": 99,
           "hp": 500,
-          "id": 846,
+          "id": 832,
           "kind": "npc",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -10561,78 +10637,78 @@
     {
       "tick": 630,
       "time": 31.5,
-      "nextId": 847,
-      "state": "a5a13b79",
+      "nextId": 833,
+      "state": "611c312f",
       "events": "741638a5",
       "rng": {
-        "draws": 5684,
-        "digest": "37d3aeef"
+        "draws": 5549,
+        "digest": "62fba832"
       }
     },
     {
       "tick": 640,
       "time": 32,
-      "nextId": 847,
-      "state": "884cce5d",
+      "nextId": 833,
+      "state": "a0dba673",
       "events": "741638a5",
       "rng": {
-        "draws": 5760,
-        "digest": "af452b87"
+        "draws": 5623,
+        "digest": "c49483a4"
       }
     },
     {
       "tick": 650,
       "time": 32.5,
-      "nextId": 847,
-      "state": "35b47331",
+      "nextId": 833,
+      "state": "db7f5123",
       "events": "741638a5",
       "rng": {
-        "draws": 5839,
-        "digest": "a6a7a470"
+        "draws": 5686,
+        "digest": "7749c4ce"
       }
     },
     {
       "tick": 660,
       "time": 33,
-      "nextId": 847,
-      "state": "5cf5bc99",
+      "nextId": 833,
+      "state": "96484d67",
       "events": "741638a5",
       "rng": {
-        "draws": 5913,
-        "digest": "57b63570"
+        "draws": 5776,
+        "digest": "4a2e3d43"
       }
     },
     {
       "tick": 670,
       "time": 33.5,
-      "nextId": 847,
-      "state": "21c5285d",
+      "nextId": 833,
+      "state": "00545653",
       "events": "741638a5",
       "rng": {
-        "draws": 6013,
-        "digest": "a05566d9"
+        "draws": 5862,
+        "digest": "648c8f96"
       }
     },
     {
       "tick": 680,
       "time": 34,
-      "nextId": 847,
-      "state": "4929c365",
+      "nextId": 833,
+      "state": "593389cf",
       "events": "741638a5",
       "rng": {
-        "draws": 6102,
-        "digest": "0ddfc12c"
+        "draws": 5932,
+        "digest": "36928617"
       }
     },
     {
       "tick": 688,
       "time": 34.4,
-      "nextId": 847,
-      "state": "237a904f",
-      "events": "dbc32c7a",
+      "nextId": 833,
+      "state": "101f8553",
+      "events": "2dda13ac",
       "rng": {
-        "draws": 6183,
-        "digest": "fa0d646a"
+        "draws": 6018,
+        "digest": "5da34be4"
       },
       "label": "final",
       "players": [
@@ -10652,7 +10728,7 @@
           "companionUpgrades": {},
           "counters": {
             "damageDealt": 11076,
-            "damageTaken": 20032,
+            "damageTaken": 21425,
             "kills": 3,
             "xpGained": 249
           },
@@ -10727,7 +10803,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 834,
+          "entityId": 820,
           "equipment": {
             "chest": "recruit_tunic",
             "mainhand": "worn_sword",
@@ -10786,6 +10862,7 @@
           "deedStats": {
             "counters": {
               "dungeonFinalBossKills": 1,
+              "kills": 3,
               "partiesJoined": 1
             },
             "dungeonClears": {
@@ -10799,6 +10876,10 @@
             ]
           },
           "deedsEarned": [
+            [
+              "cmb_first_blood",
+              ""
+            ],
             [
               "dgn_nythraxis",
               ""
@@ -10842,7 +10923,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 835,
+          "entityId": 821,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -10870,7 +10951,125 @@
             ]
           ],
           "recipesGrandfathered": true,
-          "renown": 120,
+          "renown": 125,
+          "selectedMount": "valorsteed",
+          "talents": {
+            "rows": {}
+          },
+          "townFocus": {}
+        },
+        {
+          "activeLoadout": -1,
+          "archetype": {},
+          "arena2v2Rating": 1500,
+          "arenaRating": 1500,
+          "bags": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "bank": {},
+          "cls": "mage",
+          "companionUpgrades": {},
+          "counters": {
+            "xpGained": 249
+          },
+          "craftSkills": {},
+          "craftThrottle": {},
+          "deedStats": {
+            "counters": {
+              "dungeonFinalBossKills": 1,
+              "kills": 3,
+              "partiesJoined": 1
+            },
+            "dungeonClears": {
+              "nythraxis_boss_arena": 1
+            },
+            "itemsDiscovered": [
+              "apprentice_robe",
+              "baked_bread",
+              "gnarled_staff",
+              "spring_water"
+            ]
+          },
+          "deedsEarned": [
+            [
+              "cmb_first_blood",
+              ""
+            ],
+            [
+              "dgn_nythraxis",
+              ""
+            ],
+            [
+              "dgn_nythraxis_gravebreaker",
+              ""
+            ],
+            [
+              "dgn_nythraxis_wardens",
+              ""
+            ],
+            [
+              "feat_era_cap",
+              ""
+            ],
+            [
+              "prog_double_digits",
+              ""
+            ],
+            [
+              "prog_finding_your_feet",
+              ""
+            ],
+            [
+              "prog_first_steps",
+              ""
+            ],
+            [
+              "prog_level_cap",
+              ""
+            ],
+            [
+              "prog_the_long_middle",
+              ""
+            ],
+            [
+              "soc_first_party",
+              ""
+            ]
+          ],
+          "delveClears": {},
+          "delveDaily": {},
+          "entityId": 822,
+          "equipment": {
+            "chest": "apprentice_robe",
+            "mainhand": "gnarled_staff"
+          },
+          "equipmentInstance": {},
+          "gatheringProficiency": {},
+          "heroicDaily": {},
+          "inventory": [
+            {
+              "count": 5,
+              "itemId": "baked_bread"
+            },
+            {
+              "count": 5,
+              "itemId": "spring_water"
+            }
+          ],
+          "lifetimeXp": 167449,
+          "mailWelcomed": true,
+          "nodeHarvestReadyAt": {},
+          "raidLockouts": [
+            [
+              "nythraxis_boss_arena",
+              86431350
+            ]
+          ],
+          "recipesGrandfathered": true,
+          "renown": 125,
           "selectedMount": "valorsteed",
           "talents": {
             "rows": {}
@@ -10900,6 +11099,7 @@
           "deedStats": {
             "counters": {
               "dungeonFinalBossKills": 1,
+              "kills": 3,
               "partiesJoined": 1
             },
             "dungeonClears": {
@@ -10913,6 +11113,10 @@
             ]
           },
           "deedsEarned": [
+            [
+              "cmb_first_blood",
+              ""
+            ],
             [
               "dgn_nythraxis",
               ""
@@ -10956,7 +11160,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 836,
+          "entityId": 823,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -10984,120 +11188,7 @@
             ]
           ],
           "recipesGrandfathered": true,
-          "renown": 120,
-          "selectedMount": "valorsteed",
-          "talents": {
-            "rows": {}
-          },
-          "townFocus": {}
-        },
-        {
-          "activeLoadout": -1,
-          "archetype": {},
-          "arena2v2Rating": 1500,
-          "arenaRating": 1500,
-          "bags": [
-            null,
-            null,
-            null,
-            null
-          ],
-          "bank": {},
-          "cls": "mage",
-          "companionUpgrades": {},
-          "counters": {
-            "xpGained": 249
-          },
-          "craftSkills": {},
-          "craftThrottle": {},
-          "deedStats": {
-            "counters": {
-              "dungeonFinalBossKills": 1,
-              "partiesJoined": 1
-            },
-            "dungeonClears": {
-              "nythraxis_boss_arena": 1
-            },
-            "itemsDiscovered": [
-              "apprentice_robe",
-              "baked_bread",
-              "gnarled_staff",
-              "spring_water"
-            ]
-          },
-          "deedsEarned": [
-            [
-              "dgn_nythraxis",
-              ""
-            ],
-            [
-              "dgn_nythraxis_gravebreaker",
-              ""
-            ],
-            [
-              "dgn_nythraxis_wardens",
-              ""
-            ],
-            [
-              "feat_era_cap",
-              ""
-            ],
-            [
-              "prog_double_digits",
-              ""
-            ],
-            [
-              "prog_finding_your_feet",
-              ""
-            ],
-            [
-              "prog_first_steps",
-              ""
-            ],
-            [
-              "prog_level_cap",
-              ""
-            ],
-            [
-              "prog_the_long_middle",
-              ""
-            ],
-            [
-              "soc_first_party",
-              ""
-            ]
-          ],
-          "delveClears": {},
-          "delveDaily": {},
-          "entityId": 837,
-          "equipment": {
-            "chest": "apprentice_robe",
-            "mainhand": "gnarled_staff"
-          },
-          "equipmentInstance": {},
-          "gatheringProficiency": {},
-          "heroicDaily": {},
-          "inventory": [
-            {
-              "count": 5,
-              "itemId": "baked_bread"
-            },
-            {
-              "count": 5,
-              "itemId": "spring_water"
-            }
-          ],
-          "lifetimeXp": 167449,
-          "mailWelcomed": true,
-          "nodeHarvestReadyAt": {},
-          "raidLockouts": [
-            [
-              "nythraxis_boss_arena",
-              86431350
-            ]
-          ],
-          "recipesGrandfathered": true,
-          "renown": 120,
+          "renown": 125,
           "selectedMount": "valorsteed",
           "talents": {
             "rows": {}
@@ -11127,6 +11218,7 @@
           "deedStats": {
             "counters": {
               "dungeonFinalBossKills": 1,
+              "kills": 3,
               "partiesJoined": 1
             },
             "dungeonClears": {
@@ -11140,6 +11232,10 @@
             ]
           },
           "deedsEarned": [
+            [
+              "cmb_first_blood",
+              ""
+            ],
             [
               "dgn_nythraxis",
               ""
@@ -11183,7 +11279,7 @@
           ],
           "delveClears": {},
           "delveDaily": {},
-          "entityId": 838,
+          "entityId": 824,
           "equipment": {
             "chest": "apprentice_robe",
             "mainhand": "gnarled_staff"
@@ -11211,7 +11307,7 @@
             ]
           ],
           "recipesGrandfathered": true,
-          "renown": 120,
+          "renown": 125,
           "selectedMount": "valorsteed",
           "talents": {
             "rows": {}
@@ -11231,7 +11327,7 @@
               "name": "Battle Stance",
               "remaining": 3565.6,
               "school": "physical",
-              "sourceId": 834
+              "sourceId": 820
             }
           ],
           "blockChance": 0.05,
@@ -11243,7 +11339,7 @@
           "dodgeChance": 0.0695,
           "fiveSecondRule": 133.4,
           "hp": 50000,
-          "id": 834,
+          "id": 820,
           "inCombat": true,
           "kind": "player",
           "level": 20,
@@ -11294,7 +11390,7 @@
           "dodgeChance": 0.056,
           "fiveSecondRule": 133.4,
           "hp": 50000,
-          "id": 835,
+          "id": 821,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -11336,14 +11432,14 @@
           "aiState": "idle",
           "attackPower": 10,
           "channelTickTimer": -5.05,
-          "combatTimer": 16.15,
+          "combatTimer": 133.4,
           "comboUntil": -1,
           "critChance": 0.056,
           "detonateTimer": "Infinity",
           "dodgeChance": 0.056,
           "fiveSecondRule": 133.4,
           "hp": 50000,
-          "id": 836,
+          "id": 822,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -11385,14 +11481,14 @@
           "aiState": "idle",
           "attackPower": 10,
           "channelTickTimer": -5.05,
-          "combatTimer": 133.4,
+          "combatTimer": 16.15,
           "comboUntil": -1,
           "critChance": 0.056,
           "detonateTimer": "Infinity",
           "dodgeChance": 0.056,
           "fiveSecondRule": 133.4,
           "hp": 50000,
-          "id": 837,
+          "id": 823,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -11440,7 +11536,7 @@
           "dodgeChance": 0.056,
           "fiveSecondRule": 133.4,
           "hp": 50000,
-          "id": 838,
+          "id": 824,
           "kind": "player",
           "level": 20,
           "lootFfaTimer": "Infinity",
@@ -11490,7 +11586,7 @@
           "facing": 3.141593,
           "fiveSecondRule": 99,
           "hostile": true,
-          "id": 839,
+          "id": 825,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -11499,37 +11595,33 @@
           },
           "level": 20,
           "loot": {
-            "copper": 143581,
+            "copper": 131606,
             "items": [
               {
                 "count": 1,
-                "itemId": "stormcallers_crown"
+                "itemId": "bonewrought_greatsword"
               },
               {
                 "count": 1,
-                "itemId": "soulflame_mantle"
+                "itemId": "stormcallers_spaulders"
               },
               {
                 "count": 1,
-                "itemId": "nighttalon_shoulderguards"
+                "itemId": "crownforged_dreadhelm"
               },
               {
                 "count": 1,
-                "itemId": "crownforged_warspaulders"
-              },
-              {
-                "count": 1,
-                "itemId": "maul_of_the_scourged_wilds"
+                "itemId": "nighttalon_crown"
               }
             ]
           },
           "lootFfaTimer": 56.95,
           "lootRecipientIds": [
-            834,
-            835,
-            836,
-            837,
-            838
+            820,
+            821,
+            822,
+            823,
+            824
           ],
           "lootable": true,
           "maxHp": 120000,
@@ -11554,18 +11646,18 @@
             "wardChannels": [
               {
                 "complete": true,
-                "objectId": 840,
-                "playerId": 835
+                "objectId": 826,
+                "playerId": 821
               },
               {
                 "complete": true,
-                "objectId": 841,
-                "playerId": 836
+                "objectId": 827,
+                "playerId": 822
               },
               {
                 "complete": true,
-                "objectId": 842,
-                "playerId": 837
+                "objectId": 828,
+                "playerId": 823
               }
             ]
           },
@@ -11586,11 +11678,11 @@
             "armor": 798
           },
           "summonedIds": [
-            844,
-            845
+            830,
+            831
           ],
           "swingTimer": 1.05,
-          "tappedById": 834,
+          "tappedById": 820,
           "templateId": "nythraxis_scourge_of_thornpeak",
           "weapon": {
             "max": 2537,
@@ -11608,7 +11700,7 @@
               "name": "Soul Ward",
               "remaining": 600,
               "school": "arcane",
-              "sourceId": 839,
+              "sourceId": 825,
               "value": 1
             }
           ],
@@ -11619,7 +11711,7 @@
           "dodgeChance": 0.05,
           "fiveSecondRule": 99,
           "hp": 1,
-          "id": 840,
+          "id": 826,
           "kind": "object",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -11657,7 +11749,7 @@
               "name": "Soul Ward",
               "remaining": 600,
               "school": "arcane",
-              "sourceId": 839,
+              "sourceId": 825,
               "value": 1
             }
           ],
@@ -11668,7 +11760,7 @@
           "dodgeChance": 0.05,
           "fiveSecondRule": 99,
           "hp": 1,
-          "id": 841,
+          "id": 827,
           "kind": "object",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -11706,7 +11798,7 @@
               "name": "Soul Ward",
               "remaining": 600,
               "school": "arcane",
-              "sourceId": 839,
+              "sourceId": 825,
               "value": 1
             }
           ],
@@ -11717,7 +11809,7 @@
           "dodgeChance": 0.05,
           "fiveSecondRule": 99,
           "hp": 1,
-          "id": 842,
+          "id": 828,
           "kind": "object",
           "level": 1,
           "lootFfaTimer": "Infinity",
@@ -11756,7 +11848,7 @@
           "facing": 2.642246,
           "fiveSecondRule": 99,
           "hostile": true,
-          "id": 844,
+          "id": 830,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -11766,11 +11858,11 @@
           "level": 20,
           "lootFfaTimer": "Infinity",
           "lootRecipientIds": [
-            834,
-            835,
-            836,
-            837,
-            838
+            820,
+            821,
+            822,
+            823,
+            824
           ],
           "maxHp": 3137,
           "mechanicDamageMult": 5,
@@ -11793,7 +11885,7 @@
             "armor": 456
           },
           "swingTimer": 0.6,
-          "tappedById": 834,
+          "tappedById": 820,
           "templateId": "nythraxis_skeleton_warrior",
           "weapon": {
             "max": 1241,
@@ -11812,7 +11904,7 @@
           "facing": -2.642246,
           "fiveSecondRule": 99,
           "hostile": true,
-          "id": 845,
+          "id": 831,
           "inCombat": true,
           "kind": "mob",
           "leashAnchor": {
@@ -11822,11 +11914,11 @@
           "level": 20,
           "lootFfaTimer": "Infinity",
           "lootRecipientIds": [
-            834,
-            835,
-            836,
-            837,
-            838
+            820,
+            821,
+            822,
+            823,
+            824
           ],
           "maxHp": 3137,
           "mechanicDamageMult": 5,
@@ -11849,7 +11941,7 @@
             "armor": 456
           },
           "swingTimer": 0.6,
-          "tappedById": 834,
+          "tappedById": 820,
           "templateId": "nythraxis_skeleton_warrior",
           "weapon": {
             "max": 1241,
@@ -11866,7 +11958,7 @@
           "dodgeChance": 0.05,
           "fiveSecondRule": 99,
           "hp": 500,
-          "id": 846,
+          "id": 832,
           "kind": "npc",
           "level": 20,
           "lootFfaTimer": "Infinity",

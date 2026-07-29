@@ -344,6 +344,7 @@ export const en_XA: EnTranslations = {
       "countdown": "[Úñšţúçķ: {seconds}]",
       "completed": "[Ɱóʋéð ţó ţĥé ñéáŕéšţ ŕéáçĥáƀļé šáƒé šþóţ.]",
       "completedAtGraveyard": "[Ýóúŕ šþíŕíţ ĥáš ŕéţúŕñéð ţó ţĥé ñéáŕéšţ ĝŕáʋéýáŕð. Šþéáķ ţó ţĥé Þáļé Ķééþéŕ ţó áççéþţ Ţĥé Ķééþéŕ'š Ţóļļ.]",
+      "revivedAtGraveyard": "[Ýóú ĥáʋé ƀééñ ŕéţúŕñéð ţó ţĥé ñéáŕéšţ ĝŕáʋéýáŕð áñð ŕéʋíʋéð. Ţĥé Ķééþéŕ'š Ţóļļ ŵéíĝĥš óñ ýóú.]",
       "cancelledMoved": "[Úñšţúçķ çáñçéļļéð ƀéçáúšé ýóú ɱóʋéð.]",
       "cancelledDamaged": "[Úñšţúçķ çáñçéļļéð ƀéçáúšé ýóú ţóóķ ðáɱáĝé.]",
       "cancelledCombat": "[Úñšţúçķ çáñçéļļéð ƀéçáúšé ýóú éñţéŕéð çóɱƀáţ.]",
@@ -692,7 +693,7 @@ export const en_XA: EnTranslations = {
       "railSol": "[ŠÓĻ]",
       "railUsdc": "[ÚŠÐÇ]",
       "railWoc": "[ŴÓÇ]",
-      "railWocDiscount": "[20% óƒƒ]",
+      "railWocDiscount": "[{percent}% óƒƒ]",
       "railWocUnavailable": "[ŴÓÇ þŕíçíñĝ íš úñáʋáíļáƀļé ŕíĝĥţ ñóŵ.]",
       "railNativeUnavailable": "[Çŕýþţó óƒƒ.]",
       "amountLabel": "[Áɱóúñţ]",
@@ -1397,10 +1398,10 @@ export const en_XA: EnTranslations = {
     },
     "plurals": {
       "guildMembers": {
-        "one": "[ýóú áŕé {rank}, {count} ɱéɱƀéŕ]",
-        "few": "[ýóú áŕé {rank}, {count} ɱéɱƀéŕš]",
-        "many": "[ýóú áŕé {rank}, {count} ɱéɱƀéŕš]",
-        "other": "[ýóú áŕé {rank}, {count} ɱéɱƀéŕš]"
+        "one": "[ýóúŕ ĝúíļð ŕáñķ íš {rank}; {count} ɱéɱƀéŕ]",
+        "few": "[ýóúŕ ĝúíļð ŕáñķ íš {rank}; {count} ɱéɱƀéŕš]",
+        "many": "[ýóúŕ ĝúíļð ŕáñķ íš {rank}; {count} ɱéɱƀéŕš]",
+        "other": "[ýóúŕ ĝúíļð ŕáñķ íš {rank}; {count} ɱéɱƀéŕš]"
       },
       "finderPartySize": {
         "one": "[{count} þļáýéŕ]",
@@ -1561,6 +1562,7 @@ export const en_XA: EnTranslations = {
       "harvestButton": "[Ĥáŕʋéšţ]",
       "harvestTooltip": "[Ĝáţĥéŕš ţĥé çĥéçķéð çóɱþóñéñţš. Éáçĥ çóŕþšé çáñ ƀé ĥáŕʋéšţéð óñçé, ƒíŕšţ çóɱé. Ðóéš ñóţ ţáķé ţĥé ļóóţ.]",
       "concentrateHint": "[Ƒéŵéŕ çĥóšéñ çóɱþóñéñţš ýíéļð á ĥíĝĥéŕ ţíéŕ éáçĥ.]",
+      "nothingSelectedYields": "[Ñóţĥíñĝ ýóú šéļéçţéð çáñ ƀé ĥáŕʋéšţéð ƒŕóɱ ţĥíš çóŕþšé.]",
       "alreadyHarvested": "[Ţĥíš çóŕþšé ĥáš áļŕéáðý ƀééñ ĥáŕʋéšţéð.]",
       "componentAria": "[Ĥáŕʋéšţ {component}]",
       "components": {
@@ -2124,8 +2126,8 @@ export const en_XA: EnTranslations = {
       }
     },
     "marketIndicator": {
-      "aria": "[Ŵóŕļð Ɱáŕķéţ çóļļéçţíóñ ŵáíţíñĝ]",
-      "tip": "[Ĝóļð óŕ íţéɱš áŕé ŵáíţíñĝ ƒóŕ ýóú áţ ţĥé Ɱéŕçĥáñţ.]"
+      "aria": "[Ŵóŕļð Ɱáŕķéţ þŕóçééðš óŕ íţéɱš ŵáíţíñĝ]",
+      "tip": "[Šáļé þŕóçééðš óŕ ŕéţúŕñéð íţéɱš áŕé ŵáíţíñĝ ƒóŕ ýóú áţ ţĥé Ɱéŕçĥáñţ.]"
     },
     "noticeboard": {
       "empty": "[Ñóţĥíñĝ šééɱš þóšţéð.]"
@@ -2269,6 +2271,9 @@ export const en_XA: EnTranslations = {
       "notReady": "[Ţĥíš ŕéšóúŕçé ñóðé ĥáš ñóţ ŕéšþáŵñéð ƒóŕ ýóú ýéţ.]",
       "gatherLine": "[Ýóú ĝáţĥéŕ: {name}.]",
       "gatherLineQty": "[Ýóú ĝáţĥéŕ: {name} ẋ{qty}.]",
+      "harvestLine": "[Ýóú ĥáŕʋéšţ: {name}.]",
+      "harvestLineQty": "[Ýóú ĥáŕʋéšţ: {name} ẋ{qty}.]",
+      "harvestSpecimenLine": "[Ýóú áļšó ŕéçóʋéŕ {name}.]",
       "catchLine": "[Ýóú ŕééļ íñ: {name}]",
       "biteLine": "[Šóɱéţĥíñĝ ţáķéš ţĥé ƀáíţ!]",
       "gotAwayLine": "[Íţ ĝóţ áŵáý.]",
@@ -2450,6 +2455,7 @@ export const en_XA: EnTranslations = {
       "empty": "[Ñó ŕéçíþéš ķñóŵñ ýéţ.]",
       "resultAria": "[Çŕáƒţ {name}]",
       "craftedToast": "[Çŕáƒţéð: {name}]",
+      "craftedToastQty": "[Çŕáƒţéð: {name} ẋ{qty}]",
       "insufficientMaterials": "[Ýóú ðó ñóţ ĥáʋé ţĥé ɱáţéŕíáļš ƒóŕ ţĥáţ.]",
       "unknownRecipe": "[Ţĥáţ ŕéçíþé ðóéš ñóţ éẋíšţ.]",
       "comboRequirementUnmet": "[Ýóú ðó ñóţ ĥáʋé ƀóţĥ ŕéɋúíŕéð çŕáƒţš áţ ţĥé ŕéɋúíŕéð ţíéŕ ƒóŕ ţĥáţ ŕéçíþé.]",
@@ -2542,7 +2548,13 @@ export const en_XA: EnTranslations = {
     },
     "enchanting": {
       "disenchantedLine": "[Ýóú ðíšéñçĥáñţ {item}.]",
+      "disenchantedYield": "[Ýóú ðíšéñçĥáñţ {item} íñţó {material}.]",
+      "disenchantedYieldQty": "[Ýóú ðíšéñçĥáñţ {item} íñţó {material} ẋ{qty}.]",
+      "disenchantedAlso": "[Ýóú áļšó ŕéçóʋéŕ {material}.]",
+      "disenchantedAlsoQty": "[Ýóú áļšó ŕéçóʋéŕ {material} ẋ{qty}.]",
       "salvagedLine": "[Ýóú šáļʋáĝé {item}.]",
+      "salvagedYield": "[Ýóú šáļʋáĝé {item} íñţó {material}.]",
+      "salvagedYieldQty": "[Ýóú šáļʋáĝé {item} íñţó {material} ẋ{qty}.]",
       "enchantAppliedLine": "[Ýóú éñçĥáñţ {item} ŵíţĥ {enchant}.]",
       "notHeld": "[Ýóú ðó ñóţ ĥáʋé ţĥáţ íţéɱ.]",
       "notDisenchantable": "[Ýóú çáññóţ ðíšéñçĥáñţ ţĥáţ.]",
@@ -2579,9 +2591,14 @@ export const en_XA: EnTranslations = {
       "sameEnchant": "[Ţĥáţ íţéɱ áļŕéáðý ĥáš ţĥáţ éñçĥáñţ.]",
       "replaceTag": "[Ŕéþļáçéš {enchant}]",
       "sameEnchantTag": "[Áļŕéáðý áþþļíéð]",
+      "plainTag": "[Ñóţ éñçĥáñţéð]",
       "replaceConfirmTitle": "[Ŕéþļáçé ţĥé éñçĥáñţ óñ {item}?]",
       "replaceConfirmBody": "[Ţĥíš ŕéþļáçéš {old} óñ {item} ŵíţĥ {new}.]",
       "replaceConfirmNoRefund": "[Ţĥé óļð éñçĥáñţ íš ðéšţŕóýéð. Íţš ɱáţéŕíáļš áŕé ñóţ ŕéƒúñðéð. Ţĥíš çáññóţ ƀé úñðóñé.]",
+      "replaceConfirmKeeps": "[Ķéþţ: {kept}]",
+      "replaceConfirmKeepsSigner": "[Ɱáķéŕ'š ɱáŕķ]",
+      "replaceConfirmKeepsMasterwork": "[Ɱášţéŕŵóŕķ ƀóñúš]",
+      "replaceConfirmKeepsBond": "[Çóɱɱíššíóñ ƀóñð]",
       "replaceConfirmCost": "[Çóšţ: {cost}]",
       "replaceConfirmCostItem": "[{name} ẋ{count}]",
       "replaceConfirmAccept": "[Ŕéþļáçé]"
@@ -2792,6 +2809,14 @@ export const en_XA: EnTranslations = {
       "lbEmpty": "[Ñó ŕáñķéð çĥŕóñíçļéŕš ýéţ.]",
       "broadcastsLabel": "[Šĥáŕé ðééð úñļóçķš ŵíţĥ ĝúíļð áñð ƒŕíéñðš]",
       "titledName": "[{name} [{title}]]"
+    },
+    "continentMap": {
+      "title": "[Ŵóŕļð Ɱáþ]",
+      "summary": "[Ŵóŕļð ɱáþ. Çĥóóšé á žóñé ţó óþéñ íţš ɱáþ.]",
+      "toWorld": "[Ŵóŕļð ɱáþ]",
+      "toZone": "[Žóñé ɱáþ]",
+      "toggleAria": "[Šŵíţçĥ ƀéţŵééñ ţĥé ŵóŕļð ɱáþ áñð ţĥé žóñé ɱáþ]",
+      "levels": "[Ļéʋéļš {min} ţó {max}]"
     }
   },
   "gatherEvent": {
@@ -3646,7 +3671,6 @@ export const en_XA: EnTranslations = {
       "bastionBody": "[Á ƒļóóðéð ƒóŕţŕéšš ļóšţ ţó ţĥé ɱáŕšĥ, ĥéļð ƀý ðŕóŵñéð ðéƒéñðéŕš áñð ţĥé ŕíšíñĝ ţíðé íţšéļƒ.]",
       "templeBody": "[Á ɱóóñļíţ šĥŕíñé šúñķ ƀéñéáţĥ á ĝļóŵíñĝ ţáŕñ ĥíĝĥ íñ ţĥé þéáķš, ŕéáçĥéð ţĥŕóúĝĥ á ĝáţé óƒ çóļð ļíĝĥţ. Á ðŕóŵñéð çúļţ šţíļļ šíñĝš ðóŵñ ţĥéŕé íñ íţš ŕóţţéð ʋéšţɱéñţš, áñð ţĥé ŵáŕñíñĝš çáŕʋéð óñ ţĥé šĥóŕé šáý šóɱéţĥíñĝ ƀéļóŵ óñļý šļééþš. Á šéļƒ-çóñţáíñéð ɱýšţéŕý, šéţ áþáŕţ ƒŕóɱ ţĥé ɱáíñ šţóŕý, ƒóŕ ţĥé çúŕíóúš áñð ţĥé ŵéļļ-þŕéþáŕéð.]",
       "sanctumBody": "[Ţĥé ðáŕķ ĥéáŕţ óƒ Ţĥóŕñþéáķ, ŵĥéŕé ţĥé çúļţ'š ļóñĝ ŵóŕķ ŕéáçĥéš íţš ţéŕŕíƀļé þéáķ.]",
-      "orkadiaBody": "[Á ƀŕúţáļ óŕç ŵáŕ-çáɱþ ĥéļð íñ ţĥé ƀļáçķ ʋóļçáñíç ŕóçķ óƒ ţĥé Ðŕáķéļáñðš, áñ óþéñ ƒíéļð ļíţ ƀý ţóẋíç-ĝŕééñ ŵáŕþýŕéš. Çúţ ţĥŕóúĝĥ ţĥé Ɓļóóðţúšķ ĝŕúñţš áñð Íŕóñĥíðé ɱáŕáúðéŕš ţó ŕéáçĥ Ŵáŕļóŕð Ĝŕóɱɱóķ Šķúļļçļéáʋéŕ óñ ĥíš ðáíš óƒ šķúļļš.]",
       "wildheartBody": "[Á ŕáíñ-šóáķéð ĵúñĝļé çáļðéŕá ŵĥéŕé ţŵó ŕáíšéð ĥúñţíñĝ ţŕáíļš çíŕçļé á ĵáðé çéñóţé. Çŕóšš ƀéášţ ðéñš áñð áñçéšţóŕ ŕúíñš, ţĥéñ çļíɱƀ ţĥé ŕíţúáļ þýŕáɱíð ţó ƒáçé Žúļĝáŕ.]",
       "raidName": "[Ţĥé éñðĝáɱé ŕáíð]",
       "raidBody": "[Ɓéýóñð á šéáļéð ŕóýáļ ðóóŕ ŵáíţš á ţéñ-þļáýéŕ ţŕíáļ: á ɱúļţí-šţáĝé ƒíĝĥţ áñð á ðéáţĥļéšš þóŵéŕ ţĥé ŵĥóļé ŕáíð ɱúšţ šĥúţ ðóŵñ ţóĝéţĥéŕ. Éáŕñ ýóúŕ ŵáý íñ, ţĥéñ ƀŕíñĝ ñíñé ƒŕíéñðš.]",
@@ -6949,6 +6973,7 @@ export const en_XA: EnTranslations = {
       "filterTypeAll": "[Áļļ ţýþéš]",
       "filterTypeWeapon": "[Ŵéáþóñš]",
       "filterTypeArmor": "[Áŕɱóŕ]",
+      "filterTypeBag": "[Ɓáĝš]",
       "filterTypeConsumable": "[Çóñšúɱáƀļéš]",
       "filterTypeMaterial": "[Ɱáţéŕíáļš]",
       "filterTypeCosmetic": "[Çóšɱéţíçš]",
@@ -6962,6 +6987,8 @@ export const en_XA: EnTranslations = {
       "armorMail": "[Ɱáíļ]",
       "filterWeaponType": "[Ŵéáþóñ ţýþé]",
       "filterWeaponAll": "[Áļļ ŵéáþóñš]",
+      "filterBagSize": "[Ɓáĝ šížé]",
+      "filterBagAll": "[Áļļ ƀáĝš]",
       "filterPrimaryStat": "[Þŕíɱáŕý šţáţ]",
       "filterPrimaryStatAll": "[Áñý þŕíɱáŕý šţáţ]",
       "filterRarity": "[Ŕáŕíţý]",
@@ -9513,6 +9540,9 @@ export const en_XA: EnTranslations = {
       "heart_of_the_rift": {
         "name": "[Ĥéáŕţ óƒ ţĥé Ŕíƒţ]"
       },
+      "voidsong_dirk": {
+        "name": "[Ʋóíðšóñĝ, Ðíŕķ óƒ ţĥé Šúñðéŕéð Ʋéíļ]"
+      },
       "wildheart_tuskblade": {
         "name": "[Ŵíļðĥéáŕţ Ţúšķƀļáðé]"
       },
@@ -10987,30 +11017,6 @@ export const en_XA: EnTranslations = {
       },
       "rift_boss_pitlord": {
         "name": "[Ážĝóŕáţĥ, Ļóŕð óƒ ţĥé Þíţ]"
-      },
-      "orkadia_grunt": {
-        "name": "[Ɓļóóðţúšķ Ĝŕúñţ]"
-      },
-      "orkadia_marauder": {
-        "name": "[Íŕóñĥíðé Ɱáŕáúðéŕ]"
-      },
-      "orkadia_axethrower": {
-        "name": "[Ɓļóóðţúšķ Áẋéţĥŕóŵéŕ]"
-      },
-      "orkadia_fel_shaman": {
-        "name": "[Ášĥéñƀóñé Ƒéļ Šĥáɱáñ]"
-      },
-      "orkadia_beast_handler": {
-        "name": "[Íŕóñĥíðé Ŵáŕƀéášţ Ĥáñðļéŕ]"
-      },
-      "orkadia_siege_brute": {
-        "name": "[Óŕķáðíá Šíéĝé Ɓŕúţé]"
-      },
-      "orkadia_banner_captain": {
-        "name": "[Ɓļáçķ Ɓáññéŕ Çáþţáíñ]"
-      },
-      "orkadia_warlord": {
-        "name": "[Ŵáŕļóŕð Ĝŕóɱɱóķ Šķúļļçļéáʋéŕ]"
       },
       "wildheart_stalker": {
         "name": "[Ʋíñéçļáŵ Šţáļķéŕ]"
@@ -14123,11 +14129,6 @@ export const en_XA: EnTranslations = {
         "name": "[Ñýţĥŕáẋíš Ŕáíð Áŕéñá]",
         "enterText": "[Ýóú þášš ţĥŕóúĝĥ ţĥé šéáļéð ŕóýáļ ðóóŕ.]",
         "leaveText": "[Ýóú ŕéţúŕñ ţó ţĥé çóļð áíŕ óƒ Ţĥóŕñþéáķ.]"
-      },
-      "orkadia": {
-        "name": "[Óŕķáðíá]",
-        "enterText": "[Ţĥé ŵáŕþýŕéš ƒļáŕé ĝŕééñ. Ţĥé ŵáŕ-çáɱþ óƒ Óŕķáðíá ķñóŵš ýóú ĥáʋé çóɱé.]",
-        "leaveText": "[Ýóú çúţ ýóúŕ ŵáý ƀáçķ óúţ íñţó ţĥé ášĥéñ Ðŕáķéļáñðš ŵíñð.]"
       },
       "wildheart_basin": {
         "name": "[Ţĥé Ŵíļðĥéáŕţ Ɓášíñ]",

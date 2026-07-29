@@ -344,6 +344,7 @@ export const ru_RU: EnTranslations = {
       "countdown": "Выбраться: {seconds}",
       "completed": "Вы перемещены в ближайшее доступное безопасное место.",
       "completedAtGraveyard": "Ваш дух вернулся на ближайшее кладбище. Поговорите с Целителем душ и примите Подать Хранителя.",
+      "revivedAtGraveyard": "Вас вернули на ближайшее кладбище и воскресили. Подать Хранителя тяготит вас.",
       "cancelledMoved": "Перемещение отменено, потому что вы сдвинулись с места.",
       "cancelledDamaged": "Перемещение отменено, потому что вы получили урон.",
       "cancelledCombat": "Перемещение отменено, потому что вы вступили в бой.",
@@ -692,7 +693,7 @@ export const ru_RU: EnTranslations = {
       "railSol": "SOL",
       "railUsdc": "USDC",
       "railWoc": "WOC",
-      "railWocDiscount": "Скидка 20%",
+      "railWocDiscount": "Скидка {percent}%",
       "railWocUnavailable": "Цена WOC сейчас недоступна.",
       "railNativeUnavailable": "SOL/WOC недоступны",
       "amountLabel": "Количество",
@@ -1561,6 +1562,7 @@ export const ru_RU: EnTranslations = {
       "harvestButton": "Собрать",
       "harvestTooltip": "Собирает отмеченные компоненты. Каждый труп можно обработать только один раз, кто успел первым. Добычу при этом не забирает.",
       "concentrateHint": "Чем меньше выбрано компонентов, тем выше их качество.",
+      "nothingSelectedYields": "С этого трупа нельзя собрать ничего из выбранного.",
       "alreadyHarvested": "Этот труп уже был собран.",
       "componentAria": "Собрать {component}",
       "components": {
@@ -2124,8 +2126,8 @@ export const ru_RU: EnTranslations = {
       }
     },
     "marketIndicator": {
-      "aria": "Ожидает получения на Мировом рынке",
-      "tip": "Золото или предметы ждут вас у Торговца."
+      "aria": "Выручка или предметы с Мирового рынка ожидают",
+      "tip": "Выручка от продаж или возвращенные предметы ждут вас у Торговца."
     },
     "noticeboard": {
       "empty": "Похоже, здесь ничего не опубликовано."
@@ -2269,6 +2271,9 @@ export const ru_RU: EnTranslations = {
       "notReady": "Этот ресурсный узел еще не восстановился для вас.",
       "gatherLine": "Вы добываете: {name}.",
       "gatherLineQty": "Вы добываете: {name} x{qty}.",
+      "harvestLine": "Вы собираете: {name}.",
+      "harvestLineQty": "Вы собираете: {name} x{qty}.",
+      "harvestSpecimenLine": "Вы также получаете {name}.",
       "catchLine": "Вы выуживаете: {name}",
       "biteLine": "Что-то клюнуло!",
       "gotAwayLine": "Добыча сорвалась.",
@@ -2450,6 +2455,7 @@ export const ru_RU: EnTranslations = {
       "empty": "Известных рецептов пока нет.",
       "resultAria": "Создать {name}",
       "craftedToast": "Создано: {name}",
+      "craftedToastQty": "Создано: {name} x{qty}",
       "insufficientMaterials": "У вас недостаточно материалов.",
       "unknownRecipe": "Такого рецепта не существует.",
       "comboRequirementUnmet": "У вас нет обоих требуемых ремесел нужного уровня для этого рецепта.",
@@ -2542,7 +2548,13 @@ export const ru_RU: EnTranslations = {
     },
     "enchanting": {
       "disenchantedLine": "Вы распыляете {item}.",
+      "disenchantedYield": "Вы распыляете {item} в {material}.",
+      "disenchantedYieldQty": "Вы распыляете {item} в {material} x{qty}.",
+      "disenchantedAlso": "Вы также получаете {material}.",
+      "disenchantedAlsoQty": "Вы также получаете {material} x{qty}.",
       "salvagedLine": "Вы разбираете {item}.",
+      "salvagedYield": "Вы разбираете {item} на {material}.",
+      "salvagedYieldQty": "Вы разбираете {item} на {material} x{qty}.",
       "enchantAppliedLine": "Вы накладываете на {item} чары «{enchant}».",
       "notHeld": "У вас нет этого предмета.",
       "notDisenchantable": "Это нельзя распылить.",
@@ -2579,9 +2591,14 @@ export const ru_RU: EnTranslations = {
       "sameEnchant": "На этом предмете уже есть эти чары.",
       "replaceTag": "Заменяет «{enchant}»",
       "sameEnchantTag": "Уже наложено",
+      "plainTag": "Без чар",
       "replaceConfirmTitle": "Заменить чары на {item}?",
       "replaceConfirmBody": "Чары «{old}» на {item} будут заменены на «{new}».",
       "replaceConfirmNoRefund": "Старые чары уничтожаются, их материалы не возвращаются. Это действие нельзя отменить.",
+      "replaceConfirmKeeps": "Без изменений: {kept}",
+      "replaceConfirmKeepsSigner": "Клеймо создателя",
+      "replaceConfirmKeepsMasterwork": "Бонус шедевра",
+      "replaceConfirmKeepsBond": "Привязка изделия на заказ",
       "replaceConfirmCost": "Стоимость: {cost}",
       "replaceConfirmCostItem": "{name}: {count}",
       "replaceConfirmAccept": "Заменить"
@@ -2792,6 +2809,14 @@ export const ru_RU: EnTranslations = {
       "lbEmpty": "В рейтинге пока нет летописцев.",
       "broadcastsLabel": "Делиться деяниями с гильдией и друзьями",
       "titledName": "{name} [{title}]"
+    },
+    "continentMap": {
+      "title": "Карта мира",
+      "summary": "Карта мира. Выберите зону, чтобы открыть её карту.",
+      "toWorld": "Карта мира",
+      "toZone": "Zone map",
+      "toggleAria": "Переключение между картой мира и картой региона",
+      "levels": "Уровни {min} до {max}"
     }
   },
   "gatherEvent": {
@@ -3646,7 +3671,6 @@ export const ru_RU: EnTranslations = {
       "bastionBody": "Затопленная крепость, поглощенная топью, что удерживают утонувшие защитники и сам прибывающий прилив.",
       "templeBody": "Утонувшее святилище в стороне от болотной дороги, ответвление для любопытных и хорошо подготовленных.",
       "sanctumBody": "Темное сердце Терновых высот, где долгий труд культа достигает своего ужасающего пика.",
-      "orkadiaBody": "Жестокий орочий военный лагерь в чёрном вулканическом камне Дрейкленда: открытое поле, освещённое ядовито-зелёными боевыми кострами. Прорубитесь сквозь пехотинцев Кровавого Клыка и мародёров Железношкурых, чтобы добраться до полководца Громмока Черепокола на его помосте из черепов.",
       "wildheartBody": "Залитая тёплым дождём лесная кальдера, где две высокие охотничьи тропы огибают нефритовый сенот. Пройдите через звериные логова и руины предков, затем поднимитесь на ритуальную пирамиду к Зулгару.",
       "raidName": "Финальный рейд",
       "raidBody": "За запечатанной королевской дверью ждёт испытание для десяти игроков: многофазная битва и не знающая смерти сила, которую весь рейд должен пресечь сообща. Заслужите право войти, а затем приведите девятерых друзей.",
@@ -6949,6 +6973,7 @@ export const ru_RU: EnTranslations = {
       "filterTypeAll": "Все типы",
       "filterTypeWeapon": "Оружие",
       "filterTypeArmor": "Броня",
+      "filterTypeBag": "Сумки",
       "filterTypeConsumable": "Расходники",
       "filterTypeMaterial": "Материалы",
       "filterTypeCosmetic": "Косметика",
@@ -6962,6 +6987,8 @@ export const ru_RU: EnTranslations = {
       "armorMail": "Кольчуга",
       "filterWeaponType": "Тип оружия",
       "filterWeaponAll": "Все оружие",
+      "filterBagSize": "Размер сумки",
+      "filterBagAll": "Все сумки",
       "filterPrimaryStat": "Основная характеристика",
       "filterPrimaryStatAll": "Любая основная характеристика",
       "filterRarity": "Редкость",
@@ -9513,6 +9540,9 @@ export const ru_RU: EnTranslations = {
       "heart_of_the_rift": {
         "name": "Сердце разлома"
       },
+      "voidsong_dirk": {
+        "name": "Песнь Пустоты, кинжал расколотой завесы"
+      },
       "wildheart_tuskblade": {
         "name": "Клыкастый клинок Дикого Сердца"
       },
@@ -10987,30 +11017,6 @@ export const ru_RU: EnTranslations = {
       },
       "rift_boss_pitlord": {
         "name": "Азгорат, Владыка Бездны"
-      },
-      "orkadia_grunt": {
-        "name": "Пехотинец Кровавого Клыка"
-      },
-      "orkadia_marauder": {
-        "name": "Мародёр Железношкурый"
-      },
-      "orkadia_axethrower": {
-        "name": "Метатель топоров Кровавого Клыка"
-      },
-      "orkadia_fel_shaman": {
-        "name": "Шаман Пепельной Кости"
-      },
-      "orkadia_beast_handler": {
-        "name": "Укротитель боевых зверей Железной Шкуры"
-      },
-      "orkadia_siege_brute": {
-        "name": "Осадный громила Оркадии"
-      },
-      "orkadia_banner_captain": {
-        "name": "Капитан Чёрного Знамени"
-      },
-      "orkadia_warlord": {
-        "name": "Полководец Громмок Черепокол"
       },
       "wildheart_stalker": {
         "name": "Лазутчик Лозокогтя"
@@ -14123,11 +14129,6 @@ export const ru_RU: EnTranslations = {
         "name": "Рейдовая арена Нитраксиса",
         "enterText": "Вы проходите через запечатанную королевскую дверь.",
         "leaveText": "Вы возвращаетесь в холодный воздух Терновых высот."
-      },
-      "orkadia": {
-        "name": "Оркадия",
-        "enterText": "Боевые костры вспыхивают зелёным. Военный лагерь Оркадии знает о вашем приходе.",
-        "leaveText": "Прорубаясь, вы выбираетесь обратно на пепельный ветер Дрейкленда."
       },
       "wildheart_basin": {
         "name": "Котловина Дикого Сердца",

@@ -4195,6 +4195,15 @@
   body.mobile-touch #ctx-menu .ctx-item-effect {
     font-size: 14px;
   }
+  /* The DESTRUCTIVE replace flag scales with them (#2421). The other meta
+     sub-lines keep the base 11px on purpose (a worn tag and a reagent count are
+     reference, read once), but this one is the warning that a tap will destroy
+     an existing enchant, and fine print at arm's length is exactly where that
+     gets missed. Only the danger variant moves, so the informational tags it
+     sits beside stay visibly lighter. */
+  body.mobile-touch #ctx-menu .ctx-item-meta.ctx-item-danger {
+    font-size: 13px;
+  }
   body.mobile-touch #ctx-menu {
     box-sizing: border-box;
     max-height: calc(var(--app-vh, 100vh) / var(--ui-scale, 1) - 20px);
@@ -4356,6 +4365,12 @@
      40x40 floor (desktop is 32x32). box-sizing keeps the 2px border inside the box. */
   body.mobile-touch .map-zoom-btn {
     min-width: 40px;
+    min-height: 40px;
+    box-sizing: border-box;
+  }
+  /* the continent level toggle is the touch way to reach the world overview
+     (no right-click on touch); raise it to the 40x40 floor. */
+  body.mobile-touch #map-level-toggle {
     min-height: 40px;
     box-sizing: border-box;
   }
