@@ -22,7 +22,7 @@ import {
 } from '../sim/castle_layout';
 import { loadGltf } from './assets/loader';
 import { registerPreload } from './assets/preload';
-import { surfaceMat } from './gfx';
+import { castleStoneMat } from './castle_stone';
 import { PROP_ASSET_DEFS } from './props';
 
 // the castle set: every key resolves through the shared prop registry so
@@ -158,13 +158,18 @@ export function buildCastleFeatures(): CastleFeaturesView {
     list.push(p);
   };
 
-  // stone slab helper: the visible floor caps and stair masses
-  const slabMat = surfaceMat({ color: 0x8a7568, roughness: 0.95 });
-  // the solid wedge masses (the wall flights and the ward's stair cuts) are
-  // hand-wound triangle soups, so they draw both faces
-  const wedgeMat = surfaceMat({ color: 0x8a7568, roughness: 0.95 });
-  wedgeMat.side = THREE.DoubleSide;
-  const capMat = surfaceMat({ color: 0x97826f, roughness: 0.9 });
+  // Every raw mass here is coursed stone tiled to its own footprint (the
+  // shared castle_stone surfacing, the same masonry Dawnhold wears): flat
+  // color read as grey cardboard beside the textured kit modules bolted
+  // onto it. The wedge masses (the wall flights and the ward's stair cuts)
+  // are hand-wound triangle soups, so theirs draws both faces.
+  const stone = (w: number, h: number): THREE.Material =>
+    castleStoneMat(w, h, { color: 0x8a7568, roughness: 0.95 });
+  const wedgeMat = castleStoneMat(16, 8, {
+    color: 0x8a7568,
+    roughness: 0.95,
+    side: THREE.DoubleSide,
+  });
   const slab = (
     cx: number,
     cz: number,
@@ -172,9 +177,12 @@ export function buildCastleFeatures(): CastleFeaturesView {
     sz: number,
     topY: number,
     thick = 0.36,
-    mat = capMat,
+    mat?: THREE.Material,
   ): void => {
-    const mesh = new THREE.Mesh(new THREE.BoxGeometry(sx, thick, sz), mat);
+    const mesh = new THREE.Mesh(
+      new THREE.BoxGeometry(sx, thick, sz),
+      mat ?? castleStoneMat(sx, sz, { color: 0x97826f, roughness: 0.9 }),
+    );
     mesh.position.set(cx, topY - thick / 2, cz);
     mesh.castShadow = true;
     mesh.receiveShadow = true;
@@ -308,7 +316,7 @@ export function buildCastleFeatures(): CastleFeaturesView {
     {
       const core = new THREE.Mesh(
         new THREE.BoxGeometry(thw * 2 - 0.4, t.hAbs - padY, thw * 2 - 0.4),
-        slabMat,
+        stone(thw * 2 - 0.4, t.hAbs - padY),
       );
       core.position.set(t.x, padY + (t.hAbs - padY) / 2, t.z);
       core.castShadow = true;
@@ -366,7 +374,7 @@ export function buildCastleFeatures(): CastleFeaturesView {
       const inset = 0.05;
       const mesh = new THREE.Mesh(
         new THREE.BoxGeometry(w.x1 - w.x0 - inset * 2, rise + 0.4, w.z1 - w.z0 - inset * 2),
-        slabMat,
+        stone(w.x1 - w.x0, rise + 0.4),
       );
       mesh.position.set((w.x0 + w.x1) / 2, w.h - (rise + 0.4) / 2, (w.z0 + w.z1) / 2);
       mesh.castShadow = true;
@@ -418,7 +426,7 @@ export function buildCastleFeatures(): CastleFeaturesView {
       for (let ti = 0; ti < treads; ti++) {
         const zBack = w.z1 + ti * run;
         const topY = w.h - ti * drop + 0.04;
-        slab(cx, zBack + run / 2, width, run + 0.06, topY, 0.42, capMat);
+        slab(cx, zBack + run / 2, width, run + 0.06, topY, 0.42);
       }
       const z0 = w.z1;
       const z1 = w.z1 + WARD_STEP_RUN;
@@ -478,8 +486,8 @@ export function buildCastleFeatures(): CastleFeaturesView {
     put('hexrTowerA', { x: kx - 3.4, y: wardY + 17.5, z: kz - 2.8, rot: 0.4, s: 4.6 });
     put('hexrTowerA', { x: kx + 3.4, y: wardY + 19.5, z: kz + 2.8, rot: 2.2, s: 4.6 });
     put('hexrTowerA', { x: kx, y: wardY + 26.5, z: kz, rot: 1.1, s: 5.4 });
-    slab(kx - 3.4, kz - 2.8, 3.6, 3.6, wardY + 18.2, 2.4, slabMat);
-    slab(kx + 3.4, kz + 2.8, 3.6, 3.6, wardY + 20.2, 2.4, slabMat);
+    slab(kx - 3.4, kz - 2.8, 3.6, 3.6, wardY + 18.2, 2.4, stone(3.6, 2.4));
+    slab(kx + 3.4, kz + 2.8, 3.6, 3.6, wardY + 20.2, 2.4, stone(3.6, 2.4));
     put('kcasBannerRedTriple', { x: kx, y: wardY + 38.5, z: kz + 1.2, rot: Math.PI, s: 1.6 });
   }
 

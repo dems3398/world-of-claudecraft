@@ -156,6 +156,7 @@ export const MEDIA_ASSETS: Record<string, string> =
   "models/biome/hex_tile_water.glb": "/media/models/biome/hex_tile_water.715e9b96f857.glb",
   "models/biome/hex_tower.glb": "/media/models/biome/hex_tower.7b8a619b6ae5.glb",
   "models/biome/hex_tower_cannon.glb": "/media/models/biome/hex_tower_cannon.380d23bf6e9f.glb",
+  "models/biome/hex_tower_catapult.glb": "/media/models/biome/hex_tower_catapult.69d661c3bf78.glb",
   "models/biome/hex_trough.glb": "/media/models/biome/hex_trough.64f7f352f85d.glb",
   "models/biome/hex_wall.glb": "/media/models/biome/hex_wall.9a1c1c10bbc1.glb",
   "models/biome/hex_watchtower.glb": "/media/models/biome/hex_watchtower.93ee32ea7253.glb",

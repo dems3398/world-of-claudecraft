@@ -295,12 +295,11 @@ describe('scripted playthrough (one sim, live sites only)', () => {
         sawBiteOnKoiSession = bit;
       }
     }
-    // Hunted literal (seed 4242, after every beat above, re-recorded on the
-    // merged tree: the Eastbrook camp respacing thins the zone-1 camp counts
-    // AND Dawnhold Castle adds its overworld door spawn, so every world-gen
-    // draw shifts downstream and neither parent's recording holds): the koi
-    // bites on session index 6.
-    expect(koiSession).toBe(6);
+    // Hunted literal (seed 4242, after every beat above, re-hunted when
+    // Dawnhold's topiary wolf camp moved outside the curtain walls: camps
+    // spawn in array order and each draws world-gen rng, so moving one
+    // shifts every draw downstream): the koi bites on session index 75.
+    expect(koiSession).toBe(75);
     expect(sawBiteOnKoiSession).toBe(true); // the celebration follows the bite moment
     expect(meta.deedsEarned.has('col_glimmerfin')).toBe(false); // grant sweeps at the tick tail
     const evs = sim.tick();
@@ -313,11 +312,11 @@ describe('scripted playthrough (one sim, live sites only)', () => {
     // Bank the run's loot: the hunts need free bags for the x5 windfalls, and
     // no later beat reads the inventory. Pure state cleanup, zero draws.
     meta.inventory.length = 0;
-    // Hunted literals (seed 4242, after every beat above, re-recorded on the
-    // merged tree: the Eastbrook camp respacing plus Dawnhold Castle's
-    // overworld door spawn shift every world-gen draw downstream, so neither
-    // parent's recording holds): the harvest index where each flavor's
-    // 1-in-90 event fires under the shared stream.
+    // Hunted literals (seed 4242, after every beat above, re-hunted when
+    // Dawnhold's topiary wolf camp moved outside the curtain walls): the
+    // harvest index where each flavor's 1-in-90 event fires under the
+    // shared stream. Each beat's literal depends on every earlier beat
+    // completing, so a re-hunt walks them IN ORDER, one run per value.
     // #2343: each hunt's harvest needs its profession's tool in bags. The
     // tier-1 tools ride the whole beat (purgeItem never touches them) and
     // addItem draws no rng, so the hunted hitAt literals hold.
@@ -325,18 +324,18 @@ describe('scripted playthrough (one sim, live sites only)', () => {
     sim.addItem('handaxe', 1, pid);
     sim.addItem('gathering_sickle', 1, pid);
     const hunts: { nodeId: string; deedId: string; itemId: string; hitAt: number }[] = [
-      { nodeId: 'ore_eastbrook_1', deedId: 'col_pristine_vein', itemId: 'copper_ore', hitAt: 35 },
+      { nodeId: 'ore_eastbrook_1', deedId: 'col_pristine_vein', itemId: 'copper_ore', hitAt: 61 },
       {
         nodeId: 'wood_eastbrook_1',
         deedId: 'col_ancient_heartwood',
         itemId: 'ironbark_log',
-        hitAt: 182,
+        hitAt: 24,
       },
       {
         nodeId: 'herb_eastbrook_1',
         deedId: 'col_moonlit_bloom',
         itemId: 'silverleaf_herb',
-        hitAt: 155,
+        hitAt: 36,
       },
     ];
     for (const hunt of hunts) {
@@ -393,10 +392,10 @@ describe('scripted playthrough (one sim, live sites only)', () => {
       sim.harvestCorpse(mob.id, ['hide'], pid);
       if (sim.countItem('pristine_hide', pid) > 0) hitAt = i;
     }
-    // Hunted literal (seed 4242, after every beat above, re-recorded on the
-    // merged tree, the Eastbrook camp respacing plus Dawnhold Castle's
-    // overworld door: the rare-or-better rarity roll that mints the signed
-    // specimen lands on attempt index 2.
+    // Hunted literal (seed 4242, after every beat above, re-hunted when
+    // Dawnhold's topiary wolf camp moved outside the curtain walls): the
+    // rare-or-better rarity roll that mints the signed specimen lands on
+    // attempt index 2.
     expect(hitAt).toBe(2);
     const specimen = meta.inventory.find((s) => s.itemId === 'pristine_hide');
     expect(specimen?.instance?.signer).toBe(meta.name);
