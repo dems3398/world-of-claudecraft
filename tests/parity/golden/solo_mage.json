@@ -8,8 +8,8 @@
     "casting lifecycle (C4a)",
     "effect dispatch + spell damage (C4b/C1)"
   ],
-  "draws": 791,
-  "drawDigest": "336868a3",
+  "draws": 785,
+  "drawDigest": "c87e1ddb",
   "frames": [
     {
       "tick": 0,
@@ -182,33 +182,33 @@
       "tick": 100,
       "time": 5,
       "nextId": 823,
-      "state": "ff35d969",
-      "events": "37bc5f22",
+      "state": "1ff9912d",
+      "events": "140852bc",
       "rng": {
-        "draws": 501,
-        "digest": "28d96dc9"
+        "draws": 502,
+        "digest": "e1f009af"
       }
     },
     {
       "tick": 120,
       "time": 6,
       "nextId": 823,
-      "state": "e125c824",
-      "events": "bafaeb6a",
+      "state": "47a74019",
+      "events": "eef1169b",
       "rng": {
-        "draws": 707,
-        "digest": "a43e78b0"
+        "draws": 706,
+        "digest": "1a3e1814"
       }
     },
     {
       "tick": 128,
       "time": 6.4,
       "nextId": 823,
-      "state": "29980877",
+      "state": "0e159a29",
       "events": "741638a5",
       "rng": {
-        "draws": 791,
-        "digest": "336868a3"
+        "draws": 785,
+        "digest": "c87e1ddb"
       },
       "label": "final",
       "players": [
@@ -228,14 +228,13 @@
           "cls": "mage",
           "companionUpgrades": {},
           "counters": {
-            "damageDealt": 89,
-            "damageTaken": 7
+            "damageDealt": 90
           },
           "craftSkills": {},
           "craftThrottle": {},
           "deedStats": {
             "counters": {
-              "damageDealt": 89
+              "damageDealt": 90
             },
             "dungeonClears": {},
             "itemsDiscovered": [
@@ -295,11 +294,11 @@
         {
           "aiState": "idle",
           "attackPower": 10,
-          "castRemaining": 0.9,
+          "castRemaining": 0.4,
           "castTargetId": 822,
-          "castTotal": 2.5,
+          "castTotal": 2,
           "castingAbility": "fireball",
-          "combatTimer": 0.4,
+          "combatTimer": 1.4,
           "comboUntil": -1,
           "critChance": 0.056,
           "detonateTimer": "Infinity",
@@ -307,7 +306,7 @@
           "facing": -0.015606,
           "fallStartY": 4.40092,
           "fiveSecondRule": 2.05,
-          "hp": 49993,
+          "hp": 50000,
           "id": 817,
           "inCombat": true,
           "kind": "player",
@@ -375,7 +374,7 @@
               "value": 0.6
             }
           ],
-          "combatTimer": 0.4,
+          "combatTimer": 1.4,
           "comboUntil": -1,
           "critChance": 0.05,
           "detonateTimer": "Infinity",
@@ -384,7 +383,7 @@
           "fallStartY": 4.40092,
           "fiveSecondRule": 99,
           "hostile": true,
-          "hp": 8911,
+          "hp": 8910,
           "id": 822,
           "inCombat": true,
           "kind": "mob",
@@ -419,7 +418,7 @@
           "threat": [
             [
               817,
-              90
+              91
             ]
           ],
           "wanderTimer": 7.806024,

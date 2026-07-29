@@ -9,8 +9,8 @@
     "Sister Nhalia driver: Blackwater Mark + Tolling Bells volley rng draws",
     "cantor phases + Final Bell + rite choose -> playback pulses"
   ],
-  "draws": 4513,
-  "drawDigest": "5cd8a96b",
+  "draws": 4525,
+  "drawDigest": "7e32e27c",
   "frames": [
     {
       "tick": 0,
@@ -700,162 +700,162 @@
       "state": "30508ecf",
       "events": "37385836",
       "rng": {
-        "draws": 3290,
-        "digest": "74d4646a"
+        "draws": 3291,
+        "digest": "447cb327"
       }
     },
     {
       "tick": 380,
       "time": 19,
       "nextId": 848,
-      "state": "5727c0f0",
-      "events": "924b285f",
+      "state": "68af4aec",
+      "events": "effb1a42",
       "rng": {
-        "draws": 3383,
-        "digest": "a0edfb7d"
+        "draws": 3381,
+        "digest": "8d415c7b"
       }
     },
     {
       "tick": 390,
       "time": 19.5,
       "nextId": 848,
-      "state": "963ae36c",
-      "events": "4d23b426",
+      "state": "03df4a37",
+      "events": "1dc263d6",
       "rng": {
-        "draws": 3461,
-        "digest": "41d82b1f"
+        "draws": 3457,
+        "digest": "9ee7a0d2"
       }
     },
     {
       "tick": 400,
       "time": 20,
       "nextId": 848,
-      "state": "9c6e7072",
+      "state": "fcf37451",
       "events": "741638a5",
       "rng": {
-        "draws": 3548,
-        "digest": "38d25f60"
+        "draws": 3540,
+        "digest": "ca039bf5"
       }
     },
     {
       "tick": 410,
       "time": 20.5,
       "nextId": 853,
-      "state": "78bdf91c",
-      "events": "9b4684f3",
+      "state": "a52598c0",
+      "events": "f13d9519",
       "rng": {
-        "draws": 3639,
-        "digest": "36ed88a4"
+        "draws": 3630,
+        "digest": "8c3f8723"
       }
     },
     {
       "tick": 420,
       "time": 21,
       "nextId": 853,
-      "state": "f964a8d0",
+      "state": "439f1abc",
       "events": "04f62f9a",
       "rng": {
-        "draws": 3741,
-        "digest": "76c5b17b"
+        "draws": 3738,
+        "digest": "7bd4b904"
       }
     },
     {
       "tick": 430,
       "time": 21.5,
       "nextId": 853,
-      "state": "c2567920",
-      "events": "2e2985dd",
+      "state": "45d2158e",
+      "events": "ad0a53a3",
       "rng": {
-        "draws": 3828,
-        "digest": "d022f752"
+        "draws": 3832,
+        "digest": "7a54e298"
       }
     },
     {
       "tick": 440,
       "time": 22,
       "nextId": 853,
-      "state": "fc2dd489",
-      "events": "7716b228",
+      "state": "94ef4be5",
+      "events": "05506a7c",
       "rng": {
-        "draws": 3913,
-        "digest": "8636470c"
+        "draws": 3917,
+        "digest": "b4a56df6"
       }
     },
     {
       "tick": 450,
       "time": 22.5,
       "nextId": 853,
-      "state": "43aab4dd",
+      "state": "676d595d",
       "events": "aa9b98ba",
       "rng": {
-        "draws": 4005,
-        "digest": "757e721e"
+        "draws": 4008,
+        "digest": "f626c0a9"
       }
     },
     {
       "tick": 460,
       "time": 23,
       "nextId": 853,
-      "state": "65b0b969",
+      "state": "6607fcd5",
       "events": "7993906e",
       "rng": {
-        "draws": 4097,
-        "digest": "a02db861"
+        "draws": 4082,
+        "digest": "e10c1984"
       }
     },
     {
       "tick": 470,
       "time": 23.5,
       "nextId": 853,
-      "state": "355da8fd",
+      "state": "36d3753d",
       "events": "8e3e800c",
       "rng": {
-        "draws": 4197,
-        "digest": "839f3141"
+        "draws": 4179,
+        "digest": "07248c51"
       }
     },
     {
       "tick": 480,
       "time": 24,
       "nextId": 853,
-      "state": "213a9ed7",
-      "events": "37f3e9bc",
+      "state": "b9215840",
+      "events": "624791db",
       "rng": {
-        "draws": 4269,
-        "digest": "bc7dc293"
+        "draws": 4263,
+        "digest": "dee38d65"
       }
     },
     {
       "tick": 490,
       "time": 24.5,
       "nextId": 853,
-      "state": "e790b249",
-      "events": "9716a23c",
+      "state": "f430448e",
+      "events": "6500886e",
       "rng": {
-        "draws": 4355,
-        "digest": "4b550e0b"
+        "draws": 4349,
+        "digest": "ee041f2a"
       }
     },
     {
       "tick": 500,
       "time": 25,
       "nextId": 853,
-      "state": "9287fba9",
+      "state": "d6bf119e",
       "events": "8e3e800c",
       "rng": {
-        "draws": 4439,
-        "digest": "6194eb63"
+        "draws": 4448,
+        "digest": "eacc6ef0"
       }
     },
     {
       "tick": 505,
       "time": 25.25,
       "nextId": 853,
-      "state": "9525b94f",
+      "state": "855b27d0",
       "events": "aa9b98ba",
       "rng": {
-        "draws": 4501,
-        "digest": "64a0c0a6"
+        "draws": 4496,
+        "digest": "1fe3bd77"
       },
       "label": "rite-started",
       "players": [
@@ -876,7 +876,7 @@
           "companionUpgrades": {},
           "counters": {
             "damageDealt": 5560,
-            "damageTaken": 48769,
+            "damageTaken": 48723,
             "kills": 3,
             "xpGained": 469
           },
@@ -1029,7 +1029,7 @@
           },
           "level": 17,
           "loot": {
-            "copper": 272
+            "copper": 408
           },
           "lootFfaTimer": 55.2,
           "lootRecipientIds": [
@@ -1081,11 +1081,11 @@
       "tick": 507,
       "time": 25.35,
       "nextId": 853,
-      "state": "f07cc143",
+      "state": "9d1bc200",
       "events": "741638a5",
       "rng": {
-        "draws": 4513,
-        "digest": "5cd8a96b"
+        "draws": 4525,
+        "digest": "7e32e27c"
       },
       "label": "final",
       "players": [
@@ -1106,7 +1106,7 @@
           "companionUpgrades": {},
           "counters": {
             "damageDealt": 5560,
-            "damageTaken": 48769,
+            "damageTaken": 48723,
             "kills": 3,
             "xpGained": 469
           },
@@ -1259,7 +1259,7 @@
           },
           "level": 17,
           "loot": {
-            "copper": 272
+            "copper": 408
           },
           "lootFfaTimer": 55.1,
           "lootRecipientIds": [

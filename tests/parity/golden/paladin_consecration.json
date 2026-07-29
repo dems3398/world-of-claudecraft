@@ -8,8 +8,8 @@
     "updateGroundAoEs first-in-tick (~2256)",
     "pulseGroundAoE both callers (immediate ~4097 + deferred ~3052)"
   ],
-  "draws": 1711,
-  "drawDigest": "5d4cfbf1",
+  "draws": 1703,
+  "drawDigest": "2b164139",
   "frames": [
     {
       "tick": 0,
@@ -218,41 +218,41 @@
       "state": "4ac8d15e",
       "events": "741638a5",
       "rng": {
-        "draws": 1189,
-        "digest": "64e40aaa"
+        "draws": 1190,
+        "digest": "bf34bcab"
       }
     },
     {
       "tick": 180,
       "time": 9,
       "nextId": 823,
-      "state": "bb344285",
-      "events": "9a14952b",
+      "state": "6b8a3fa2",
+      "events": "8e8a86a9",
       "rng": {
-        "draws": 1437,
-        "digest": "f11fad02"
+        "draws": 1440,
+        "digest": "43035731"
       }
     },
     {
       "tick": 200,
       "time": 10,
       "nextId": 823,
-      "state": "efe713e2",
+      "state": "15863d3d",
       "events": "741638a5",
       "rng": {
-        "draws": 1700,
-        "digest": "6e91c003"
+        "draws": 1695,
+        "digest": "e91fad8a"
       }
     },
     {
       "tick": 201,
       "time": 10.05,
       "nextId": 823,
-      "state": "562afc4e",
+      "state": "95141759",
       "events": "741638a5",
       "rng": {
-        "draws": 1711,
-        "digest": "5d4cfbf1"
+        "draws": 1703,
+        "digest": "2b164139"
       },
       "label": "final",
       "players": [
@@ -273,7 +273,7 @@
           "companionUpgrades": {},
           "counters": {
             "damageDealt": 164,
-            "damageTaken": 50
+            "damageTaken": 44
           },
           "craftSkills": {},
           "craftThrottle": {},
@@ -354,14 +354,14 @@
         {
           "aiState": "idle",
           "attackPower": 120,
-          "combatTimer": 1.95,
+          "combatTimer": 2.05,
           "comboUntil": -1,
           "critChance": 0.068,
           "detonateTimer": "Infinity",
           "dodgeChance": 0.068,
           "fallStartY": 1.5,
           "fiveSecondRule": 10,
-          "hp": 49950,
+          "hp": 49956,
           "id": 817,
           "inCombat": true,
           "kind": "player",
@@ -406,7 +406,7 @@
         {
           "aggroTargetId": 817,
           "aiState": "attack",
-          "combatTimer": 1.95,
+          "combatTimer": 2.05,
           "comboUntil": -1,
           "critChance": 0.05,
           "detonateTimer": "Infinity",

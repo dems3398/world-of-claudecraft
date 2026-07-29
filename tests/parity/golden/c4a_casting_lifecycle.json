@@ -2,7 +2,7 @@
   "scenario": "c4a_casting_lifecycle",
   "seed": 1017,
   "sampleEvery": 5,
-  "ticks": 230,
+  "ticks": 221,
   "coverage": [
     "castAbility timed-cast START (mage fireball) + Math.max gcd arm",
     "updateCasting progress + finish -> applyAbility spell-hit roll (rng) -> runEffects",
@@ -15,8 +15,8 @@
     "cancelCast fishing arm via dealDamage (FISHING_CAST_ID, not pushback)",
     "multi-class casters: mage/priest/warlock"
   ],
-  "draws": 1903,
-  "drawDigest": "60b8641e",
+  "draws": 1817,
+  "drawDigest": "73f77bf2",
   "frames": [
     {
       "tick": 0,
@@ -730,8 +730,8 @@
       "state": "6812c331",
       "events": "8b434f70",
       "rng": {
-        "draws": 631,
-        "digest": "a992825a"
+        "draws": 632,
+        "digest": "b3edfc45"
       }
     },
     {
@@ -741,8 +741,8 @@
       "state": "f26f99dd",
       "events": "741638a5",
       "rng": {
-        "draws": 702,
-        "digest": "f4f5d0b2"
+        "draws": 703,
+        "digest": "786efba0"
       }
     },
     {
@@ -752,8 +752,8 @@
       "state": "01b26b93",
       "events": "10b2658f",
       "rng": {
-        "draws": 761,
-        "digest": "41de979d"
+        "draws": 762,
+        "digest": "84f1148f"
       }
     },
     {
@@ -785,8 +785,8 @@
       "state": "1733e0b2",
       "events": "741638a5",
       "rng": {
-        "draws": 933,
-        "digest": "b253f0e1"
+        "draws": 935,
+        "digest": "0f5f547d"
       }
     },
     {
@@ -796,8 +796,8 @@
       "state": "b672e99b",
       "events": "741638a5",
       "rng": {
-        "draws": 982,
-        "digest": "29f201ce"
+        "draws": 990,
+        "digest": "d17b9c89"
       }
     },
     {
@@ -807,8 +807,8 @@
       "state": "d6fd6930",
       "events": "741638a5",
       "rng": {
-        "draws": 1038,
-        "digest": "5244d8a1"
+        "draws": 1042,
+        "digest": "d8836b44"
       }
     },
     {
@@ -818,8 +818,8 @@
       "state": "e3afbe98",
       "events": "8b434f70",
       "rng": {
-        "draws": 1103,
-        "digest": "39a9b13a"
+        "draws": 1099,
+        "digest": "3ecd2f78"
       }
     },
     {
@@ -829,41 +829,19 @@
       "state": "9795d222",
       "events": "741638a5",
       "rng": {
-        "draws": 1144,
-        "digest": "4c2bd596"
+        "draws": 1143,
+        "digest": "d21d7ddb"
       }
     },
     {
-      "tick": 165,
-      "time": 8.25,
+      "tick": 164,
+      "time": 8.2,
       "nextId": 825,
-      "state": "9a0063dd",
-      "events": "11fb1b4d",
+      "state": "a223abba",
+      "events": "446764a7",
       "rng": {
-        "draws": 1207,
-        "digest": "56e3eb02"
-      }
-    },
-    {
-      "tick": 170,
-      "time": 8.5,
-      "nextId": 825,
-      "state": "72374034",
-      "events": "741638a5",
-      "rng": {
-        "draws": 1278,
-        "digest": "bd58d348"
-      }
-    },
-    {
-      "tick": 173,
-      "time": 8.65,
-      "nextId": 825,
-      "state": "4e5985d7",
-      "events": "741638a5",
-      "rng": {
-        "draws": 1326,
-        "digest": "cbaac027"
+        "draws": 1186,
+        "digest": "f3f74d16"
       },
       "label": "mage-queued",
       "players": [
@@ -883,7 +861,7 @@
           "companionUpgrades": {},
           "counters": {
             "damageDealt": 72,
-            "damageTaken": 65
+            "damageTaken": 53
           },
           "craftSkills": {},
           "craftThrottle": {},
@@ -1102,19 +1080,19 @@
         {
           "aiState": "idle",
           "attackPower": 10,
-          "castRemaining": 0.4,
+          "castRemaining": 0.35,
           "castTargetId": 824,
-          "castTotal": 3,
+          "castTotal": 2.5,
           "castingAbility": "fireball",
-          "combatTimer": 0.55,
+          "combatTimer": 0.6,
           "comboUntil": -1,
           "critChance": 0.056,
           "detonateTimer": "Infinity",
           "dodgeChance": 0.056,
           "facing": 0.56413,
           "fallStartY": -0.371544,
-          "fiveSecondRule": 5.2,
-          "hp": 19935,
+          "fiveSecondRule": 4.75,
+          "hp": 19947,
           "id": 821,
           "inCombat": true,
           "kind": "player",
@@ -1160,13 +1138,13 @@
         {
           "aiState": "idle",
           "attackPower": 10,
-          "combatTimer": 107.65,
+          "combatTimer": 107.2,
           "comboUntil": -1,
           "critChance": 0.0555,
           "detonateTimer": "Infinity",
           "dodgeChance": 0.0555,
           "fallStartY": -0.348038,
-          "fiveSecondRule": 107.65,
+          "fiveSecondRule": 107.2,
           "hp": 20000,
           "id": 822,
           "kind": "player",
@@ -1209,13 +1187,13 @@
         {
           "aiState": "idle",
           "attackPower": 11,
-          "combatTimer": 107.65,
+          "combatTimer": 107.2,
           "comboUntil": -1,
           "critChance": 0.056,
           "detonateTimer": "Infinity",
           "dodgeChance": 0.056,
           "fallStartY": -0.20935,
-          "fiveSecondRule": 107.65,
+          "fiveSecondRule": 107.2,
           "hp": 20000,
           "id": 823,
           "kind": "player",
@@ -1265,15 +1243,15 @@
               "id": "fireball",
               "kind": "dot",
               "name": "Cinderbolt",
-              "remaining": 0.95,
+              "remaining": 1.4,
               "school": "fire",
               "sourceId": 821,
               "tickInterval": 2,
-              "tickTimer": 0.95,
+              "tickTimer": 1.4,
               "value": 2
             }
           ],
-          "combatTimer": 0.55,
+          "combatTimer": 0.6,
           "comboUntil": -1,
           "critChance": 0.05,
           "detonateTimer": "Infinity",
@@ -1311,7 +1289,7 @@
           "stats": {
             "armor": 70
           },
-          "swingTimer": 1.45,
+          "swingTimer": 1.9,
           "tappedById": 821,
           "templateId": "forest_wolf",
           "threat": [
@@ -1335,21 +1313,43 @@
       ]
     },
     {
+      "tick": 165,
+      "time": 8.25,
+      "nextId": 825,
+      "state": "2ec1b7c7",
+      "events": "741638a5",
+      "rng": {
+        "draws": 1201,
+        "digest": "33706fc3"
+      }
+    },
+    {
+      "tick": 170,
+      "time": 8.5,
+      "nextId": 825,
+      "state": "796fdcca",
+      "events": "741638a5",
+      "rng": {
+        "draws": 1262,
+        "digest": "2701bd4e"
+      }
+    },
+    {
       "tick": 175,
       "time": 8.75,
       "nextId": 825,
-      "state": "670953d4",
-      "events": "741638a5",
+      "state": "efadc0d5",
+      "events": "956046e6",
       "rng": {
-        "draws": 1344,
-        "digest": "e2cd7718"
+        "draws": 1342,
+        "digest": "6e5bc358"
       }
     },
     {
       "tick": 180,
       "time": 9,
       "nextId": 825,
-      "state": "44922eda",
+      "state": "36319ba5",
       "events": "741638a5",
       "rng": {
         "draws": 1412,
@@ -1360,44 +1360,22 @@
       "tick": 185,
       "time": 9.25,
       "nextId": 825,
-      "state": "7435439c",
-      "events": "9ecb917d",
+      "state": "39ed4716",
+      "events": "00669384",
       "rng": {
-        "draws": 1471,
-        "digest": "a9d58fbd"
+        "draws": 1452,
+        "digest": "7108a108"
       }
     },
     {
-      "tick": 190,
-      "time": 9.5,
+      "tick": 186,
+      "time": 9.3,
       "nextId": 825,
-      "state": "5cfaa350",
-      "events": "741638a5",
+      "state": "50940416",
+      "events": "9a84444e",
       "rng": {
-        "draws": 1537,
-        "digest": "67ff6689"
-      }
-    },
-    {
-      "tick": 195,
-      "time": 9.75,
-      "nextId": 825,
-      "state": "a03739da",
-      "events": "762dd5f1",
-      "rng": {
-        "draws": 1611,
-        "digest": "132f8513"
-      }
-    },
-    {
-      "tick": 195,
-      "time": 9.75,
-      "nextId": 825,
-      "state": "a03739da",
-      "events": "741638a5",
-      "rng": {
-        "draws": 1611,
-        "digest": "132f8513"
+        "draws": 1463,
+        "digest": "cdb3c114"
       },
       "label": "priest-silence-cancel",
       "players": [
@@ -1416,14 +1394,14 @@
           "cls": "mage",
           "companionUpgrades": {},
           "counters": {
-            "damageDealt": 139,
-            "damageTaken": 65
+            "damageDealt": 136,
+            "damageTaken": 53
           },
           "craftSkills": {},
           "craftThrottle": {},
           "deedStats": {
             "counters": {
-              "damageDealt": 139
+              "damageDealt": 136
             },
             "dungeonClears": {},
             "itemsDiscovered": [
@@ -1636,20 +1614,20 @@
         {
           "aiState": "idle",
           "attackPower": 10,
-          "castRemaining": 1.8,
+          "castRemaining": 1.75,
           "castTargetId": 824,
           "castTotal": 2.5,
           "castingAbility": "fireball",
-          "combatTimer": 0.6,
+          "combatTimer": 0.65,
           "comboUntil": -1,
           "critChance": 0.056,
           "detonateTimer": "Infinity",
           "dodgeChance": 0.056,
           "facing": 0.56413,
           "fallStartY": -0.371544,
-          "fiveSecondRule": 0.75,
-          "gcdRemaining": 0.75,
-          "hp": 19935,
+          "fiveSecondRule": 0.8,
+          "gcdRemaining": 0.7,
+          "hp": 19947,
           "id": 821,
           "inCombat": true,
           "kind": "player",
@@ -1706,13 +1684,13 @@
             }
           ],
           "castTotal": 2,
-          "combatTimer": 108.75,
+          "combatTimer": 108.3,
           "comboUntil": -1,
           "critChance": 0.0555,
           "detonateTimer": "Infinity",
           "dodgeChance": 0.0555,
           "fallStartY": -0.348038,
-          "fiveSecondRule": 108.75,
+          "fiveSecondRule": 108.3,
           "gcdRemaining": 1.4,
           "hp": 19000,
           "id": 822,
@@ -1756,13 +1734,13 @@
         {
           "aiState": "idle",
           "attackPower": 11,
-          "combatTimer": 108.75,
+          "combatTimer": 108.3,
           "comboUntil": -1,
           "critChance": 0.056,
           "detonateTimer": "Infinity",
           "dodgeChance": 0.056,
           "fallStartY": -0.20935,
-          "fiveSecondRule": 108.75,
+          "fiveSecondRule": 108.3,
           "hp": 20000,
           "id": 823,
           "kind": "player",
@@ -1812,15 +1790,15 @@
               "id": "fireball",
               "kind": "dot",
               "name": "Cinderbolt",
-              "remaining": 5.4,
+              "remaining": 5.35,
               "school": "fire",
               "sourceId": 821,
               "tickInterval": 2,
-              "tickTimer": 1.4,
+              "tickTimer": 1.35,
               "value": 2
             }
           ],
-          "combatTimer": 0.6,
+          "combatTimer": 0.65,
           "comboUntil": -1,
           "critChance": 0.05,
           "detonateTimer": "Infinity",
@@ -1829,7 +1807,7 @@
           "fallStartY": -0.371544,
           "fiveSecondRule": 99,
           "hostile": true,
-          "hp": 199861,
+          "hp": 199864,
           "id": 824,
           "inCombat": true,
           "kind": "mob",
@@ -1858,13 +1836,13 @@
           "stats": {
             "armor": 70
           },
-          "swingTimer": 0.35,
+          "swingTimer": 0.8,
           "tappedById": 821,
           "templateId": "forest_wolf",
           "threat": [
             [
               821,
-              140
+              137
             ]
           ],
           "wanderTarget": {
@@ -1882,58 +1860,58 @@
       ]
     },
     {
+      "tick": 190,
+      "time": 9.5,
+      "nextId": 825,
+      "state": "8b6c270a",
+      "events": "fe4742ba",
+      "rng": {
+        "draws": 1518,
+        "digest": "b724a288"
+      }
+    },
+    {
+      "tick": 195,
+      "time": 9.75,
+      "nextId": 825,
+      "state": "eae7242e",
+      "events": "741638a5",
+      "rng": {
+        "draws": 1592,
+        "digest": "73c9d43b"
+      }
+    },
+    {
       "tick": 200,
       "time": 10,
       "nextId": 825,
-      "state": "5d75bf9e",
-      "events": "fe4742ba",
+      "state": "586c977e",
+      "events": "741638a5",
       "rng": {
-        "draws": 1680,
-        "digest": "5431289c"
+        "draws": 1660,
+        "digest": "34c2180e"
       }
     },
     {
       "tick": 205,
       "time": 10.25,
       "nextId": 825,
-      "state": "03e38c91",
-      "events": "bbb56400",
+      "state": "071d7249",
+      "events": "11fb1b4d",
       "rng": {
-        "draws": 1701,
-        "digest": "ce6291cc"
+        "draws": 1685,
+        "digest": "d47ea749"
       }
     },
     {
-      "tick": 210,
-      "time": 10.5,
+      "tick": 208,
+      "time": 10.4,
       "nextId": 825,
-      "state": "70d33660",
-      "events": "741638a5",
+      "state": "655ea2f2",
+      "events": "7d283cd2",
       "rng": {
-        "draws": 1736,
-        "digest": "69f693b1"
-      }
-    },
-    {
-      "tick": 215,
-      "time": 10.75,
-      "nextId": 825,
-      "state": "2e1cf884",
-      "events": "f2d7c107",
-      "rng": {
-        "draws": 1772,
-        "digest": "95b3223a"
-      }
-    },
-    {
-      "tick": 217,
-      "time": 10.85,
-      "nextId": 825,
-      "state": "fa42fac0",
-      "events": "bc959944",
-      "rng": {
-        "draws": 1789,
-        "digest": "b4225385"
+        "draws": 1717,
+        "digest": "1bc6712e"
       },
       "label": "warlock-channel-pushback",
       "players": [
@@ -1952,14 +1930,14 @@
           "cls": "mage",
           "companionUpgrades": {},
           "counters": {
-            "damageDealt": 139,
+            "damageDealt": 136,
             "damageTaken": 65
           },
           "craftSkills": {},
           "craftThrottle": {},
           "deedStats": {
             "counters": {
-              "damageDealt": 139
+              "damageDealt": 136
             },
             "dungeonClears": {},
             "itemsDiscovered": [
@@ -2174,18 +2152,18 @@
         {
           "aiState": "idle",
           "attackPower": 10,
-          "castRemaining": 0.7,
+          "castRemaining": 1.15,
           "castTargetId": 824,
-          "castTotal": 2.5,
+          "castTotal": 3,
           "castingAbility": "fireball",
-          "combatTimer": 1.7,
+          "combatTimer": 0.3,
           "comboUntil": -1,
           "critChance": 0.056,
           "detonateTimer": "Infinity",
           "dodgeChance": 0.056,
           "facing": 0.56413,
           "fallStartY": -0.371544,
-          "fiveSecondRule": 1.85,
+          "fiveSecondRule": 1.9,
           "hp": 19935,
           "id": 821,
           "inCombat": true,
@@ -2243,13 +2221,13 @@
             }
           ],
           "castTotal": 2,
-          "combatTimer": 109.85,
+          "combatTimer": 109.4,
           "comboUntil": -1,
           "critChance": 0.0555,
           "detonateTimer": "Infinity",
           "dodgeChance": 0.0555,
           "fallStartY": -0.348038,
-          "fiveSecondRule": 109.85,
+          "fiveSecondRule": 109.4,
           "gcdRemaining": 0.3,
           "hp": 19009,
           "id": 822,
@@ -2360,11 +2338,11 @@
               "id": "fireball",
               "kind": "dot",
               "name": "Cinderbolt",
-              "remaining": 4.3,
+              "remaining": 4.25,
               "school": "fire",
               "sourceId": 821,
               "tickInterval": 2,
-              "tickTimer": 0.3,
+              "tickTimer": 0.25,
               "value": 2
             }
           ],
@@ -2376,7 +2354,7 @@
           "fallStartY": -0.371544,
           "fiveSecondRule": 99,
           "hostile": true,
-          "hp": 199861,
+          "hp": 199864,
           "id": 824,
           "inCombat": true,
           "kind": "mob",
@@ -2405,13 +2383,13 @@
           "stats": {
             "armor": 70
           },
-          "swingTimer": 1.25,
+          "swingTimer": 1.7,
           "tappedById": 821,
           "templateId": "forest_wolf",
           "threat": [
             [
               821,
-              140
+              137
             ]
           ],
           "wanderTarget": {
@@ -2429,36 +2407,36 @@
       ]
     },
     {
-      "tick": 220,
-      "time": 11,
+      "tick": 210,
+      "time": 10.5,
       "nextId": 825,
-      "state": "e1a5886b",
+      "state": "2e0ab5af",
       "events": "d0d9060d",
       "rng": {
-        "draws": 1814,
-        "digest": "c99d08a3"
+        "draws": 1730,
+        "digest": "75660f21"
       }
     },
     {
-      "tick": 225,
-      "time": 11.25,
+      "tick": 215,
+      "time": 10.75,
       "nextId": 825,
-      "state": "4d77206c",
+      "state": "fb6ed159",
       "events": "8b434f70",
       "rng": {
-        "draws": 1846,
-        "digest": "d5a401dc"
+        "draws": 1771,
+        "digest": "9b8d3f3a"
       }
     },
     {
-      "tick": 225,
-      "time": 11.25,
+      "tick": 216,
+      "time": 10.8,
       "nextId": 825,
-      "state": "031ac7f7",
+      "state": "eb662ae5",
       "events": "5566ca28",
       "rng": {
-        "draws": 1846,
-        "digest": "d5a401dc"
+        "draws": 1780,
+        "digest": "b546e709"
       },
       "label": "warlock-fishing-cancel",
       "players": [
@@ -2477,14 +2455,14 @@
           "cls": "mage",
           "companionUpgrades": {},
           "counters": {
-            "damageDealt": 141,
+            "damageDealt": 138,
             "damageTaken": 65
           },
           "craftSkills": {},
           "craftThrottle": {},
           "deedStats": {
             "counters": {
-              "damageDealt": 141
+              "damageDealt": 138
             },
             "dungeonClears": {},
             "itemsDiscovered": [
@@ -2702,18 +2680,18 @@
         {
           "aiState": "idle",
           "attackPower": 10,
-          "castRemaining": 0.3,
+          "castRemaining": 0.75,
           "castTargetId": 824,
-          "castTotal": 2.5,
+          "castTotal": 3,
           "castingAbility": "fireball",
-          "combatTimer": 0.1,
+          "combatTimer": 0.15,
           "comboUntil": -1,
           "critChance": 0.056,
           "detonateTimer": "Infinity",
           "dodgeChance": 0.056,
           "facing": 0.56413,
           "fallStartY": -0.371544,
-          "fiveSecondRule": 2.25,
+          "fiveSecondRule": 2.3,
           "hp": 19935,
           "id": 821,
           "inCombat": true,
@@ -2771,13 +2749,13 @@
             }
           ],
           "castTotal": 2,
-          "combatTimer": 110.25,
+          "combatTimer": 109.8,
           "comboUntil": -1,
           "critChance": 0.0555,
           "detonateTimer": "Infinity",
           "dodgeChance": 0.0555,
           "fallStartY": -0.348038,
-          "fiveSecondRule": 110.25,
+          "fiveSecondRule": 109.8,
           "hp": 19009,
           "id": 822,
           "kind": "player",
@@ -2881,11 +2859,11 @@
               "id": "fireball",
               "kind": "dot",
               "name": "Cinderbolt",
-              "remaining": 3.9,
+              "remaining": 3.85,
               "school": "fire",
               "sourceId": 821,
               "tickInterval": 2,
-              "tickTimer": 1.9,
+              "tickTimer": 1.85,
               "value": 2
             }
           ],
@@ -2897,7 +2875,7 @@
           "fallStartY": -0.371544,
           "fiveSecondRule": 99,
           "hostile": true,
-          "hp": 199846,
+          "hp": 199849,
           "id": 824,
           "inCombat": true,
           "kind": "mob",
@@ -2926,13 +2904,13 @@
           "stats": {
             "armor": 70
           },
-          "swingTimer": 0.85,
+          "swingTimer": 1.3,
           "tappedById": 821,
           "templateId": "forest_wolf",
           "threat": [
             [
               821,
-              142
+              139
             ],
             [
               823,
@@ -2954,25 +2932,25 @@
       ]
     },
     {
-      "tick": 230,
-      "time": 11.5,
+      "tick": 220,
+      "time": 11,
       "nextId": 825,
-      "state": "9cb0ebf3",
+      "state": "b3cbbd05",
       "events": "741638a5",
       "rng": {
-        "draws": 1903,
-        "digest": "60b8641e"
+        "draws": 1805,
+        "digest": "52354722"
       }
     },
     {
-      "tick": 230,
-      "time": 11.5,
+      "tick": 221,
+      "time": 11.05,
       "nextId": 825,
-      "state": "9cb0ebf3",
+      "state": "a14e172d",
       "events": "741638a5",
       "rng": {
-        "draws": 1903,
-        "digest": "60b8641e"
+        "draws": 1817,
+        "digest": "73f77bf2"
       },
       "label": "final",
       "players": [
@@ -2991,14 +2969,14 @@
           "cls": "mage",
           "companionUpgrades": {},
           "counters": {
-            "damageDealt": 141,
+            "damageDealt": 138,
             "damageTaken": 65
           },
           "craftSkills": {},
           "craftThrottle": {},
           "deedStats": {
             "counters": {
-              "damageDealt": 141
+              "damageDealt": 138
             },
             "dungeonClears": {},
             "itemsDiscovered": [
@@ -3216,18 +3194,18 @@
         {
           "aiState": "idle",
           "attackPower": 10,
-          "castRemaining": 0.05,
+          "castRemaining": 0.5,
           "castTargetId": 824,
-          "castTotal": 2.5,
+          "castTotal": 3,
           "castingAbility": "fireball",
-          "combatTimer": 0.35,
+          "combatTimer": 0.4,
           "comboUntil": -1,
           "critChance": 0.056,
           "detonateTimer": "Infinity",
           "dodgeChance": 0.056,
           "facing": 0.56413,
           "fallStartY": -0.371544,
-          "fiveSecondRule": 2.5,
+          "fiveSecondRule": 2.55,
           "hp": 19935,
           "id": 821,
           "inCombat": true,
@@ -3285,13 +3263,13 @@
             }
           ],
           "castTotal": 2,
-          "combatTimer": 110.5,
+          "combatTimer": 110.05,
           "comboUntil": -1,
           "critChance": 0.0555,
           "detonateTimer": "Infinity",
           "dodgeChance": 0.0555,
           "fallStartY": -0.348038,
-          "fiveSecondRule": 110.5,
+          "fiveSecondRule": 110.05,
           "hp": 19009,
           "id": 822,
           "kind": "player",
@@ -3396,11 +3374,11 @@
               "id": "fireball",
               "kind": "dot",
               "name": "Cinderbolt",
-              "remaining": 3.65,
+              "remaining": 3.6,
               "school": "fire",
               "sourceId": 821,
               "tickInterval": 2,
-              "tickTimer": 1.65,
+              "tickTimer": 1.6,
               "value": 2
             }
           ],
@@ -3413,7 +3391,7 @@
           "fallStartY": -0.371544,
           "fiveSecondRule": 99,
           "hostile": true,
-          "hp": 199846,
+          "hp": 199849,
           "id": 824,
           "inCombat": true,
           "kind": "mob",
@@ -3442,13 +3420,13 @@
           "stats": {
             "armor": 70
           },
-          "swingTimer": 0.6,
+          "swingTimer": 1.05,
           "tappedById": 821,
           "templateId": "forest_wolf",
           "threat": [
             [
               821,
-              142
+              139
             ],
             [
               823,

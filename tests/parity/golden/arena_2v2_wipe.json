@@ -8,8 +8,8 @@
     "first kill does not end the match; team wipe (isArenaTeamWiped) does",
     "endArenaMatch ranked Elo on both teams (arena2v2 standings) + returnFromArena"
   ],
-  "draws": 2021,
-  "drawDigest": "be5fdec7",
+  "draws": 2002,
+  "drawDigest": "994a5c35",
   "frames": [
     {
       "tick": 0,
@@ -1523,8 +1523,8 @@
       "state": "9fd582af",
       "events": "741638a5",
       "rng": {
-        "draws": 1016,
-        "digest": "5ce4ba0c"
+        "draws": 1012,
+        "digest": "0d0cad8f"
       }
     },
     {
@@ -1534,8 +1534,8 @@
       "state": "4d186c72",
       "events": "741638a5",
       "rng": {
-        "draws": 1324,
-        "digest": "e6b74102"
+        "draws": 1329,
+        "digest": "e763a5d8"
       }
     },
     {
@@ -1545,8 +1545,8 @@
       "state": "e98fa48e",
       "events": "741638a5",
       "rng": {
-        "draws": 1638,
-        "digest": "1d214728"
+        "draws": 1639,
+        "digest": "109801a8"
       }
     },
     {
@@ -1556,8 +1556,8 @@
       "state": "c49160af",
       "events": "ddd0b988",
       "rng": {
-        "draws": 1856,
-        "digest": "2b0e9a05"
+        "draws": 1853,
+        "digest": "36ab4cbd"
       }
     },
     {
@@ -1567,8 +1567,8 @@
       "state": "9df66e16",
       "events": "741638a5",
       "rng": {
-        "draws": 2021,
-        "digest": "be5fdec7"
+        "draws": 2002,
+        "digest": "994a5c35"
       },
       "label": "returned",
       "players": [
@@ -2109,8 +2109,8 @@
       "state": "9df66e16",
       "events": "741638a5",
       "rng": {
-        "draws": 2021,
-        "digest": "be5fdec7"
+        "draws": 2002,
+        "digest": "994a5c35"
       },
       "label": "final",
       "players": [

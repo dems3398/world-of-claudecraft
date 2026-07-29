@@ -8,8 +8,8 @@
     "updateRangedPetAttack friendly pet arm (~8093/8217)",
     "updateRangedPetAttack hostile-mob arm (~6776)"
   ],
-  "draws": 716,
-  "drawDigest": "70edbecb",
+  "draws": 720,
+  "drawDigest": "c83347c7",
   "frames": [
     {
       "tick": 0,
@@ -186,8 +186,8 @@
       "state": "e378a625",
       "events": "ea2afcb4",
       "rng": {
-        "draws": 524,
-        "digest": "4eb47ba4"
+        "draws": 525,
+        "digest": "11b40c5f"
       }
     },
     {
@@ -197,8 +197,8 @@
       "state": "038316fa",
       "events": "741638a5",
       "rng": {
-        "draws": 716,
-        "digest": "70edbecb"
+        "draws": 720,
+        "digest": "c83347c7"
       }
     },
     {
@@ -208,8 +208,8 @@
       "state": "038316fa",
       "events": "741638a5",
       "rng": {
-        "draws": 716,
-        "digest": "70edbecb"
+        "draws": 720,
+        "digest": "c83347c7"
       },
       "label": "final",
       "players": [
