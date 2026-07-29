@@ -27,6 +27,7 @@ import { type QuestObjectiveRef, questObjectiveAreas } from '../sim/quest_target
 import { type BuildingDef, isQuestTurnInNpc, type ZonePropsDef } from '../sim/types';
 import type { Decoration } from '../sim/world';
 import type { FriendInfo, IWorld } from '../world_api';
+import { buildCastlePlanMarkers, type CastlePlanMarker } from './castle_plan_core';
 import { overworldDungeonPortals } from './map_dungeon_portals';
 import { questNumbersByLog } from './map_quest_list_view';
 
@@ -266,6 +267,10 @@ export interface OverworldMapModel {
   zoneId: string;
   pois: MapPoiMarker[];
   portals: MapPortalMarker[];
+  /** Both castles' curtain plans, drawn at every zone zoom (see
+   *  castle_plan_core: the walls are lift field, so the baked plate that
+   *  paints from terrainHeight never shows them). */
+  castles: CastlePlanMarker[];
   npcs: MapNpcMarker[];
   questAreas: MapQuestAreaMarker[];
   player: MapPlayerMarker | null;
@@ -417,6 +422,11 @@ export function buildOverworldMapModel(input: OverworldMapInput): OverworldMapMo
     portals.push({ mx, my, dungeonId: portal.id });
   }
 
+  // The castle plans. Drawn like portals at every zone zoom rather than
+  // behind the DETAIL_SPAN gate: a castle is the landmark you navigate by,
+  // and the plate cannot show it at any zoom.
+  const castles = buildCastlePlanMarkers(region, toMap);
+
   // Quest-giver glyphs show at every zoom (actionable markers, unlike the
   // zoom-gated zone/POI text labels), culled to the visible map rect.
   const npcs: MapNpcMarker[] = [];
@@ -483,6 +493,7 @@ export function buildOverworldMapModel(input: OverworldMapInput): OverworldMapMo
     zoneId: zone.id,
     pois,
     portals,
+    castles,
     npcs,
     questAreas,
     player,
